@@ -17,5 +17,6 @@
 | it62070041 | [it62070041](https://github.com/it62070041) |  | ApichaJA   | [ApichaJA](https://github.com/ApichaJA)     |  |
 
 
-
+* [Back to top](#welcome-to-our-wiki)
+* <a href="#top">Back to top of the web</a>
 
