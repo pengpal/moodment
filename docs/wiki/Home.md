@@ -12,7 +12,7 @@
 
 | Information                 | Github                                    |                  | Information                 | Github                       |                 |
 | --------------------------- | ----------------------------------------- | ---------------- | --------------------------- | ---------------------------- | --------------- |
-| 62070xxx Firstname Lastname | [github](https://github.com)              | ![Name][place1]  | chayanpx | [chayanpx](https://github.com/chayanpx) |  |
+| Kanapakan | [Kanapakan](https://github.com/Kanapakan)              |   | chayanpx | [chayanpx](https://github.com/chayanpx) |  |
 | pengpal    | [pengpal](https://github.com/pengpal) |  | 62070xxx Firstname Lastname | [github](https://github.com) | ![Name][place1] |
 | 62070xxx Firstname Lastname | [github](https://github.com)              | ![Name][place1]  | 62070xxx Firstname Lastname | [github](https://github.com) | ![Name][place1] |
 
