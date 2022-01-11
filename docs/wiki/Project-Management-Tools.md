@@ -48,7 +48,9 @@
 **Features**
 1. `Notes & Docs` เหมาะสำหรับการใช้จดโน้ต หรือจัดทำเอกสาร (สามารถแทน Google Doc, Evernote)
 2. `Knowledge Base` ง่ายต่อการจัดหมวดหมู่ และค้นหาเอกสารที่จัดทำไว้ (แทนที่ Confluence, GitHubWiki)
-3. `Tasks & Projects`
+3. `Tasks & Projects` สำหรับจัดการงาน หรือวางแผนงานอื่น ๆ (แทนที่ Trello, Asana, Jira) โดยมีเครื่องมือต่าง ๆ ได้แก่
+   - To do lists
+   - Kanban board
 4. `SpreadSheets & Databases`
 
 
