@@ -44,11 +44,12 @@
 
 > Notion เป็นซอฟต์แวร์ที่ช่วยในการบริหารจัดการชีวิตส่วนตัว และช่วยให้ธุรกิจบริหารจัดการงาน เป็นทั้งเครื่องมือที่ช่วยทั้งเรื่องของ Notes, Tasks, Wikis และ Database ที่สามารถช่วยจัดการข้อมูลและรวมศูนย์ข้อมูลเข้าด้วยกัน
 
-* Features
-  * Notes & Docs:
-  * Knowledge Base:
-  * Tasks & Projects:
-  * SpreadSheets & Databases:
+
+**Features**
+1. `Notes & Docs` เหมาะสำหรับการใช้จดโน้ต หรือจัดทำเอกสาร (สามารถแทน Google Doc, Evernote)
+2. `Knowledge Base` ง่ายต่อการจัดหมวดหมู่ และค้นหาเอกสารที่จัดทำไว้ (แทนที่ Confluence, GitHubWiki)
+3. `Tasks & Projects`
+4. `SpreadSheets & Databases`
 
 
 * ข้อดี
