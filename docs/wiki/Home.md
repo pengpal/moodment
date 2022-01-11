@@ -14,7 +14,7 @@
 | --------------------------- | ----------------------------------------- | ---------------- | --------------------------- | ---------------------------- | --------------- |
 | Kanapakan | [Kanapakan](https://github.com/Kanapakan)              |   | chayanpx | [chayanpx](https://github.com/chayanpx) |  |
 | pengpal    | [pengpal](https://github.com/pengpal) |  | it62070040 | [it62070040](https://github.com/it62070040) |  |
-| it62070041 | [it62070041](https://github.com/it62070041) |   | ApichaJA | [ApichaJA](https://github.com/ApichaJA.com) |  |
+| it62070041 | [it62070041](https://github.com/it62070041) |   | ApichaJA | [ApichaJA](https://github.com/ApichaJA) |  |
 
 
 
