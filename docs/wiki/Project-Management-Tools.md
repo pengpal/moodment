@@ -38,6 +38,15 @@
 
 ### [Notion](https://www.notion.so/product?utm_source=google&utm_campaign=2075789713&utm_medium=80211061801&utm_content=453572180157&utm_term=notion&targetid=aud-1190785634793:kwd-312974742&gclid=CjwKCAiAz--OBhBIEiwAG1rIOgj4fJ3secy_PoW-JOP2UySg4BGmuCo4-DQhvhbJiziBjiiGdw9zwhoCcXwQAvD_BwE)
 
+<p align="center">
+  <img src="https://uploads-ssl.webflow.com/616dedc815e0006c85dae595/616dedc815e0002c52dae930_Notion.png" alt="" width="400" />
+</p>
+
+ > Notion เป็นซอฟต์แวร์ที่ช่วยในการบริหารจัดการชีวิตส่วนตัว และช่วยให้ธุรกิจบริหารจัดการงาน เป็นทั้งเครื่องมือที่ช่วยทั้งเรื่องของ Notes, Tasks, Wikis และ Database ที่สามารถช่วยจัดการข้อมูลและรวมศูนย์ข้อมูลเข้าด้วยกัน
+
+* Features
+
+
 * ข้อดี
 * ข้อเสีย
 
