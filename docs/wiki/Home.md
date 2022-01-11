@@ -10,12 +10,12 @@
 
 ## Members
 
-| Information                 | Github                                    |                  | Information                 | Github                       |                 |
-| --------------------------- | ----------------------------------------- | ---------------- | --------------------------- | ---------------------------- | --------------- |
-| Kanapakan | [Kanapakan](https://github.com/Kanapakan)              |   | chayanpx | [chayanpx](https://github.com/chayanpx) |  |
-| pengpal    | [pengpal](https://github.com/pengpal) |  | it62070040 | [it62070040](https://github.com/it62070040) |  |
-| it62070041 | [it62070041](https://github.com/it62070041) |   | ApichaJA | [ApichaJA](https://github.com/ApichaJA) |  |
+| Information                   | Github                                      |                  | Information                     | Github                                      |                  |
+| ----------------------------- | ------------------------------------------- | ---------------- | ------------------------------- | ------------------------------------------- | ---------------- |
+| Kanapakan      | [Kanapakan](https://github.com/Kanapakan)   |  | chayanpx      | [chayanpx](https://github.com/chayanpx)     |  |
+| pengpal      | [pengpal](https://github.com/pengpal)   |  | it62070040 | [it62070040](https://github.com/it62070040) |  |
+| it62070041 | [it62070041](https://github.com/it62070041) |  | ApichaJA   | [ApichaJA](https://github.com/ApichaJA)     |  |
 
 
 
-[place1]: https://d1bd5u3q1t3nu7.cloudfront.net/icons/1536/person-icon-128.png
+
