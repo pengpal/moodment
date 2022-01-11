@@ -14,7 +14,7 @@
 | --------------------------- | ----------------------------------------- | ---------------- | --------------------------- | ---------------------------- | --------------- |
 | Kanapakan | [Kanapakan](https://github.com/Kanapakan)              |   | chayanpx | [chayanpx](https://github.com/chayanpx) |  |
 | pengpal    | [pengpal](https://github.com/pengpal) |  | 62070xxx Firstname Lastname | [github](https://github.com) | ![Name][place1] |
-| 62070xxx Firstname Lastname | [github](https://github.com)              | ![Name][place1]  | 62070xxx Firstname Lastname | [github](https://github.com) | ![Name][place1] |
+| it62070041 | [it62070041](https://github.com/it62070041) |  | ![Name][place1]  | 62070xxx Firstname Lastname | [github](https://github.com) | ![Name][place1] |
 
 
 
