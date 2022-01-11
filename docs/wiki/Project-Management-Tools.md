@@ -4,8 +4,24 @@
 
 ### [Jira](https://www.atlassian.com/software/jira)
 
-* ข้อดี
-* ข้อเสีย
+<p align="center">
+  <img src="https://i.imgur.com/cLn1alG.png" alt="" width="400" />
+</p>
+
+#### Jira Software มี template ให้ในการทำงาน 3 แบบ ได้แก่
+1. **Scrum** เหมาะกับการทำงานในโปรเจคเล็กๆ มีสมาชิกจำนวนไม่มาก ทำงานภายในระยะเวลาที่สั้น มีการปรับปรุงการทำงานอย่างต่อเนื่อง
+2. **Kanban** เหมาะกับการทำงานที่มีการจำกัดปริมาณงานที่ต้องทำให้ทำพร้อมๆกัน เพื่อให้สามารถโฟกัสกับงานได้ไม่ทำให้งานล้าช้าจนเกินไป เป็นการทำงานที่มีระยะเวลามากกว่า Scrum 
+3. **Bug tracking** เป็นการจัดการ bug มีลักษณะการทำงานสำหรับ Agile
+
+* ตัวอย่างการใช้งาน template แบบ Scrum
+  * Backlog แสดงปัญหาหรือ plan ที่ใช้ทำงานในโปรเจค
+    ![backlog](https://i.imgur.com/hrwUY1L.png)
+  * Roadmap แผนงานที่แสดงระยะเวลาของงาน
+    ![roadmap](https://i.imgur.com/iID3fad.png)
+  * Board แสดงสถานะการทำงานใน sprint
+    ![board](https://i.imgur.com/lgtEljr.png)
+
+
 
 ---
 
