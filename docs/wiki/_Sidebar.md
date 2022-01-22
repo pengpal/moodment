@@ -1,4 +1,5 @@
-### [Back to Home](https://github.com/pengpal/moodment/blob/main/docs/wiki/Home.md)
+
+* ### [Back to Home](https://github.com/pengpal/moodment/blob/main/docs/wiki/Home.md)
 
 ## Tasks
 
