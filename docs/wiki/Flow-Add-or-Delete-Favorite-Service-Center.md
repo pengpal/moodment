@@ -14,10 +14,6 @@
 ## Acceptance Tests
 <img src="https://user-images.githubusercontent.com/56270434/150673186-bc09e729-a935-4447-ada4-2fa5e090804e.jpg" alt=""  />
 
-## Technical
-* ### Frontend
-* ### Backend
-* ### Database
 
 ***
 <a href="#top">Back to top</a>
