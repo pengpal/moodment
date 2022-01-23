@@ -8,7 +8,7 @@
 4. หน้าเว็บจะแสดงข้อมูลรายชื่อสถานที่ให้บริการด้านสุขภาพจิตตามคำที่ค้นหา
 
 ## UI Flow
-<img width="1000" alt="Screen Shot 2565-01-23 at 16 28 26" src="https://user-images.githubusercontent.com/56394181/150672446-137bb269-92c0-4470-9c66-14bec3b55acf.png">
+<img width="1000" alt="Screen Shot 2565-01-23 at 16 38 59" src="https://user-images.githubusercontent.com/56394181/150672772-88aa87b4-80db-4b71-8059-d60b568fcfe2.png">
 
 ## Acceptance Tests
 
