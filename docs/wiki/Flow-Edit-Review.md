@@ -9,10 +9,10 @@
 5. Click ปุ่ม Save เพื่อแก้ไข Review ในสถานที่ให้บริการด้านสุขภาพจิต (Service Center)
 
 ## UI Flow
-<img src="https://user-images.githubusercontent.com/56312673/150671103-f3354cbf-4739-48a5-94a9-3d33f847fcda.PNG" alt=""  />
+<img src="https://user-images.githubusercontent.com/56312673/150671290-ac731db7-b87f-4711-a834-48302c4eaef0.PNG" alt=""  />
 
 ## Acceptance Tests
-<img src="https://user-images.githubusercontent.com/56312673/150671191-d84247cb-8a45-4125-81ee-5ea199d77fd8.PNG" alt=""  />
+<img src="https://user-images.githubusercontent.com/56312673/150671334-e8d5863f-5cab-465b-8ffc-e7227bbcdcc5.PNG" alt=""  />
 
 ## Technical
 * ### Frontend
