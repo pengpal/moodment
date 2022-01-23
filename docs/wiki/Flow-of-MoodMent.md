@@ -17,12 +17,9 @@
   - [Flow Do Assessment](https://github.com/pengpal/moodment/blob/main/docs/wiki/Flow-Do-Assessment.md)
 - มี happy-box สำหรับเก็บรูป/ความทรงจำที่มีความหมายของผู้ใช้
   - [Flow Add Memory to Happy Box](https://github.com/pengpal/moodment/blob/main/docs/wiki/Flow-Add-Memory-to-Happy-Box.md)
-- ผู้ใช้สามารถดูรายชื่อสถานที่ให้บริการด้านสุขภาพจิตที่ popular (มีการเข้าชมเยอะที่สุด)
-  - [Flow View Popular Service Center](https://github.com/pengpal/moodment/blob/main/docs/wiki/Flow-View-Popular-Service-Center.md)
 
 
 ## All Flow
-- [Flow View Popular Service Center](https://github.com/pengpal/moodment/blob/main/docs/wiki/Flow-View-Popular-Service-Center.md)
 - [Flow View Service Center](https://github.com/pengpal/moodment/blob/main/docs/wiki/Flow-View-Service-Center.md)
 - [Flow Search Service Center](https://github.com/pengpal/moodment/blob/main/docs/wiki/Flow-Search-Service-Center.md)
 - [Flow Filter Service Center](https://github.com/pengpal/moodment/blob/main/docs/wiki/Flow-Filter-Service-Center.md)
