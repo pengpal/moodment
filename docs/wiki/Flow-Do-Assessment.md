@@ -1,12 +1,19 @@
 > Do Assessment = ผู้ใช้สามารถทำแบบประเมินคัดกรองภาวะซึมเศร้าได้
 ## User Flow
-<img src="https://user-images.githubusercontent.com/56312650/150672135-3fb47ce9-f9cb-4c16-90b4-3ce80507c6a8.PNG" alt="" width="600" />
+<img src="https://user-images.githubusercontent.com/56313629/150675061-5c6072b9-c8c5-4ed6-87fa-aa34401c47ae.jpg" alt="" width="1000" />
+
+1. เมื่อ User เข้าใช้งานเว็บก็จะพบกับหน้า Main
+2. Click tab Assessment หรือ Link to Assessment จากหน้า Main เพื่อไปยังหน้าทำแบบประเมินต่าง ๆ (Assessment Page)
+3. User เลือกแบบประเมินที่ต้องการทำ
+4. หน้าเว็บจะแสดง Disclaimer เพื่อให้ผู้ใช้รับทราบและกดยืนยัน
+5. User ทำแบบประเมินเสร็จเรียบร้อยและกดประเมินผล
+6. หน้าเว็บแสดงผลการทำแบบประเมินแก่ User
 
 ## UI Flow
-<img src="https://user-images.githubusercontent.com/56313629/150656876-8791ca02-3045-4347-8424-341dd888d35e.jpg" alt="" width="1000" />
+<img src="https://user-images.githubusercontent.com/56313629/150675514-10ec1692-c47b-489a-aebf-27ec1a50045a.PNG" alt="" width="1100" />
 
 ## Acceptance Tests
-<img src="https://user-images.githubusercontent.com/56313629/150657330-46da970f-9026-44d9-b52b-6dc0874447b1.png" alt="" width="700" />
+<img src="https://user-images.githubusercontent.com/56313629/150675336-256016c0-1b1e-4fea-a234-cd2a971f2049.PNG" alt="" width="700" />
 
 
 ***
