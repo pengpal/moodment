@@ -1,6 +1,6 @@
 > Do Assessment = ผู้ใช้สามารถทำแบบประเมินคัดกรองภาวะซึมเศร้าได้
 ## User Flow
-<img src="https://user-images.githubusercontent.com/56313629/150656242-fe8e6760-838c-4051-b7c3-eaf47551a7ee.jpg" alt="" width="600" />
+<img src="https://user-images.githubusercontent.com/56312650/150672135-3fb47ce9-f9cb-4c16-90b4-3ce80507c6a8.PNG" alt="" width="600" />
 
 ## UI Flow
 <img src="https://user-images.githubusercontent.com/56313629/150656876-8791ca02-3045-4347-8424-341dd888d35e.jpg" alt="" width="1000" />
