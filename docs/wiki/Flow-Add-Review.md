@@ -9,7 +9,7 @@
 5. Click ปุ่ม Send เพื่อเพิ่ม Review ในสถานที่ให้บริการด้านสุขภาพจิต (Service Center)
 
 ## UI Flow
-<img src="https://user-images.githubusercontent.com/56312673/150669445-d40d2d35-60bd-4dcc-94a7-e6d6ffa394f3.PNG" alt=""  />
+<img src="https://user-images.githubusercontent.com/56312673/150671404-8ccf6d37-3bb3-4c3a-93c7-61c2e8e9fe9d.PNG" alt=""  />
 
 ## Acceptance Tests
 <img src="https://user-images.githubusercontent.com/56312673/150669689-36e9d82b-6af9-429d-969b-a86386f151cf.PNG" alt=""  />
