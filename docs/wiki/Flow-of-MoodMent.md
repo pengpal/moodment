@@ -23,9 +23,8 @@
 <img src="https://user-images.githubusercontent.com/56313629/150683903-a51d7295-2b24-4412-bd37-1a85ab873045.PNG" alt="" width="1200" />
 
 ## For more information we highly recommend you to visit
-- [Flows](https://miro.com/app/board/o9J_loB3HvQ=/)
-- [Ui Design](https://www.figma.com/file/ZVOruBIkLgq1EYm4cbsrcD/MoodMent-web?node-id=0%3A1)
-
+- [Flows](https://miro.com/app/board/o9J_loB3HvQ=/) in Miro
+- [Ui Design](https://www.figma.com/file/ZVOruBIkLgq1EYm4cbsrcD/MoodMent-web?node-id=0%3A1) in Figma
 
 
 ***
