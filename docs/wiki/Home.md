@@ -8,7 +8,6 @@
 
 - [Task 1](https://github.com/pengpal/moodment/blob/main/docs/wiki/Project-Management-Tools.md) Project Management Tools
 - [Task 2](https://github.com/pengpal/moodment/blob/main/docs/wiki/Flow-of-MoodMent.md) Flow of MoodMent
-  - [Flow View Popular Service Center](https://github.com/pengpal/moodment/blob/main/docs/wiki/Flow-View-Popular-Service-Center.md)
   - [Flow View Service Center](https://github.com/pengpal/moodment/blob/main/docs/wiki/Flow-View-Service-Center.md)
   - [Flow Search Service Center](https://github.com/pengpal/moodment/blob/main/docs/wiki/Flow-Search-Service-Center.md)
   - [Flow Filter Service Center](https://github.com/pengpal/moodment/blob/main/docs/wiki/Flow-Filter-Service-Center.md)
