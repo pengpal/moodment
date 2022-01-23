@@ -9,7 +9,7 @@
 5. Click Delete 
 
 ## UI Flow
-<img src="https://user-images.githubusercontent.com/56312673/150671588-8c28003c-ca64-452d-bf56-ce2f79be1b8c.PNG" alt=""  />
+<img src="https://user-images.githubusercontent.com/56312650/150679241-86dc6611-a05f-4b5f-9247-f4bfada8f2bb.jpg" alt=""  />
 
 ## Acceptance Tests
 <img src="https://user-images.githubusercontent.com/56312650/150671763-b1bc5668-6404-49d8-b17b-5fd2c07763f0.PNG" alt=""  />
