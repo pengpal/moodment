@@ -10,8 +10,8 @@
 <img width="1112" alt="Screen Shot 2565-01-23 at 21 58 38" src="https://user-images.githubusercontent.com/56270434/151562468-134a8520-65d5-43eb-af16-245f22482f1a.jpg" >
 
 ## Acceptance Tests
-<img width="1112" alt="Screen Shot 2565-01-23 at 21 58 38" src="https://user-images.githubusercontent.com/56270434/150673186-bc09e729-a935-4447-ada4-2fa5e090804e.jpg" >
 
+[[View more Add or Delete Favorite Service Center Acceptance Tests|#]]
 
 ***
 <a href="#top">Back to top</a>
