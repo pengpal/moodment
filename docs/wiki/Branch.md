@@ -1,6 +1,6 @@
 Working process 
-1. เริ่มจากสมาชิกแต่ละคนในทีม clone Main repository ไป Local Repository ของแต่ละคนเพื่อทำงานตามที่ได้รับมอบหมาย
-2. ทำเสร็จแล้วก็ commit และ push จากนั้นก็ทำการขอ pull request มาที่ Main repository
+1. เริ่มจากสมาชิกแต่ละคนในทีม clone Main repository ไปที่ Local Repository ของแต่ละคนเพื่อทำงานตามที่ได้รับมอบหมาย
+2. ทำเสร็จแล้วก็ commit และ push ไปที่ Main repository
 
 Branch strategy
 1. main : Branch หลัก
