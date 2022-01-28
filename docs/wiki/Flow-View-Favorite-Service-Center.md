@@ -21,7 +21,7 @@
 
 ## Acceptance Tests
 
-[[View more View Favorite Service Center Acceptance Tests|#]]
+[[View more Favorite Service Center Acceptance Tests|#]]
 
 <img src="https://user-images.githubusercontent.com/56270434/150682950-397308ac-3917-4d8e-a5a6-b4493db20e8f.jpg" alt=""  />
 
