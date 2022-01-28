@@ -16,9 +16,6 @@
 
 [[View more Do Assessment Acceptance Tests|#]]
 
-<img width="1112" alt="Screen Shot 2565-01-23 at 21 58 38"  src="https://user-images.githubusercontent.com/56313629/150675336-256016c0-1b1e-4fea-a234-cd2a971f2049.PNG"  />
-
-
 ***
 
 <a href="#top">Back to top</a>
