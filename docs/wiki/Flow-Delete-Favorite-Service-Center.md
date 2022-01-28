@@ -11,3 +11,6 @@
 
 ## Acceptance Tests
 [[View more Add or Delete Favorite Service Center Acceptance Tests|#]]
+
+***
+<a href="#top">Back to top</a>
