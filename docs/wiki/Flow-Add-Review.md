@@ -15,10 +15,6 @@
 
 [[View more Add Review Acceptance Tests|#]]
 
-<img src="https://user-images.githubusercontent.com/56312673/150669689-36e9d82b-6af9-429d-969b-a86386f151cf.PNG" alt=""  />
-
-
-
 ***
 
 <a href="#top">Back to top</a>
