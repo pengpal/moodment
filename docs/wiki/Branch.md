@@ -1,16 +1,27 @@
-Working process 
+## Working process 
+
+<p align="center">
+<img alt="" src="https://user-images.githubusercontent.com/56312673/151573837-8098b83b-a284-456f-b819-dc4789a33d47.png" >
+</p>
+
 1. เริ่มจากสมาชิกแต่ละคนในทีม clone Main repository ไปที่ Local Repository ของแต่ละคนเพื่อทำงานตามที่ได้รับมอบหมาย
 2. ทำเสร็จแล้วก็ commit และ push ไปที่ Main repository
 
-Branch strategy
-1. main : Branch หลัก
-2. dev : Branch สำหรับใช้ทำงาน และต้อง test ให้เรียบร้อยก่อนจะ merge เข้า main
-3. feature/name-of-feature : จะแตกออกมาจาก dev เพื่อทำแต่ละ feature และต้อง test feature เรียบร้อยก่อนจะ merge เข้า dev
-    - การตั้งชื่อ Branch
-        
-        ขึ้นต้นด้วย feature/ และตามด้วยชื่อที่ต้องการตั้ง เช่น name-of-feature โดยคั่นแต่ละคำด้วย "-"
+## Branch strategy
+<p align="center">
+<img width="700" height="600" alt=""  src="https://user-images.githubusercontent.com/56312673/151573039-104336f2-1a11-4cd5-98e8-bb4cd11a4146.png" >
+</p>
 
-ข้อกำหนดของการเปิด Pull request
+1. `main` : Branch หลัก
+2. `dev` : Branch สำหรับใช้ทำงาน และต้อง test ให้เรียบร้อยก่อนจะ merge เข้า main
+3. `feature/name-of-feature` : จะแตกออกมาจาก dev เพื่อทำแต่ละ feature และต้อง test feature เรียบร้อยก่อนจะ merge เข้า dev
+
+### **การตั้งชื่อ Branch**
+* ขึ้นต้นด้วย `feature/`
+* ตามด้วยชื่อที่ต้องการตั้ง เช่น name-of-feature โดยคั่นแต่ละคำด้วย `-`
+* ตัวอย่างเช่น `feature/add-review`
+
+## ข้อกำหนดของการเปิด Pull request
 
 ✅  feature —> dev / dev —> main
 
