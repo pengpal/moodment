@@ -12,6 +12,9 @@
 <img src="https://user-images.githubusercontent.com/56270434/150672682-16bd74a6-4797-4c83-b7b3-64291e20a6d7.jpg" alt=""  />
 
 ## Acceptance Tests
+
+[[View more Add or Delete Favorite Service Center Acceptance Tests|#]]
+
 <img src="https://user-images.githubusercontent.com/56270434/150673186-bc09e729-a935-4447-ada4-2fa5e090804e.jpg" alt=""  />
 
 
