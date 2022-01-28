@@ -14,9 +14,6 @@
 
 [[View more Search Service Center Acceptance Tests | #]]
 
-<img width="1112" alt="Screen Shot 2565-01-23 at 19 38 11" src="https://user-images.githubusercontent.com/56394181/150678752-33815cad-b6b8-428f-bee8-70e62ea8e842.png">
-
-
 ***
 
 <a href="#top">Back to top</a>
