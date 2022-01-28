@@ -11,5 +11,3 @@
 
 ## Acceptance Tests
 [[View more Add or Delete Favorite Service Center Acceptance Tests|#]]
-
-<img width="1112" alt="Screen Shot 2565-01-23 at 21 58 38" src="https://user-images.githubusercontent.com/56270434/150673186-bc09e729-a935-4447-ada4-2fa5e090804e.jpg" >
