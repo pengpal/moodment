@@ -1,7 +1,7 @@
 > Add Memory to Happy Box = อัปโหลดรูปภาพในพื้นที่สำหรับเก็บรูป/ความทรงจำที่มีความหมายของผู้ใช้
 
 ## User Flow
-<img src="https://user-images.githubusercontent.com/56313629/150676830-560416a7-0188-484c-87c7-e13cbe91937a.PNG" alt="" width="800" />
+<img width="1112" alt="Screen Shot 2565-01-23 at 21 58 38"  src="https://user-images.githubusercontent.com/56270434/151573600-fb550c21-8316-45e8-992f-a1811a03fbb1.jpg" >
 
 1. เมื่อ User เข้าใช้งานเว็บก็จะพบกับหน้า Main
 2. Click Profile tab เพื่อไปยังหน้าประวัติของผู้ใช้
@@ -10,13 +10,13 @@
 5. หน้าเว็บแสดง happy box แบบที่มีรูปภาพใหม่เพิ่มเข้าไปเรียบร้อย
 
 ## UI Flow
-<img src="https://user-images.githubusercontent.com/56313629/150676831-ed0c008b-e783-4888-a844-b109dad5ca9c.PNG" alt="" width="1000" />
+<img width="1112" alt="Screen Shot 2565-01-23 at 21 58 38"  src="https://user-images.githubusercontent.com/56270434/151574274-e8e27a38-627d-44af-902a-ea0fddef05b0.jpg">
 
 ## Acceptance Tests
 
 [[View more Add Memory to Happy Box Acceptance Tests | #]]
 
-<img src="https://user-images.githubusercontent.com/56313629/150676828-1edb9265-5b3c-42f0-b375-5f8e5865f328.PNG" alt="" width="1000" />
+<img width="1112" alt="Screen Shot 2565-01-23 at 21 58 38" src="https://user-images.githubusercontent.com/56313629/150676828-1edb9265-5b3c-42f0-b375-5f8e5865f328.PNG" >
 
 
 ***
