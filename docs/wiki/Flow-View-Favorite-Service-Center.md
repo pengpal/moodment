@@ -1,6 +1,6 @@
 > View Favorite Service Center = ผู้ใช้สามารถดูสถานที่ให้บริการด้านสุขภาพจิต (Service Center) ที่บันทึกไว้ในรายที่ชื่อชอบ (Favorite) ได้
 ## User Flow
-<img src="https://user-images.githubusercontent.com/56270434/150682869-d4958b52-0956-4ae5-9cf2-aebc59795859.jpg" alt=""  />
+<img width="1112" alt="Screen Shot 2565-01-23 at 21 58 38" src="https://user-images.githubusercontent.com/56270434/151563821-43508a6e-5bb9-4d31-8c17-628053a5b70f.jpg" >
 
 
 มีวิธีเข้าดูสถานที่ให้บริการด้านสุขภาพจิต (Service Center) ที่บันทึกไว้ในรายที่ชื่อชอบ 2 วิธี
@@ -17,7 +17,7 @@
 3. คลิกเลือก Filter Favorite เพื่อทำการเลือกดูแค่รายการที่ Service Center ที่บันทึกไว้
 
 ## UI Flow
-<img src="https://user-images.githubusercontent.com/56270434/150682923-2e15348b-5ca4-4e84-adc3-fc87234895c6.jpg" alt=""  />
+<img width="1112" alt="Screen Shot 2565-01-23 at 21 58 38"  src="https://user-images.githubusercontent.com/56270434/151564846-c9559f3f-42a8-425b-b4c8-f61a98497705.jpg" >
 
 ## Acceptance Tests
 <img src="https://user-images.githubusercontent.com/56270434/150682950-397308ac-3917-4d8e-a5a6-b4493db20e8f.jpg" alt=""  />
