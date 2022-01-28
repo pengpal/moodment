@@ -15,9 +15,6 @@
 
 [[View more Filter Service Center Acceptance Tests|#]]
 
-<img width="1112" alt="Screen Shot 2565-01-23 at 18 36 37" src="https://user-images.githubusercontent.com/56394181/150677135-9362f603-491e-41df-b777-87f7e8bae609.png">
-
-
 ***
 
 <a href="#top">Back to top</a>
