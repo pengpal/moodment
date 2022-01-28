@@ -16,9 +16,6 @@
 
 [[View more Add Memory to Happy Box Acceptance Tests | #]]
 
-<img width="1112" alt="Screen Shot 2565-01-23 at 21 58 38" src="https://user-images.githubusercontent.com/56313629/150676828-1edb9265-5b3c-42f0-b375-5f8e5865f328.PNG" >
-
-
 ***
 
 <a href="#top">Back to top</a>
