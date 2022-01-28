@@ -13,7 +13,7 @@
 
 ## Acceptance Tests
 
-[[View more Add Review Acceptance Tests|#]]
+[[View more Edit Review Acceptance Tests|#]]
 
 <img src="https://user-images.githubusercontent.com/56312673/150671334-e8d5863f-5cab-465b-8ffc-e7227bbcdcc5.PNG" alt=""  />
 
