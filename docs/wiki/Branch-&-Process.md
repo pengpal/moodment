@@ -1,10 +1,10 @@
 ## Working process 
 
 <p align="center">
-<img alt="" src="https://user-images.githubusercontent.com/56312673/151573837-8098b83b-a284-456f-b819-dc4789a33d47.png" >
+<img alt="" src="https://user-images.githubusercontent.com/56312673/151586323-87d821cd-0050-4f2d-9346-46d1c6ee9ea9.png" >
 </p>
 
-1. เริ่มจากสมาชิกแต่ละคนในทีม clone Main repository ไปที่ Local Repository ของแต่ละคนเพื่อทำงานตามที่ได้รับมอบหมาย
+1. เริ่มจากสมาชิกแต่ละคนในทีม clone Remote repository ไปที่ Local Repository ของแต่ละคนเพื่อทำงานตามที่ได้รับมอบหมาย
 2. ทำเสร็จแล้วก็ commit และ push ไปที่ Main repository
 
 ## Branch strategy
