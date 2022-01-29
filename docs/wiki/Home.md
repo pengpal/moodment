@@ -10,7 +10,7 @@
 - [Task 2](https://github.com/pengpal/moodment/blob/main/docs/wiki/Flow-of-MoodMent.md) Flow of MoodMent
 - [Task 3](https://github.com/pengpal/moodment/blob/main/docs/wiki/Commit-message-&-Branch-Strategy-&-GitHub-Working-Process.md) Commit Message & Branch Strategy & GitHub Working Process
     - [Commit Message](https://github.com/pengpal/moodment/blob/main/docs/wiki/Commit-Message.md)
-    - [Branch Strategy & GitHub Working Process](https://github.com/pengpal/moodment/blob/main/docs/wiki/Branch-&-GitHub-Working-Process.md)
+    - [Branch Strategy & GitHub Working Process](https://github.com/pengpal/moodment/blob/main/docs/wiki/Branch-Strategy-&-GitHub-Working-Process.md)
     - [MoodMent Flow Updated Version](https://github.com/pengpal/moodment/blob/main/docs/wiki/Flow-of-MoodMent.md)
 
 ## Table of Contents
