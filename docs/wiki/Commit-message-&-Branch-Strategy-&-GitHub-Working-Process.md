@@ -1,2 +1,0 @@
-* [Commit message](https://github.com/pengpal/moodment/blob/main/docs/wiki/Commit-Message.md)
-* [Branch & GitHub Working Process](https://github.com/pengpal/moodment/blob/main/docs/wiki/Branch-&-Process.md)
