@@ -19,19 +19,18 @@
 
 ### Frontend
 <p align="center">
-<img align="center" src="https://user-images.githubusercontent.com/56313629/151670462-69b2a430-f1bc-434a-b9fe-d756c8a8f14d.svg">
+<img width="600" src="https://user-images.githubusercontent.com/56313629/151670462-69b2a430-f1bc-434a-b9fe-d756c8a8f14d.svg">
 </p>
 
 <p align="center">
 <img width="1200" src="https://user-images.githubusercontent.com/56313629/151673641-2f499686-c6be-44c1-981e-0fb8683b90b8.jpg">
 </p>
 
+- [Ui For Frontend](https://miro.com/app/board/uXjVOR9ysJU=/)
+
 1. Design 
-
 2. เขียนโค้ดโดยใช้ React โดยเริ่มจากการสร้าง Component ที่จำเป็นและวาง Route ของแต่ละหน้า จากนั้นจึง Implement แต่ละหน้าตาม User Flow
-
 3. Test ใช้ Acceptance Test ในการตรวจสอบการทำงานของ Website ว่าตรงกับ Business Logic ของโปรเจคหรือไม่
-
 4. Deploy โดยใช้ Docker ในการ Deploy
 
 ### Backend
@@ -53,7 +52,13 @@
 
 ### Database
 
-> แปะรูป db  diagram ตรงนี้นะคะ
+<p align="center">
+
+<img width="750" src="https://user-images.githubusercontent.com/56394181/151676196-09323159-d5af-45e0-b3cf-f2915d5c943a.png" >
+
+</p>
+
+- [MoodMent DBdiagram](https://dbdiagram.io/d/61f3afe285022f4ee5071a24)
 
 Flow นี้มีการใช้ข้อมูลจากตาราง ดังนี้
 
