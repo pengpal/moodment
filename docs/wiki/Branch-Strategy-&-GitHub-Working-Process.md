@@ -45,3 +45,7 @@
 🚫  ห้ามปิด pull request จนกว่าจะรีวิวเรียบร้อยทั้งสองคน
 
 🚫  ห้ามปิด issue จนกว่าจะ pull request และ merge เรียบร้อย
+
+***
+
+<a href="#top">Back to top</a>
