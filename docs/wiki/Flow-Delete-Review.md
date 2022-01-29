@@ -15,6 +15,14 @@
 
 [[View more Delete Review Acceptance Tests|#]]
 
+## Technical
+
+### Frontend
+
+### Backend
+
+### Database
+
 ***
 
 <a href="#top">Back to top</a>
