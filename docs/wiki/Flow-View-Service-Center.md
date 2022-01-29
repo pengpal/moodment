@@ -18,29 +18,25 @@
 ## Technical
 
 ### Frontend
+<p align="center">
+<img align="center" src="https://user-images.githubusercontent.com/56313629/151670462-69b2a430-f1bc-434a-b9fe-d756c8a8f14d.svg">
+</p>
+
+<p align="center">
+<img width="1200" src="https://user-images.githubusercontent.com/56313629/151673641-2f499686-c6be-44c1-981e-0fb8683b90b8.jpg">
+</p>
+
+1. Design 
+
+2. เขียนโค้ดโดยใช้ React โดยเริ่มจากการสร้าง Component ที่จำเป็นและวาง Route ของแต่ละหน้า จากนั้นจึง Implement แต่ละหน้าตาม User Flow
+
+3. Test
+ใช้ Acceptance Test ในการตรวจสอบการทำงานของ Website ว่าตรงกับ Business Logic ของโปรเจคหรือไม่
+
+4. Deploy
+ใช้ Docker ในการ Deploy
 
 ### Backend
-* Main Page
-  * getProfile
-    * endpoint
-    ```
-    GET /profile
-    ```
-    * request `Bearier token`
-    * response
-    ```
-    {
-       "id": "67bdf890-21b6-4468-bf03-f70e42ad85c7",
-       "profile_image_id" : "ebc060b8-f3ea-4d8c-962a-f748911029e8",
-       "cover_image_id" : "fe60c0fd-7acd-425c-bf9c-afd3167eaec9",
-       "name" : "Maggie Navarro",
-       "email" : "orci.ut@yahoo.com",
-       "username" : "mggnvrr",
-       "bio" : "semper. Nam tempor diam dictum sapien. Aenean massa. Integer vitae"
-    }
-    ```
-* Service Center Page
-* Service Center Info Page
 
 ### Database
 
