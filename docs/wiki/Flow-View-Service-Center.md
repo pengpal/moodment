@@ -30,15 +30,39 @@
 
 2. เขียนโค้ดโดยใช้ React โดยเริ่มจากการสร้าง Component ที่จำเป็นและวาง Route ของแต่ละหน้า จากนั้นจึง Implement แต่ละหน้าตาม User Flow
 
-3. Test
-ใช้ Acceptance Test ในการตรวจสอบการทำงานของ Website ว่าตรงกับ Business Logic ของโปรเจคหรือไม่
+3. Test ใช้ Acceptance Test ในการตรวจสอบการทำงานของ Website ว่าตรงกับ Business Logic ของโปรเจคหรือไม่
 
-4. Deploy
-ใช้ Docker ในการ Deploy
+4. Deploy โดยใช้ Docker ในการ Deploy
 
 ### Backend
 
+1. Design API
+    * Main Page
+        * [getProfile](https://github.com/pengpal/moodment/blob/main/docs/wiki/API-document.md#getprofile)
+    * Service Center Page
+        * [getAllServiceCenter](https://github.com/pengpal/moodment/blob/main/docs/wiki/API-document.md#getallservicecenter)
+        * [getFavoriteByUserId](https://github.com/pengpal/moodment/blob/main/docs/wiki/API-document.md#getfavoritebyuserid)
+        * [getImageById](https://github.com/pengpal/moodment/blob/main/docs/wiki/API-document.md#getimagebyid)
+    * Service Center Info Page
+        * [getServiceCenterById](https://github.com/pengpal/moodment/blob/main/docs/wiki/API-document.md#getservicecenterbyid)
+        * [getReviewByServiceCenterId](https://github.com/pengpal/moodment/blob/main/docs/wiki/API-document.md#getreviewbyservicecenterid)
+        * [getImageById](https://github.com/pengpal/moodment/blob/main/docs/wiki/API-document.md#getimagebyid)
+2. เขียนโค้ดโดยใช้ NestJS
+3. Test API ด้วย Postman
+4. Deploy โดยใช้ Docker ในการ Deploy
+
 ### Database
+
+> แปะรูป db  diagram ตรงนี้นะคะ
+
+Flow นี้มีการใช้ข้อมูลจากตาราง ดังนี้
+
+* [USER Table]()
+* [SERVICE_CENTER Table]()
+* [REVIEW Table]()
+* [FAVORITE Table]()
+* [IMAGE Table]() 
+
 
 ***
 <a href="#top">Back to top</a>
