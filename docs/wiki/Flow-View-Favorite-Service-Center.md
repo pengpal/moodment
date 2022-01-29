@@ -23,5 +23,13 @@
 
 [[View more Favorite Service Center Acceptance Tests|#]]
 
+## Technical
+
+### Frontend
+
+### Backend
+
+### Database
+
 ***
 <a href="#top">Back to top</a>
