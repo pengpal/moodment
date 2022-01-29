@@ -379,9 +379,18 @@ GET /image/:id
 Authorization : Bearier token
 ```
 
+### request
+```
+path parameter : id of image
+```
+
 ### response
 > 200 ok
 
 ```
 รูปภาพที่ต้องการ
 ```
+
+---
+
+<a href="#top">Back to top</a>
