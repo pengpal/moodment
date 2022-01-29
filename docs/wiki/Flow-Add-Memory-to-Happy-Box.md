@@ -16,6 +16,14 @@
 
 [[View more Add Memory to Happy Box Acceptance Tests | #]]
 
+## Technical
+
+### Frontend
+
+### Backend
+
+### Database
+
 ***
 
 <a href="#top">Back to top</a>
