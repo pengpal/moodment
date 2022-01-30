@@ -24,6 +24,8 @@
 - [Flows](https://miro.com/app/board/o9J_loB3HvQ=/) in Miro
 - [Ui Design](https://www.figma.com/file/ZVOruBIkLgq1EYm4cbsrcD/MoodMent-web?node-id=0%3A1) in Figma
 - [Acceptance Test](#) in Google Sheet
+- [API document](https://github.com/pengpal/moodment/blob/main/docs/wiki/API-document.md) in Wiki
+- [DB document](https://github.com/pengpal/moodment/blob/main/docs/wiki/DB-document.md) in Wiki
 
 ***
 
