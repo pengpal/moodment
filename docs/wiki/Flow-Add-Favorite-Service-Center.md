@@ -16,6 +16,20 @@
 ## Technical
 
 ### Frontend
+<p align="center">
+<img width="600" src="https://user-images.githubusercontent.com/56270434/151692579-0a137ecf-9663-41e1-8e69-637aa8734c11.svg">
+</p>
+
+<p align="center">
+<img width="1200" src="https://user-images.githubusercontent.com/56313629/151673641-2f499686-c6be-44c1-981e-0fb8683b90b8.jpg">
+</p>
+
+- [Ui For Frontend](https://miro.com/app/board/uXjVOR9ysJU=/)
+
+1. Design 
+2. เขียนโค้ดโดยใช้ React โดยเริ่มจากการสร้าง Component ที่จำเป็นและวาง Route ของแต่ละหน้า จากนั้นจึง Implement แต่ละหน้าตาม User Flow
+3. Test ใช้ Acceptance Test ในการตรวจสอบการทำงานของ Website ว่าตรงกับ Business Logic ของโปรเจคหรือไม่
+4. Deploy โดยใช้ Docker ในการ Deploy
 
 ### Backend
 
