@@ -62,11 +62,11 @@
 
 Flow นี้มีการใช้ข้อมูลจากตาราง ดังนี้
 
-* [USER Table]()
-* [SERVICE_CENTER Table]()
-* [REVIEW Table]()
-* [FAVORITE Table]()
-* [IMAGE Table]() 
+* [USER Table](https://github.com/pengpal/moodment/blob/main/docs/wiki/DB-document.md#USER)
+* [SERVICE_CENTER Table](https://github.com/pengpal/moodment/blob/main/docs/wiki/DB-document.md#SERVICE_CENTER)
+* [REVIEW Table](https://github.com/pengpal/moodment/blob/main/docs/wiki/DB-document.md#review)
+* [FAVORITE Table](https://github.com/pengpal/moodment/blob/main/docs/wiki/DB-document.md#favorite)
+* [IMAGE Table](https://github.com/pengpal/moodment/blob/main/docs/wiki/DB-document.md#happy_box) 
 
 
 ***
