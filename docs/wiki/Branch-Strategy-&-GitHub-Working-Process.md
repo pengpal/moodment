@@ -10,6 +10,40 @@
 4. เปิด pull request เพื่อขอ merge feature/... branch เข้า dev branch ของ Remote Repository
 5. request reviewer 2 คน เมื่อรีวิวเรียบร้อยจึงทำการ merge
 
+## Branch Strategy
+
+> คือ สิ่งที่สมาชิกในทีมตกลงร่วมกันในเรื่องของรูปแบบการแยก Branch เพื่อให้มีรูปแบบการทำงานที่เหมาะสมกับทีมของตัวเอง ป้องกันปัญหาต่าง ๆ ที่อาจเกิดขึ้นได้เมื่อมีการทำงานร่วมกันหลายคนหรือเป็นงานที่มีขนาดใหญ่
+
+<p align="center">
+<img width="700" height="600" alt=""  src="https://user-images.githubusercontent.com/56312673/151573039-104336f2-1a11-4cd5-98e8-bb4cd11a4146.png" >
+</p>
+
+1. `main` : Branch หลัก เป็น branch หลักที่ถูกสร้างขึ้นมา โดย branch main นี้ ใช้สำหรับเก็บโปรเจคทั้งหมด
+2. `dev` : Branch สำหรับใช้ทำงาน และต้อง test ให้เรียบร้อยก่อนจะ merge เข้า main
+3. `feature/name-of-feature` : จะแตกออกมาจาก dev เพื่อทำแต่ละ feature และต้อง test feature เรียบร้อยก่อนจะ merge เข้า dev
+
+### **การตั้งชื่อ Branch**
+* ขึ้นต้นด้วย `feature/`
+* ตามด้วยชื่อที่ต้องการตั้ง เช่น name-of-feature โดยคั่นแต่ละคำด้วย `-`
+* ตัวอย่างเช่น `feature/add-review`
+
+## ข้อกำหนดของการเปิด Pull request
+
+✅  feature —> dev / dev —> main
+
+✅  ตั้งชื่อ title เกี่ยวกับสิ่งที่จะ merge ให้อ่านเข้าใจได้ง่าย
+
+✅  [optional] เขียน list ว่าทำอะไรไปบ้าง ควรเทสอะไรบ้าง ใน comment
+
+✅  request reviewer 2 คน จากทีมตัวเอง
+
+✅  pull request จะถูก merge โดย reviewer คนใดคนหนึ่ง (ตกลงกันเอง)
+
+🚫  feature —> main
+
+🚫  เจ้าของ pull request ห้าม merge ของตัวเอง
+
+🚫  ห้ามปิด pull request จนกว่าจะรีวิวเรียบร้อยทั้งสองคน
 
 
 ***
