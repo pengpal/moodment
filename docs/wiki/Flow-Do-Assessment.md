@@ -40,6 +40,8 @@
 
    * Main Page
      * [getProfile](https://github.com/pengpal/moodment/blob/main/docs/wiki/API-document.md#getprofile)
+   * All Page
+     * [getImageById](https://github.com/pengpal/moodment/blob/main/docs/wiki/API-document.md#getImageById)
 
 2. เขียนโค้ดโดยใช้ NestJS
 3. Test API ด้วย Postman
