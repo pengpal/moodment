@@ -41,11 +41,11 @@
     * Service Center Page
         * [getAllServiceCenter](https://github.com/pengpal/moodment/blob/main/docs/wiki/API-document.md#getallservicecenter)
         * [getFavoriteByUserId](https://github.com/pengpal/moodment/blob/main/docs/wiki/API-document.md#getfavoritebyuserid)
-        * [getImageById](https://github.com/pengpal/moodment/blob/main/docs/wiki/API-document.md#getimagebyid)
     * Service Center Info Page
         * [getServiceCenterById](https://github.com/pengpal/moodment/blob/main/docs/wiki/API-document.md#getservicecenterbyid)
         * [getReviewByServiceCenterId](https://github.com/pengpal/moodment/blob/main/docs/wiki/API-document.md#getreviewbyservicecenterid)
-        * [getImageById](https://github.com/pengpal/moodment/blob/main/docs/wiki/API-document.md#getimagebyid)
+   * All Page
+        * [getImageById](https://github.com/pengpal/moodment/blob/main/docs/wiki/API-document.md#getImageById)
 2. เขียนโค้ดโดยใช้ NestJS
 3. Test API ด้วย Postman
 4. Deploy โดยใช้ Docker ในการ Deploy
