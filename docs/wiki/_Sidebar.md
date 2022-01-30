@@ -17,3 +17,5 @@
 - [Project Requirements](https://github.com/pengpal/moodment/blob/main/docs/wiki/Project-Requirements.md)
 - [Flow of MoodMent](https://github.com/pengpal/moodment/blob/main/docs/wiki/Flow-of-MoodMent.md)
 - [Commit Message & Branch Strategy & GitHub Working Process](https://github.com/pengpal/moodment/blob/main/docs/wiki/Commit-message-&-Branch-Strategy-&-GitHub-Working-Process.md)
+- [API document](https://github.com/pengpal/moodment/blob/main/docs/wiki/API-document.md)
+- [DB document](https://github.com/pengpal/moodment/blob/main/docs/wiki/DB-document.md)
