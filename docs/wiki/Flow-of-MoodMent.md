@@ -7,8 +7,9 @@
 - ผู้ใช้สามารถ filter รูปแบบการให้บริการ (online/onsite)
   - [Flow Filter Service Center](https://github.com/pengpal/moodment/blob/main/docs/wiki/Flow-Filter-Service-Center.md)
 - ผู้ใช้สามารถกด favorite และดูสถานที่ให้บริการด้านสุขภาพจิตที่ favorite ได้
-  - [Flow Add/Delete Favorite Service Center](https://github.com/pengpal/moodment/blob/main/docs/wiki/Flow-Add-or-Delete-Favorite-Service-Center.md)
+  - [Flow Add Favorite Service Center](https://github.com/pengpal/moodment/blob/main/docs/wiki/Flow-Add-Favorite-Service-Center.md)
   - [Flow View Favorite Service Center](https://github.com/pengpal/moodment/blob/main/docs/wiki/Flow-View-Favorite-Service-Center.md)
+  - [Flow Delete Favorite Service Center](https://github.com/pengpal/moodment/blob/main/docs/wiki/Flow-Delete-Favorite-Service-Center.md)
 - ผู้ใช้สามารถเขียนรีวิว/แก้ไข/ลบรีวิว เกี่ยวกับสถานที่ให้บริการด้านสุขภาพจิตได้
   - [Flow Add Review](https://github.com/pengpal/moodment/blob/main/docs/wiki/Flow-Add-Review.md)
   - [Flow Edit Review](https://github.com/pengpal/moodment/blob/main/docs/wiki/Flow-Edit-Review.md)
