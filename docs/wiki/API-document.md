@@ -287,3 +287,110 @@ path parameter : id of favorite
 ### response
 > 200 ok
 
+## getHappyBox
+
+### endpoint
+```
+GET /happy_box
+```
+
+### header
+```
+Authorization : Bearier token
+```
+
+### response
+> 200 ok
+
+```
+[
+    "92a7927b-e39d-40d8-8d70-06d4b7636d7d",
+    "53e45439-e64d-4d1f-bdb3-a8a580daa294",
+    "713bb7b7-0694-4507-83e0-705341f10672"
+]
+```
+
+## createHappyBox
+
+### endpoint
+```
+POST /happy_box
+```
+
+### header
+```
+Authorization : Bearier token
+```
+
+### request
+```
+body
+{
+	"image" : "713bb7b7-0694-4507-83e0-705341f10672"
+}
+```
+
+### response
+> 200 ok
+
+```
+{
+	"id" : "bf42e51e-4e8e-43ec-b87c-acfa28c57c54"
+}
+```
+
+## uploadImage
+
+### endpoint
+```
+POST /upload
+```
+
+### header
+```
+Authorization : Bearier token
+```
+
+### request
+> form-data
+
+| KEY   | TYPE | VALUE     |
+| ----- | ---- | --------- |
+| image | file | 12345.jpg |
+
+### response
+> 200 ok
+
+```
+{
+	"id" : "713bb7b7-0694-4507-83e0-705341f10672"
+}
+```
+
+## getImageById
+
+### endpoint
+```
+GET /image/:id
+```
+
+### header
+```
+Authorization : Bearier token
+```
+
+### request
+```
+path parameter : id of image
+```
+
+### response
+> 200 ok
+
+```
+รูปภาพที่ต้องการ
+```
+
+---
+
+<a href="#top">Back to top</a>
