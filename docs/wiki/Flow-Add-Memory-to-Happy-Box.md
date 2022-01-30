@@ -54,6 +54,19 @@
 
 ### Database
 
-***
+<p align="center">
 
+<img width="750" src="https://user-images.githubusercontent.com/56394181/151676196-09323159-d5af-45e0-b3cf-f2915d5c943a.png" >
+
+</p>
+
+- [MoodMent DBdiagram](https://dbdiagram.io/d/61f3afe285022f4ee5071a24)
+
+Flow นี้มีการใช้ข้อมูลจากตาราง ดังนี้
+
+* [USER Table](https://github.com/pengpal/moodment/blob/main/docs/wiki/DB-document.md#USER)
+* [HAPPY_BOX Table](https://github.com/pengpal/moodment/blob/main/docs/wiki/DB-document.md#happy_box
+)
+* [IMAGE Table](https://github.com/pengpal/moodment/blob/main/docs/wiki/DB-document.md#happy_box) 
+***
 <a href="#top">Back to top</a>
