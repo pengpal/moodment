@@ -46,6 +46,9 @@
      * [getServiceCenterById](https://github.com/pengpal/moodment/blob/main/docs/wiki/API-document.md#getServiceCenterById)
      * [getReviewByServiceCenterId](https://github.com/pengpal/moodment/blob/main/docs/wiki/API-document.md#getReviewByServiceCenterId)
      * [createReview](https://github.com/pengpal/moodment/blob/main/docs/wiki/API-document.md#createReview)
+   * All Page
+     * [getImageById](https://github.com/pengpal/moodment/blob/main/docs/wiki/API-document.md#getImageById)
+
 2. เขียนโค้ดโดยใช้ NestJS
 3. Test API ด้วย Postman
 4. Deploy โดยใช้ Docker ในการ Deploy
