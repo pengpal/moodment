@@ -20,11 +20,11 @@
 
 ### Frontend
 <p align="center">
-<img width="600" src="https://user-images.githubusercontent.com/27803084/151697004-7416b902-07da-499b-9473-98780c9c52bb.svg">
+<img width="600" src="https://user-images.githubusercontent.com/27803084/151697491-134e80a9-6a2d-4caf-86fe-12f79958f7a5.svg">
 </p>
 
 <p align="center">
-<img width="1200" src="https://user-images.githubusercontent.com/27803084/151696324-81182d28-05a3-4bdc-b8ff-6e969701a0d6.png">
+<img width="1200" src="https://user-images.githubusercontent.com/27803084/151697620-ff745ff1-bf07-4984-9442-72aa8e61f837.png">
 </p>
 
 - [Ui For Frontend](https://miro.com/app/board/uXjVOR9ysJU=/)
