@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-<img width="1200" src="https://user-images.githubusercontent.com/56313629/151673641-2f499686-c6be-44c1-981e-0fb8683b90b8.jpg">
+<img width="1200" src="https://user-images.githubusercontent.com/27803084/151696324-81182d28-05a3-4bdc-b8ff-6e969701a0d6.png">
 </p>
 
 - [Ui For Frontend](https://miro.com/app/board/uXjVOR9ysJU=/)
