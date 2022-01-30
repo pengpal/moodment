@@ -11,6 +11,9 @@
 5. request reviewer 2 คน เมื่อรีวิวเรียบร้อยจึงทำการ merge
 
 ## Branch Strategy
+
+> คือ สิ่งที่สมาชิกในทีมตกลงร่วมกันในเรื่องของรูปแบบการแยก Branch เพื่อให้มีรูปแบบการทำงานที่เหมาะสมกับทีมของตัวเอง ป้องกันปัญหาต่าง ๆ ที่อาจเกิดขึ้นได้เมื่อมีการทำงานร่วมกันหลายคนหรือเป็นงานที่มีขนาดใหญ่
+
 <p align="center">
 <img width="700" height="600" alt=""  src="https://user-images.githubusercontent.com/56312673/151573039-104336f2-1a11-4cd5-98e8-bb4cd11a4146.png" >
 </p>
@@ -32,8 +35,6 @@
 
 ✅  [optional] เขียน list ว่าทำอะไรไปบ้าง ควรเทสอะไรบ้าง ใน comment
 
-✅  link pull request กับ issue
-
 ✅  request reviewer 2 คน จากทีมตัวเอง
 
 ✅  pull request จะถูก merge โดย reviewer คนใดคนหนึ่ง (ตกลงกันเอง)
@@ -44,7 +45,6 @@
 
 🚫  ห้ามปิด pull request จนกว่าจะรีวิวเรียบร้อยทั้งสองคน
 
-🚫  ห้ามปิด issue จนกว่าจะ pull request และ merge เรียบร้อย
 
 ***
 
