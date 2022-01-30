@@ -40,10 +40,13 @@
 
    * Main Page
      * [getProfile](https://github.com/pengpal/moodment/blob/main/docs/wiki/API-document.md#getprofile)
+     * [getImageById](https://github.com/pengpal/moodment/blob/main/docs/wiki/API-document.md#getImageById)
    * Profile Page
      * [getProfile](https://github.com/pengpal/moodment/blob/main/docs/wiki/API-document.md#getprofile)
      * [getHappyBox](https://github.com/pengpal/moodment/blob/main/docs/wiki/API-document.md#getHappyBox)
      * [createHappyBox](https://github.com/pengpal/moodment/blob/main/docs/wiki/API-document.md#createHappyBox)
+     * [getImageById](https://github.com/pengpal/moodment/blob/main/docs/wiki/API-document.md#getImageById)
+     * [uploadImage](https://github.com/pengpal/moodment/blob/main/docs/wiki/API-document.md#uploadImage)
 
 2. เขียนโค้ดโดยใช้ NestJS
 3. Test API ด้วย Postman
