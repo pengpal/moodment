@@ -15,7 +15,7 @@
 <img width="700" height="600" alt=""  src="https://user-images.githubusercontent.com/56312673/151573039-104336f2-1a11-4cd5-98e8-bb4cd11a4146.png" >
 </p>
 
-1. `main` : Branch หลัก
+1. `main` : Branch หลัก เป็น branch หลักที่ถูกสร้างขึ้นมา โดย branch main นี้ ใช้สำหรับเก็บโปรเจคทั้งหมด
 2. `dev` : Branch สำหรับใช้ทำงาน และต้อง test ให้เรียบร้อยก่อนจะ merge เข้า main
 3. `feature/name-of-feature` : จะแตกออกมาจาก dev เพื่อทำแต่ละ feature และต้อง test feature เรียบร้อยก่อนจะ merge เข้า dev
 
