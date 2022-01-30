@@ -29,6 +29,21 @@
 
 ### Backend
 
+1. Design API
+
+   * Main Page
+     * [getProfile](https://github.com/pengpal/moodment/blob/main/docs/wiki/API-document.md#getprofile)
+   * Service Center Page
+     * [getAllServiceCenter](https://github.com/pengpal/moodment/blob/main/docs/wiki/API-document.md#getAllServiceCenter)
+     * [getFavoriteByUserId](https://github.com/pengpal/moodment/blob/main/docs/wiki/API-document.md#getFavoriteByUserId)
+   * Profile Page
+     * [getProfile](https://github.com/pengpal/moodment/blob/main/docs/wiki/API-document.md#getprofile)
+     * [getFavoriteByUserId](https://github.com/pengpal/moodment/blob/main/docs/wiki/API-document.md#getFavoriteByUserId)
+
+2. เขียนโค้ดโดยใช้ NestJS
+3. Test API ด้วย Postman
+4. Deploy โดยใช้ Docker ในการ Deploy
+
 ### Database
 
 ***
