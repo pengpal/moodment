@@ -30,12 +30,12 @@ Authorization : Bearier token
 ### endpoint
 ```
 GET /service_center
-GET /service_center/?search='value'
+GET /service_center?search='value'
 ```
 
 ### request [optional]
 ```
-query parameter : search word
+query string : search word
 ```
 
 ### response
