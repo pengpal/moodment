@@ -98,7 +98,7 @@ path parameter : id of service_center
 
 ### endpoint
 ```
-GET /review/:serviceCenterId
+GET /review/:service_center_id
 ```
 
 ### request
