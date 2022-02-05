@@ -12,6 +12,7 @@
 7. กรณีที่ User เลือกดูสถานที่ให้บริการที่แนะนำ (Suggest Service Center) และทำการเลือกสถานที่ที่สนใจ ตัวเว็บไซต์ก็จะนำพาไปยังหน้ารายละเอียดของสถานที่บริการ
 
 ## UI Flow
+<img width="1112" alt="Screen Shot 2565-01-23 at 21 58 38" src="https://user-images.githubusercontent.com/56270434/152648839-8d452d00-3f9e-4d4b-8571-774f2e07cba7.jpg">
 
 ## Acceptance Tests
 
