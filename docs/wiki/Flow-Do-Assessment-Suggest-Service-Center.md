@@ -29,11 +29,33 @@
 <img width="1200" src="https://user-images.githubusercontent.com/56312650/152649877-2e42a6de-8308-4f53-9eab-93f57b2d4570.jpg">
 </p>
 
+- [Ui For Frontend](https://miro.com/app/board/uXjVOR9ysJU=/)
+
+1. Design 
+2. เขียนโค้ดโดยใช้ React โดยเริ่มจากการสร้าง Component ที่จำเป็นและวาง Route ของแต่ละหน้า จากนั้นจึง Implement แต่ละหน้าตาม User Flow
+3. Test ใช้ Acceptance Test ในการตรวจสอบการทำงานของ Website ว่าตรงกับ Business Logic ของโปรเจคหรือไม่
+4. Deploy โดยใช้ Docker ในการ Deploy
+
 ### Backend
+1. Design API
 
-  
+   * Main Page
+     * [getProfile](https://github.com/pengpal/moodment/blob/main/docs/wiki/API-document.md#getprofile)
+   * Result Page
+     * getServiceCenterByLocation
+   * Service Center Info Page
+     * [getServiceCenterById](https://github.com/pengpal/moodment/blob/main/docs/wiki/API-document.md#getServiceCenterById)
+     * [getReviewByServiceCenterId](https://github.com/pengpal/moodment/blob/main/docs/wiki/API-document.md#getReviewByServiceCenterId)
+   * All Page
+     * [getImageById](https://github.com/pengpal/moodment/blob/main/docs/wiki/API-document.md#getImageById)
 ### Database
+<p align="center">
 
+<img width="750" src="https://user-images.githubusercontent.com/56394181/151676196-09323159-d5af-45e0-b3cf-f2915d5c943a.png" >
+
+</p>
+
+- [MoodMent DBdiagram](https://dbdiagram.io/d/61f3afe285022f4ee5071a24)
 
 ***
 <a href="#top">Back to top</a>
