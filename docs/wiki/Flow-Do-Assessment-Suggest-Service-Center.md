@@ -24,7 +24,9 @@
 <p align="center">
 <img width="600" src="https://user-images.githubusercontent.com/56312650/152649331-e6e65e68-27fa-4fdb-aeeb-e30f42b9b542.svg">
 </p>
-
+<p align="center">
+<img width="1200" src="https://user-images.githubusercontent.com/56312650/152649715-636d900b-6aaf-4486-be32-e395382dc5f1.jpg">
+</p>
 ### Backend
 
   
