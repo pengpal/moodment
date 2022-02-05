@@ -1,7 +1,7 @@
 > 
 
 ## User Flow
-<img width="1112" alt="Screen Shot 2565-01-23 at 21 58 38" src="https://user-images.githubusercontent.com/56270434/152648104-e9806ff7-0ae8-4d6a-af73-b560737a837f.jpg">
+<img width="1112" alt="Screen Shot 2565-01-23 at 21 58 38" src="https://user-images.githubusercontent.com/56270434/152649222-035b3fa1-3b81-4e76-8c70-26d18172ec84.jpg">
 
 1. เมื่อ User เข้าใช้งานเว็บก็จะพบกับหน้า Main
 2. ในหน้า Main จะแสดง Assessment Modal
