@@ -20,7 +20,7 @@
 
 ### Frontend
 <p align="center">
-<img width="600" src="https://user-images.githubusercontent.com/56312650/152647748-a15ef766-fff2-4945-8233-3a52c97ca11a.svg">
+<img width="600" src="https://user-images.githubusercontent.com/56312650/152647908-5a1a80f3-d25c-4384-8b06-dcf40143fb72.svg">
 </p>
 
 ### Backend
