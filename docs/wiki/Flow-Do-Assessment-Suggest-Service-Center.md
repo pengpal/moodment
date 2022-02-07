@@ -16,7 +16,7 @@
 
 ## Acceptance Tests
 
-[[View more Service Center Acceptance Tests | #]]
+[[View more Assessment Acceptance Tests | #]]
 
 ## Technical
 
@@ -26,7 +26,7 @@
 </p>
 
 <p align="center">
-<img width="1200" src="https://user-images.githubusercontent.com/56270434/152809948-00ac72a3-959d-4c6d-b298-3708f371322e.jpg">
+<img width="1200" src="https://user-images.githubusercontent.com/56270434/152854713-49d4469f-58a1-421b-b110-578f9b6431e5.jpg">
 </p>
 
 - [Ui For Frontend](https://miro.com/app/board/uXjVOR9ysJU=/)
