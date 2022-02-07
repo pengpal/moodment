@@ -57,5 +57,13 @@
 
 - [MoodMent DBdiagram](https://dbdiagram.io/d/61f3afe285022f4ee5071a24)
 
+Flow นี้มีการใช้ข้อมูลจากตาราง ดังนี้
+
+* [USER Table](https://github.com/pengpal/moodment/blob/main/docs/wiki/DB-document.md#USER)
+* [SERVICE_CENTER Table](https://github.com/pengpal/moodment/blob/main/docs/wiki/DB-document.md#SERVICE_CENTER)
+* [REVIEW Table](https://github.com/pengpal/moodment/blob/main/docs/wiki/DB-document.md#review)
+* [FAVORITE Table](https://github.com/pengpal/moodment/blob/main/docs/wiki/DB-document.md#favorite)
+* [IMAGE Table](https://github.com/pengpal/moodment/blob/main/docs/wiki/DB-document.md#happy_box)
+
 ***
 <a href="#top">Back to top</a>
