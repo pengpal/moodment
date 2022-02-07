@@ -1,16 +1,19 @@
 ## getProfile
 
 ### endpoint
+
 ```
 GET /profile
 ```
 
 ### header
+
 ```
 Authorization : Bearier token
 ```
 
 ### response
+
 > 200 ok
 
 ```
@@ -28,17 +31,21 @@ Authorization : Bearier token
 ## getAllServiceCenter
 
 ### endpoint
+
 ```
 GET /service_center
 GET /service_center?search='value'
 ```
 
 ### request [optional]
+
 ```
-query string : search word
+query string
+search: คำที่ต้องการค้นหา
 ```
 
 ### response
+
 > 200 ok
 
 ```
@@ -56,7 +63,9 @@ query string : search word
         "phone" : "",
         "email" : "",
         "office_hours" : "ทุกวัน 8.00 - 23.00 น.",
-        "cost" : "1000 - 1500"
+        "cost" : "1000 - 1500",
+        "latitude": "13.7618",
+        "longitude": "100.5324"
     }
 ]
 ```
@@ -64,16 +73,19 @@ query string : search word
 ## getServiceCenterById
 
 ### endpoint
+
 ```
 GET /service_center/:id
 ```
 
 ### request
+
 ```
 path parameter : id of service_center
 ```
 
 ### response
+
 > 200 ok
 
 ```
@@ -90,23 +102,70 @@ path parameter : id of service_center
     "phone" : "",
     "email" : "",
     "office_hours" : "ทุกวัน 8.00 - 23.00 น.",
-    "cost" : "1000 - 1500"
+    "cost" : "1000 - 1500",
+    "latitude": "13.7618",
+    "longitude": "100.5324"
 }
+```
+
+## getServiceCenterByLocation
+
+### endpoint
+
+```
+GET /service_center/location?lat='value'&lon='value'
+```
+
+### request
+
+```
+query string
+lat: พิกัดละติจูดของผู้ใช้
+lon: พิกัดลองจิจูดของผู้ใช้
+```
+
+### response
+
+> 200 ok
+
+```
+[
+    {
+        "id": "610fe902-ce32-4646-b971-efa53cf521b4",
+        "image_id" : "39eaaa15-56c8-493f-b22b-354239d00436",
+        "name" : "OOCA",
+        "description" : "platform ปรึกษาจิตแพทย์ออนไลน์ ที่ช่วยให้คุณสามารถพูดคุยปัญหาคาใจกับจิตแพทย์และนักจิตวิทยาได้ผ่าน video call โดยเข้าใช้งานได้อย่างเป็นส่วนตัวและปลอดภัย ทุกที่ ทุกเวลา ผ่านคอมพิวเตอร์หรือโทรศัพท์มือถือของคุณ",
+        "address" : "",
+        "province" : "",
+        "type" : "ONLINE",
+        "website" : "https://www.ooca.co/",
+        "facebook" : "https://www.facebook.com/oocaok/",
+        "phone" : "",
+        "email" : "",
+        "office_hours" : "ทุกวัน 8.00 - 23.00 น.",
+        "cost" : "1000 - 1500",
+        "latitude": "13.7618",
+        "longitude": "100.5324"
+    }
+]
 ```
 
 ## getReviewByServiceCenterId
 
 ### endpoint
+
 ```
 GET /review/:service_center_id
 ```
 
 ### request
+
 ```
 path parameter : id of service_center
 ```
 
 ### response
+
 > 200 ok
 
 ```
@@ -132,16 +191,19 @@ path parameter : id of service_center
 ## createReview
 
 ### endpoint
+
 ```
 POST /review
 ```
 
 ### header
+
 ```
 Authorization : Bearier token
 ```
 
 ### request
+
 ```
 body
 {
@@ -151,6 +213,7 @@ body
 ```
 
 ### response
+
 > 200 ok
 
 ```
@@ -162,16 +225,19 @@ body
 ## updateReviewById
 
 ### endpoint
+
 ```
 PATCH /review/:id
 ```
 
 ### header
+
 ```
 Authorization : Bearier token
 ```
 
 ### request
+
 ```
 path parameter : id of review
 body
@@ -181,41 +247,49 @@ body
 ```
 
 ### response
+
 > 200 ok
 
 ## deleteReviewById
 
 ### endpoint
+
 ```
 DEL /review/:id
 ```
 
 ### header
+
 ```
 Authorization : Bearier token
 ```
 
 ### request
+
 ```
 path parameter : id of review
 ```
 
 ### response
+
 > 200 ok
 
 ## getFavoriteByUserId
 
 ### endpoint
+
 ```
 GET /favorite
 ```
 
 ### header
+
 ```
 Authorization : Bearier token
 ```
 
 ### response
+
 > 200 ok
 
 ```
@@ -233,7 +307,9 @@ Authorization : Bearier token
         "phone" : "",
         "email" : "",
         "office_hours" : "ทุกวัน 8.00 - 23.00 น.",
-        "cost" : "1000 - 1500"
+        "cost" : "1000 - 1500",
+        "latitude": "13.7618",
+        "longitude": "100.5324"
     }
 ]
 ```
@@ -241,16 +317,19 @@ Authorization : Bearier token
 ## createFavorite
 
 ### endpoint
+
 ```
 POST /favorite
 ```
 
 ### header
+
 ```
 Authorization : Bearier token
 ```
 
 ### request
+
 ```
 body
 {
@@ -259,6 +338,7 @@ body
 ```
 
 ### response
+
 > 200 ok
 
 ```
@@ -270,36 +350,43 @@ body
 ## deleteFavoriteById
 
 ### endpoint
+
 ```
 DEL /favorite/:id
 ```
 
 ### header
+
 ```
 Authorization : Bearier token
 ```
 
 ### request
+
 ```
 path parameter : id of favorite
 ```
 
 ### response
+
 > 200 ok
 
 ## getHappyBox
 
 ### endpoint
+
 ```
 GET /happy_box
 ```
 
 ### header
+
 ```
 Authorization : Bearier token
 ```
 
 ### response
+
 > 200 ok
 
 ```
@@ -313,16 +400,19 @@ Authorization : Bearier token
 ## createHappyBox
 
 ### endpoint
+
 ```
 POST /happy_box
 ```
 
 ### header
+
 ```
 Authorization : Bearier token
 ```
 
 ### request
+
 ```
 body
 {
@@ -331,6 +421,7 @@ body
 ```
 
 ### response
+
 > 200 ok
 
 ```
@@ -342,16 +433,19 @@ body
 ## uploadImage
 
 ### endpoint
+
 ```
 POST /upload
 ```
 
 ### header
+
 ```
 Authorization : Bearier token
 ```
 
 ### request
+
 > form-data
 
 | KEY   | TYPE | VALUE     |
@@ -359,6 +453,7 @@ Authorization : Bearier token
 | image | file | 12345.jpg |
 
 ### response
+
 > 200 ok
 
 ```
@@ -370,21 +465,25 @@ Authorization : Bearier token
 ## getImageById
 
 ### endpoint
+
 ```
 GET /image/:id
 ```
 
 ### header
+
 ```
 Authorization : Bearier token
 ```
 
 ### request
+
 ```
 path parameter : id of image
 ```
 
 ### response
+
 > 200 ok
 
 ```
