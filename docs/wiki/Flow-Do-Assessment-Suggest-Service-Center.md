@@ -42,7 +42,7 @@
    * Main Page
      * [getProfile](https://github.com/pengpal/moodment/blob/main/docs/wiki/API-document.md#getprofile)
    * Result Page
-     * getServiceCenterByLocation
+     * [getServiceCenterByLocation](https://github.com/pengpal/moodment/blob/main/docs/wiki/API-document.md#getServiceCenterByLocation)
    * Service Center Info Page
      * [getServiceCenterById](https://github.com/pengpal/moodment/blob/main/docs/wiki/API-document.md#getServiceCenterById)
      * [getReviewByServiceCenterId](https://github.com/pengpal/moodment/blob/main/docs/wiki/API-document.md#getReviewByServiceCenterId)
