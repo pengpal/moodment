@@ -9,7 +9,7 @@
 5. Click Delete 
 
 ## UI Flow
-<img width="1112" alt="Screen Shot 2565-01-23 at 21 58 38"  src="https://user-images.githubusercontent.com/56270434/151568940-e69fe300-a147-41ee-8784-ee267a654d6c.jpg" >
+<img width="1112" alt="Screen Shot 2565-01-23 at 21 58 38"  src="https://user-images.githubusercontent.com/56270434/152809526-9a3436f9-fea7-466c-8203-4d6a7ff1b4b9.jpg" >
 
 ## Acceptance Tests
 
@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-<img width="1200" src="https://user-images.githubusercontent.com/27803084/151696324-81182d28-05a3-4bdc-b8ff-6e969701a0d6.png">
+<img width="1200" src="https://user-images.githubusercontent.com/56270434/152805292-2438dce6-1048-4c15-89dd-0fbc99d3f533.jpg">
 </p>
 
 - [Ui For Frontend](https://miro.com/app/board/uXjVOR9ysJU=/)
