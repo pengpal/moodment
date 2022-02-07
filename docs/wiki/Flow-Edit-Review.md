@@ -9,7 +9,7 @@
 5. Click ปุ่ม Save เพื่อแก้ไข Review ในสถานที่ให้บริการด้านสุขภาพจิต (Service Center)
 
 ## UI Flow
-<img width="1112" alt="Screen Shot 2565-01-23 at 21 58 38"  src="https://user-images.githubusercontent.com/56270434/151567182-ecb5ea68-71cf-4596-8952-b42754e75d0a.jpg" >
+<img width="1112" alt="Screen Shot 2565-01-23 at 21 58 38"  src="https://user-images.githubusercontent.com/56270434/152808436-04736d6a-e4c8-449c-bc55-4e121c5df2f3.jpg" >
 
 ## Acceptance Tests
 
@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-<img width="1200" src="https://user-images.githubusercontent.com/27803084/151696324-81182d28-05a3-4bdc-b8ff-6e969701a0d6.png">
+<img width="1200" src="https://user-images.githubusercontent.com/56270434/152805292-2438dce6-1048-4c15-89dd-0fbc99d3f533.jpg">
 </p>
 
 - [Ui For Frontend](https://miro.com/app/board/uXjVOR9ysJU=/)
