@@ -8,7 +8,7 @@
 4. คลิก Favorite button เพื่อทำการลบบันทึก (Unfavorite) Service center นั้นจาก รายการที่ชื่อชอบ (Favorite) 
 
 ## UI Flow
-<img width="1112" alt="Screen Shot 2565-01-23 at 21 58 38" src="https://user-images.githubusercontent.com/56270434/151578923-9e019a04-14a6-4a8e-939f-ee19c1dd1e78.jpg" >
+<img width="1112" alt="Screen Shot 2565-01-23 at 21 58 38" src="https://user-images.githubusercontent.com/56270434/152807433-f91c0d2a-4c03-42bf-85a4-9ebf2e6bedf7.jpg" >
 
 ## Acceptance Tests
 [[View more Add or Delete Favorite Service Center Acceptance Tests|#]]
@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-<img width="1200" src="https://user-images.githubusercontent.com/56313629/151673641-2f499686-c6be-44c1-981e-0fb8683b90b8.jpg">
+<img width="1200" src="https://user-images.githubusercontent.com/56270434/152806500-d68d88e2-dd5a-4665-be2b-ced27d35719d.jpg">
 </p>
 
 - [Ui For Frontend](https://miro.com/app/board/uXjVOR9ysJU=/)
