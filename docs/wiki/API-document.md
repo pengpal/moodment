@@ -64,8 +64,8 @@ search: คำที่ต้องการค้นหา
         "email" : "",
         "office_hours" : "ทุกวัน 8.00 - 23.00 น.",
         "cost" : "1000 - 1500",
-        "latitude": "13.7618",
-        "longitude": "100.5324"
+        "latitude": "13.7246709",
+        "longitude": "100.7705002"
     }
 ]
 ```
@@ -103,8 +103,8 @@ path parameter : id of service_center
     "email" : "",
     "office_hours" : "ทุกวัน 8.00 - 23.00 น.",
     "cost" : "1000 - 1500",
-    "latitude": "13.7618",
-    "longitude": "100.5324"
+    "latitude": "13.7246709",
+    "longitude": "100.7705002"
 }
 ```
 
@@ -144,8 +144,8 @@ lon: พิกัดลองจิจูดของผู้ใช้
         "email" : "",
         "office_hours" : "ทุกวัน 8.00 - 23.00 น.",
         "cost" : "1000 - 1500",
-        "latitude": "13.7618",
-        "longitude": "100.5324"
+        "latitude": "13.7246709",
+        "longitude": "100.7705002"
     }
 ]
 ```
@@ -308,8 +308,8 @@ Authorization : Bearier token
         "email" : "",
         "office_hours" : "ทุกวัน 8.00 - 23.00 น.",
         "cost" : "1000 - 1500",
-        "latitude": "13.7618",
-        "longitude": "100.5324"
+        "latitude": "13.7246709",
+        "longitude": "100.7705002"
     }
 ]
 ```
