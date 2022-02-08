@@ -16,7 +16,7 @@
 
 ## Acceptance Tests
 
-[[View more Assessment Acceptance Tests | #]]
+[[View more Do Assessment Suggest Service Center Acceptance Tests | #]]
 
 ## Technical
 
