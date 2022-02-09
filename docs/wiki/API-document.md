@@ -435,7 +435,7 @@ body
 ### endpoint
 
 ```
-POST /upload
+POST /image
 ```
 
 ### header
