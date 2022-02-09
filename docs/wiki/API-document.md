@@ -279,7 +279,7 @@ path parameter : id of review
 ### endpoint
 
 ```
-GET /favorite
+GET /favorite/:id
 ```
 
 ### header
