@@ -3,7 +3,7 @@
 ### endpoint
 
 ```
-GET /profile
+GET /user/profile
 ```
 
 ### header
@@ -19,8 +19,8 @@ Authorization : Bearier token
 ```
 {
     "id": "67bdf890-21b6-4468-bf03-f70e42ad85c7",
-    "profile_image_id" : "ebc060b8-f3ea-4d8c-962a-f748911029e8",
-    "cover_image_id" : "fe60c0fd-7acd-425c-bf9c-afd3167eaec9",
+    "profile_image_url" : "https://example-profile.nyc3.digitaloceanspaces.com",
+    "cover_image_url" : "https://example-cover.nyc3.digitaloceanspaces.com",
     "name" : "Maggie Navarro",
     "email" : "orci.ut@yahoo.com",
     "username" : "mggnvrr",
@@ -52,7 +52,7 @@ search: คำที่ต้องการค้นหา
 [
     {
         "id": "610fe902-ce32-4646-b971-efa53cf521b4",
-        "image_id" : "39eaaa15-56c8-493f-b22b-354239d00436",
+        "image_url" : "https://example-space-name.nyc3.digitaloceanspaces.com",
         "name" : "OOCA",
         "description" : "platform ปรึกษาจิตแพทย์ออนไลน์ ที่ช่วยให้คุณสามารถพูดคุยปัญหาคาใจกับจิตแพทย์และนักจิตวิทยาได้ผ่าน video call โดยเข้าใช้งานได้อย่างเป็นส่วนตัวและปลอดภัย ทุกที่ ทุกเวลา ผ่านคอมพิวเตอร์หรือโทรศัพท์มือถือของคุณ",
         "address" : "",
@@ -91,7 +91,7 @@ path parameter : id of service_center
 ```
 {
     "id": "610fe902-ce32-4646-b971-efa53cf521b4",
-    "image_id" : "39eaaa15-56c8-493f-b22b-354239d00436",
+    "image_url" : "https://example-space-name.nyc3.digitaloceanspaces.com",
     "name" : "OOCA",
     "description" : "platform ปรึกษาจิตแพทย์ออนไลน์ ที่ช่วยให้คุณสามารถพูดคุยปัญหาคาใจกับจิตแพทย์และนักจิตวิทยาได้ผ่าน video call โดยเข้าใช้งานได้อย่างเป็นส่วนตัวและปลอดภัย ทุกที่ ทุกเวลา ผ่านคอมพิวเตอร์หรือโทรศัพท์มือถือของคุณ",
     "address" : "",
@@ -132,7 +132,7 @@ lon: พิกัดลองจิจูดของผู้ใช้
 [
     {
         "id": "610fe902-ce32-4646-b971-efa53cf521b4",
-        "image_id" : "39eaaa15-56c8-493f-b22b-354239d00436",
+        "image_url" : "https://example-space-name.nyc3.digitaloceanspaces.com",
         "name" : "OOCA",
         "description" : "platform ปรึกษาจิตแพทย์ออนไลน์ ที่ช่วยให้คุณสามารถพูดคุยปัญหาคาใจกับจิตแพทย์และนักจิตวิทยาได้ผ่าน video call โดยเข้าใช้งานได้อย่างเป็นส่วนตัวและปลอดภัย ทุกที่ ทุกเวลา ผ่านคอมพิวเตอร์หรือโทรศัพท์มือถือของคุณ",
         "address" : "",
@@ -177,8 +177,8 @@ path parameter : id of service_center
         "create_at": "2022-01-20 11:45:29.232551",
         "user" : {
             "id": "67bdf890-21b6-4468-bf03-f70e42ad85c7",
-            "profile_image_id" : "ebc060b8-f3ea-4d8c-962a-f748911029e8",
-            "cover_image_id" : "fe60c0fd-7acd-425c-bf9c-afd3167eaec9",
+            "profile_image_url" : "https://example-profile.nyc3.digitaloceanspaces.com",
+            "cover_image_url" : "https://example-cover.nyc3.digitaloceanspaces.com",
             "name" : "Maggie Navarro",
             "email" : "orci.ut@yahoo.com",
             "username" : "mggnvrr",
@@ -296,7 +296,7 @@ Authorization : Bearier token
 [
     {
         "id": "610fe902-ce32-4646-b971-efa53cf521b4",
-        "image_id" : "39eaaa15-56c8-493f-b22b-354239d00436",
+        "image_url" : "https://example-space-name.nyc3.digitaloceanspaces.com",
         "name" : "OOCA",
         "description" : "platform ปรึกษาจิตแพทย์ออนไลน์ ที่ช่วยให้คุณสามารถพูดคุยปัญหาคาใจกับจิตแพทย์และนักจิตวิทยาได้ผ่าน video call โดยเข้าใช้งานได้อย่างเป็นส่วนตัวและปลอดภัย ทุกที่ ทุกเวลา ผ่านคอมพิวเตอร์หรือโทรศัพท์มือถือของคุณ",
         "address" : "",
@@ -391,9 +391,9 @@ Authorization : Bearier token
 
 ```
 [
-    "92a7927b-e39d-40d8-8d70-06d4b7636d7d",
-    "53e45439-e64d-4d1f-bdb3-a8a580daa294",
-    "713bb7b7-0694-4507-83e0-705341f10672"
+    "https://example-space-name1.nyc3.digitaloceanspaces.com",
+    "https://example-space-name2.nyc3.digitaloceanspaces.com",
+    "https://example-space-name3.nyc3.digitaloceanspaces.com"
 ]
 ```
 
@@ -416,7 +416,7 @@ Authorization : Bearier token
 ```
 body
 {
-	"image" : "713bb7b7-0694-4507-83e0-705341f10672"
+	"image" : "https://example-space-name1.nyc3.digitaloceanspaces.com"
 }
 ```
 
@@ -428,66 +428,6 @@ body
 {
 	"id" : "bf42e51e-4e8e-43ec-b87c-acfa28c57c54"
 }
-```
-
-## uploadImage
-
-### endpoint
-
-```
-POST /image
-```
-
-### header
-
-```
-Authorization : Bearier token
-```
-
-### request
-
-> form-data
-
-| KEY   | TYPE | VALUE     |
-| ----- | ---- | --------- |
-| image | file | 12345.jpg |
-
-### response
-
-> 200 ok
-
-```
-{
-	"id" : "713bb7b7-0694-4507-83e0-705341f10672"
-}
-```
-
-## getImageById
-
-### endpoint
-
-```
-GET /image/:id
-```
-
-### header
-
-```
-Authorization : Bearier token
-```
-
-### request
-
-```
-path parameter : id of image
-```
-
-### response
-
-> 200 ok
-
-```
-รูปภาพที่ต้องการ
 ```
 
 ---
