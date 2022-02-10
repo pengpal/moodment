@@ -46,8 +46,6 @@
      * [getServiceCenterById](https://github.com/pengpal/moodment/blob/main/docs/wiki/API-document.md#getServiceCenterById)
      * [getReviewByServiceCenterId](https://github.com/pengpal/moodment/blob/main/docs/wiki/API-document.md#getReviewByServiceCenterId)
      * [deleteReviewById](https://github.com/pengpal/moodment/blob/main/docs/wiki/API-document.md#deleteReviewById)
-   * All Page
-     * [getImageById](https://github.com/pengpal/moodment/blob/main/docs/wiki/API-document.md#getImageById)
 
 2. เขียนโค้ดโดยใช้ NestJS
 3. Test API ด้วย Postman
@@ -57,7 +55,7 @@
 
 <p align="center">
 
-<img width="750" src="https://user-images.githubusercontent.com/56312673/152791444-0b705bb2-3525-400a-aae2-e12f6f70b7d2.png" >
+<img width="750" src="https://user-images.githubusercontent.com/56394181/153286327-9d026d8d-5de5-4996-802f-59a36f7d094b.png" >
 
 </p>
 
@@ -69,7 +67,6 @@ Flow นี้มีการใช้ข้อมูลจากตาราง
 * [SERVICE_CENTER Table](https://github.com/pengpal/moodment/blob/main/docs/wiki/DB-document.md#SERVICE_CENTER)
 * [REVIEW Table](https://github.com/pengpal/moodment/blob/main/docs/wiki/DB-document.md#review)
 * [FAVORITE Table](https://github.com/pengpal/moodment/blob/main/docs/wiki/DB-document.md#favorite)
-* [IMAGE Table](https://github.com/pengpal/moodment/blob/main/docs/wiki/DB-document.md#happy_box)
 
 
 ***
