@@ -69,6 +69,11 @@ Flow นี้มีการใช้ข้อมูลจากตาราง
 
 ## Deployment on Target Server
 - [Deploy on DigitalOcean](https://www.digitalocean.com/)
+1. เขียน GitHub Action สำหรับการ Continuous Delivery และ Continuous Deployment
+2. Setting Infrastructure บน DigitalOcean โดยติดตั้ง Docker
+3. Run Container Traefik สำหรับทำ Reverse proxy
+4. สร้าง docker-compose สำหรับรัน front-end และ back-end
+> GitHub Action จะรันก็ต่อเมื่อมีการ create releases
 - [Visit MoodMent Here!](https://moodment.ourweus.space/)
 ---
 
