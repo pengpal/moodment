@@ -9,8 +9,9 @@
   * [Target Server](https://github.com/pengpal/moodment/blob/main/docs/wiki/Flow-Do-Assessment-Suggest-Service-Center.md#deployment-on-target-server)
 
 ### Demo and Review
-  * [Demo Video]()
+  * [Demo Video](https://www.youtube.com/watch?v=Xu_7dodrbgU)
   * [Acceptance Test](#) in Google Sheet
+  * [Review]()
 
 ### Coding With Team
   * [Commit Message](https://github.com/pengpal/moodment/blob/main/docs/wiki/Commit-Message.md)
