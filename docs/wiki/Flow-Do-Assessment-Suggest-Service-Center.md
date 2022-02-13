@@ -68,7 +68,7 @@ Flow นี้มีการใช้ข้อมูลจากตาราง
 - [FAVORITE Table](https://github.com/pengpal/moodment/blob/main/docs/wiki/DB-document.md#favorite)
 
 ## Deployment on Target Server
-- Deploy on DigitalOcean
+- [Deploy on DigitalOcean](https://www.digitalocean.com/)
 - [Visit MoodMent Here!](https://moodment.ourweus.space/)
 ---
 
