@@ -297,10 +297,7 @@ Authorization : Bearier token
     {
         "id": "610fe902-ce32-4646-b971-efa53cf521b4",
         "image_url" : "https://example-space-name.nyc3.digitaloceanspaces.com",
-        "name" : "OOCA",
-        "description" : "platform ปรึกษาจิตแพทย์ออนไลน์ ที่ช่วยให้คุณสามารถพูดคุยปัญหาคาใจกับจิตแพทย์และนักจิตวิทยาได้ผ่าน video call โดยเข้าใช้งานได้อย่างเป็นส่วนตัวและปลอดภัย ทุกที่ ทุกเวลา ผ่านคอมพิวเตอร์หรือโทรศัพท์มือถือของคุณ",
-        "address" : "",
-        "province" : "",
+.
         "type" : "ONLINE",
         "website" : "https://www.ooca.co/",
         "facebook" : "https://www.facebook.com/oocaok/",
