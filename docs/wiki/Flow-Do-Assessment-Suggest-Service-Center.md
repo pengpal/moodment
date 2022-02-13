@@ -14,7 +14,7 @@
 
 ## UI Flow
 
-<img width="1112" alt="Screen Shot 2565-01-23 at 21 58 38" src="https://user-images.githubusercontent.com/56270434/152650636-c279729a-28ed-45a1-9700-0a0a2aa3a044.jpg">
+<img width="1112" alt="Screen Shot 2565-01-23 at 21 58 38" src="https://user-images.githubusercontent.com/56270434/153755780-1145114e-3ea8-466f-98fa-fb0e55b99a81.jpg">
 
 ## Acceptance Tests
 
@@ -29,7 +29,7 @@
 </p>
 
 <p align="center">
-<img width="1200" src="https://user-images.githubusercontent.com/56270434/152854713-49d4469f-58a1-421b-b110-578f9b6431e5.jpg">
+<img width="1200" src="https://user-images.githubusercontent.com/56270434/153755776-31e108c3-e35f-4699-a746-459172471a93.jpg">
 </p>
 
 - [Ui For Frontend](https://miro.com/app/board/uXjVOR9ysJU=/)
