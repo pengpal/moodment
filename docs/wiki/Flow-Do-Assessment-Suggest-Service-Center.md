@@ -72,3 +72,18 @@ Flow นี้มีการใช้ข้อมูลจากตาราง
 1. เขียน GitHub Action สำหรับการ Continuous Delivery และ Continuous Deployment
 2. Setting Infrastructure บน DigitalOcean โดยติดตั้ง Docker
 3. Run Container Traefik สำหรับทำ Reverse proxy
+4. สร้าง docker-compose สำหรับรัน front-end และ back-end
+> GitHub Action จะรันก็ต่อเมื่อมีการ create releases
+- [Visit MoodMent Here!](https://moodment.ourweus.space/)
+
+## Review
+* Navbar ยังแสดงผลได้ไม่ถูกต้อง ในส่วนที่เป็นเส้นใต้ชื่อหน้า
+* Result Modal มีขนาดที่ไม่พอดีสำหรับขนาดหน้าจอบางเครื่อง
+* กรณีที่อินเทอร์เน็ตช้า การโหลดแผนที่จะต้องใช้เวลาประมาณหนึ่ง
+* ยังขาดการทำ Skeleton เพื่อรอการ fetch ข้อมูล
+* [Acceptance Test](#) in Google Sheet
+
+
+---
+
+<a href="#top">Back to top</a>
