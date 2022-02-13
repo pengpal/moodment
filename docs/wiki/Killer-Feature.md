@@ -6,3 +6,12 @@
 
 ### Deployment on Target Server
   * [MoodMent Website](https://github.com/pengpal/moodment)
+* [Target Server](https://github.com/pengpal/moodment/blob/main/docs/wiki/Flow-Do-Assessment-Suggest-Service-Center.md#deployment-on-target-server)
+
+### Demo and Review
+  * [Demo Video]()
+  * [Acceptance Test](#) in Google Sheet
+
+### Coding With Team
+  * [Commit Message](https://github.com/pengpal/moodment/blob/main/docs/wiki/Commit-Message.md)
+  * [Branch Strategy](https://github.com/pengpal/moodment/blob/main/docs/wiki/Branch-Strategy-&-GitHub-Working-Process.md#github-working-process)
