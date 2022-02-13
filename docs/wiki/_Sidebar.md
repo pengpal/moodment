@@ -6,10 +6,12 @@
 - [Task 1](https://github.com/pengpal/moodment/blob/main/docs/wiki/Project-Management-Tools.md) Project Management Tools
 - [Task 2](https://github.com/pengpal/moodment/blob/main/docs/wiki/Flow-of-MoodMent.md) Flow of MoodMent
 - [Task 3](https://github.com/pengpal/moodment/blob/main/docs/wiki/Commit-message-&-Branch-Strategy-&-GitHub-Working-Process.md) Commit Message & Branch Strategy & GitHub Working Process
-    - [Commit Message](https://github.com/pengpal/moodment/blob/main/docs/wiki/Commit-Message.md)
-    - [Branch Strategy & GitHub Working Process](https://github.com/pengpal/moodment/blob/main/docs/wiki/Branch-Strategy-&-GitHub-Working-Process.md)
-    - [MoodMent Flow Updated Version](https://github.com/pengpal/moodment/blob/main/docs/wiki/Flow-of-MoodMent.md)
 - [Task 4](https://github.com/pengpal/moodment/blob/main/docs/wiki/Flow-Do-Assessment-Suggest-Service-Center.md) Killer Feature
+    - [Killer Feature](https://github.com/pengpal/moodment/blob/main/docs/wiki/Flow-Do-Assessment-Suggest-Service-Center.md)
+    - [List of Tasks](https://ourweus.atlassian.net/jira/software/projects/MM/boards/1/roadmap?selectedIssue=MM-79)
+    - [Deployment on Target Server]()
+    - [Demo and Review]()
+    - [Coding With Team](https://github.com/pengpal/moodment/blob/main/docs/wiki/Commit-message-&-Branch-Strategy-&-GitHub-Working-Process.md)
 
 ## Contents
 
