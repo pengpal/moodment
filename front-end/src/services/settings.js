@@ -1,5 +1,5 @@
 const service ={
-  BASE_URL : 'https://moodment.co.th',
+  BASE_URL : 'http://localhost:8080',
 
 }
 export default service
