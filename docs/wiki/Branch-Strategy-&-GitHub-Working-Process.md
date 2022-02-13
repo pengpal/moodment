@@ -29,7 +29,7 @@
 
 ## ข้อกำหนดของการเปิด Pull request
 
-✅  feature —> dev / dev —> main
+✅  feature —> dev
 
 ✅  ตั้งชื่อ title เกี่ยวกับสิ่งที่จะ merge ให้อ่านเข้าใจได้ง่าย
 
