@@ -67,9 +67,6 @@ Flow นี้มีการใช้ข้อมูลจากตาราง
 - [REVIEW Table](https://github.com/pengpal/moodment/blob/main/docs/wiki/DB-document.md#review)
 - [FAVORITE Table](https://github.com/pengpal/moodment/blob/main/docs/wiki/DB-document.md#favorite)
 
-## List of Tasks
-[Visit Our Project Roadmap To View List of Tasks](https://ourweus.atlassian.net/jira/software/projects/MM/boards/1/roadmap?selectedIssue=MM-79)
-
 ## Deployment on Target Server
 
 ---
