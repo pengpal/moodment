@@ -15,3 +15,4 @@
 ### Coding With Team
   * [Commit Message](https://github.com/pengpal/moodment/blob/main/docs/wiki/Commit-Message.md)
   * [Branch Strategy](https://github.com/pengpal/moodment/blob/main/docs/wiki/Branch-Strategy-&-GitHub-Working-Process.md#github-working-process)
+  * [GitHub Working Process](GitHub Working Process)
