@@ -63,7 +63,7 @@
 ### API Get Service Center By Id
 
 * Controller Layer
-   * เป็น API ของ Service Center Info Page มีการรับข้อมูลและส่งข้อมูลให้กับฝั่งของ User โดยข้อมูลที่รับมาคือ Id ของ ServiceCenter โดยจะนำข้อมูลไปค้นหา Review ServiceCenter ที่ตรงกับ User ต้องการใน Database และส่งข้อมูลของ ServiceCenter มาแสดงยังฝั่งของ Frontend
+   * เป็น API ของ Service Center Info Page มีการรับข้อมูลและส่งข้อมูลให้กับฝั่งของ User โดยข้อมูลที่รับมาคือ id ของ ServiceCenter โดยจะนำ id ไปค้นหาใน Database และส่งข้อมูลของ ServiceCenter ที่ตรงตาม id นั้น มาแสดงยังฝั่งของ Frontend
 * Service Layer
    * `function getServiceCenterById` นำ id ของ ServiceCenter ไปค้นหาใน Database เพื่อดูข้อมูลของ ServiceCenter นั้น
 * Data Access Layer
@@ -72,7 +72,7 @@
 ### API Get Review By Service Center Id
 
 * Controller Layer
-   * เป็น API ของ Service Center Info Page มีการรับข้อมูลและส่งข้อมูลให้กับฝั่งของ User โดยข้อมูลที่รับมาคือ Id ของ ServiceCenter โดยจะนำข้อมูลไปค้นหา Review ServiceCenter ที่ตรงกับ User ต้องการใน Database และส่งข้อมูลของ ServiceCenter มาแสดงยังฝั่งของ Frontend
+   * เป็น API ของ Service Center Info Page มีการรับข้อมูลและส่งข้อมูลให้กับฝั่งของ User โดยข้อมูลที่รับมาคือ id ของ ServiceCenter โดยจะนำ id ไปค้นหา Review ของ ServiceCenter ใน Database และส่งข้อมูลของ ServiceCenter ที่ตรงตาม id นั้น มาแสดงยังฝั่งของ Frontend
 * Service Layer
    * `function getReviewByServiceCenterId` นำ id ของ ServiceCenter ไปค้นหาใน Database เพื่อดูข้อมูล Review ของ ServiceCenter นั้น
 * Data Access Layer
