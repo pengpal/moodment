@@ -1,8 +1,8 @@
 ## Frontend
 <img src="https://user-images.githubusercontent.com/56312673/154850936-e6394fc7-6508-4aef-ad74-98693760b41d.jpg">
 
-### ??? (Protocal)
-* ...
+### HTML Protocol
+* React จะประมวลผลออกมาให้เป็นหน้าต่าง UI เพื่อติดต่อกับ User ซึ่งจะทำให้ผู้ใช้งานสามารถเข้าถึง เว็บไซต์ในหน้าต่างๆได้
 
 ### App.js
 * ส่วนที่แสดงผล Component ต่าง ๆ ด้วยที่ React จะมีการจัดในรูปแบบเป็นลำดับชั้น App.js จึงเป็น Component บนสุดในลำดับชั้น และจะมีการ render ตามที่ได้ทำการกำหนดไว้ใน Router 
