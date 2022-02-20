@@ -1,0 +1,60 @@
+### Tools ที่ใช้
+- Unit Testing
+  - Frontend : Jest
+  - Backend : Jest
+- Integration Testing
+  - Frontend : Cypress
+  - Backend : Jest
+- Component Testing
+  - Frontend : Cypress
+- End-to-End Testing : Cypress
+
+***
+
+### Unit Testing
+  - Frontend
+    - Home.js
+      - Request user current location ได้
+      - ถ้าเป็นผู้ใช้ที่ไม่เคยทำแบบประเมินมาก่อน หน้า Home จะต้องแสดง Modal ให้ทำแบบประเมิน
+      - ที่ Modal ให้ทำแบบประเมิน ปุ่ม 'Start an Assessment' สามารถกดเพื่อไปหน้า Assessment ได้
+      - ปุ่ม 'Make an Assessment' สามารถกดเพื่อไปหน้า Assessment ได้
+    - DisclaimerModal.js
+      - กดปุ่ม 'ยอมรับ' แล้ว Modal จะถูกปิด
+      - กดปุ่ม 'ไม่ยอมรับ' แล้วจะต้องแสดงหน้า Home
+    - Assessment.js
+      - เมื่อตอบคำถามครบทุกข้อและกดปุ่ม 'Submit' Result Modal จะแสดงผลขึ้นมา
+      - ถ้าตอบคำถามไม่ครบและกดปุ่ม 'Submit' จะมี Alert แจ้งขึ้นมาให้ตอบคำถามให้ครบ
+    - ResultModal.js
+      - ประมวลผลและแสดงผลแบบประเมินตาม Logic
+      - กดปุ่ม 'Back to Home' เพื่อกลับไปยังหน้า Home
+      - แสดงสถานที่ให้บริการที่ใกล้กับผู้ใช้ด้วยข้อมูลที่ถูกต้อง
+      - เมื่อกดที่สถานที่ให้บริการที่แนะนำจะแสดงหน้า Service Center Info Page ของสถานที่นั้นขึ้นมา
+    - ServiceCenterInfo.js
+      - แสดงรายละเอียดสถานที่ให้บริการถูก id
+  - Backend
+
+***
+
+### Integration Testing
+  - Frontend
+    - Home
+      - เมื่อกดปุ่ม 'Start an Assessment' และ 'Make an Assessment' Service จะไปเรียก Path /Assessment
+    - Assessment
+      - เมื่อกดปุ่ม 'ไม่ยอมรับ' Service จะไปเรียก Path /Home
+      - เมื่อกดปุ่ม 'Submit' Service จะไปเรียก API getServiceCenterByLocation และแสดงข้อมูลสถานที่ให้บริการที่ใกล้ผู้ใช้อย่างถูกต้อง
+      - เมื่อกดปุ่ม 'Home' Service จะไปเรียก Path /Home
+    - Service Center Info
+      - Service จะไปเรียก API getServiceCenterById และแสดงข้อมูลสถานที่ให้บริการนั้น ๆ อย่างถูกต้อง
+  - Backend
+
+***
+
+### Component Testing
+  - ทดสอบว่าสามารถเรียกหน้า Home -> Assessment -> ServiceCenterInfo ได้อย่างถูกต้อง
+  - ทดสอบว่าสามารถส่ง id จากหน้า Assessment ไปยังหน้า ServiceCenterInfo ได้ถูกต้อง
+  - สามารถเรียก API getServiceCenterByLocation และแสดงผลเทียบระยะทางกับ User Current Location ได้ถูกต้อง
+
+***
+
+### End-to-End
+  - ทดสอบการทำงานของทั้งระบบว่าทำงานถูกต้องหรือไม่
