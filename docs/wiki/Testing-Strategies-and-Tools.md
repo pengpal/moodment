@@ -54,7 +54,7 @@
       - Service จะไปเรียก API getServiceCenterById และแสดงข้อมูลสถานที่ให้บริการนั้น ๆ อย่างถูกต้อง
   - Backend | [doc](https://docs.nestjs.com/fundamentals/testing#testing)
     - Service Module
-      - ทดสอบการเรียกใช้ทุกฟังก์ชันใน Service Module
+      - ทดสอบการเรียกใช้ทุกฟังก์ชันใน Service Center Module
     - Review Module
       - ทดสอบการเรียกใช้ทุกฟังก์ชันใน Review Module
 
