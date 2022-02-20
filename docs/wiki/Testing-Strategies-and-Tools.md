@@ -7,7 +7,9 @@
   - Backend : Jest
 - Component Testing
   - Frontend : Cypress
-- End-to-End Testing : Cypress
+- End-to-End Testing
+  - Frontend : Cypress
+  - Backend : Jest
 
 ***
 
@@ -51,6 +53,10 @@
     - Service Center Info
       - Service จะไปเรียก API getServiceCenterById และแสดงข้อมูลสถานที่ให้บริการนั้น ๆ อย่างถูกต้อง
   - Backend
+    - Service Module
+      - ทดสอบการเรียกใช้ทุกฟังก์ชันใน Service Module
+    - Review Module
+      - ทดสอบการเรียกใช้ทุกฟังก์ชันใน Review Module
 
 ***
 
@@ -62,4 +68,7 @@
 ***
 
 ### End-to-End
-  - ทดสอบการทำงานของทั้งระบบว่าทำงานถูกต้องหรือไม่
+  - Frontend
+    - ทดสอบการทำงานของทั้งระบบว่าทำงานถูกต้องหรือไม่
+  - Backend
+    - ทดสอบว่าทุก function ที่ถูกเรียกใช้ใน Flow ทำงานถูกต้องหรือไม่
