@@ -65,3 +65,5 @@
 * นำ Id ของ ServiceCenter ไปค้นหาใน Database เพื่อดูข้อมูลของ ServiceCenter นั้น
 ### getReviewByServiceCenterId
 * นำ Id ของ ServiceCenter ไปค้นหาใน Database เพื่อดู Review ของ ServiceCenter นั้น
+### PostgreSQL
+* เป็นส่วนที่ใช้เก็บข้อมูล Database ของ ServiceCenter โดยเรียกใช้เพื่อทำการค้นหาตำแหน่ง ServiceCenter
