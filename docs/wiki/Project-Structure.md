@@ -50,6 +50,6 @@
 <img width="1112" alt="Screen Shot 2565-01-23 at 21 58 38" src="https://user-images.githubusercontent.com/56312650/154836781-a0c0e946-2ba9-400d-be34-0867df7472c0.PNG">
 
 ### Controller
-* เป็น API ของ Do Assessment Page มีการรับข้อมูลและส่งข้อมูลให้กับฝั่งของ User โดยข้อมูลที่รับมาคือ latitude, longitude ของ ServiceCenter โดยจะนำข้อมูลไปค้นหาServiceCenterที่ตรงกับ User ต้องการใน Database และส่งข้อมูลของ ServiceCenter มาแสดงยังฝั่งของ Frontend
+* เป็น API ของ Do Assessment Page มีการรับข้อมูลและส่งข้อมูลให้กับฝั่งของ User โดยข้อมูลที่รับมาคือ latitude, longitude ของ ServiceCenter โดยจะนำข้อมูลไปค้นหา ServiceCenter ที่ตรงกับ User ต้องการใน Database และส่งข้อมูลของ ServiceCenter มาแสดงยังฝั่งของ Frontend
 ### getReviewByServiceCenterId
 * เป็น API
