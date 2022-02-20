@@ -46,4 +46,8 @@
 
 ## Backend
 ### getServiceCenterByLocation
-* เป็น API ของหน้า Do Assessment Page โดยข้อมูลที่รับมาคือ ตำแหน่งของ servicecenter
+* เป็น API ของหน้า Do Assessment Page โดยข้อมูลที่รับมาคือ ตำแหน่งของ servicecenter โดยจะนำข้อมูลไปค้นหาใน database 
+### getServiceCenterById
+* เป็น API ของหน้า Service Center Info Page โดยข้อมูลที่รับมาคือ id ของ servicecenter
+### getReviewByServiceCenterId
+* เป็น API
