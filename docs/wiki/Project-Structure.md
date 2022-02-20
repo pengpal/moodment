@@ -45,13 +45,23 @@
 * ส่วนของข้อมูลรายละเอียดต่างๆของสถานที่ให้บริการด้านสุขภาพจิต เช่น สถานที่ตั้งแบบคร่าวๆ ประเภทการให้บริการแบบ Online หรือ On site วันเวลาทำการ ช่องทางการติดต่อต่าง ๆ และราคาการเข้าใช้บริการ เป็นต้น 
 
 ## Backend
-## Get Service Center API
+## Get Service Center Location API
 
-<img width="1112" alt="Screen Shot 2565-01-23 at 21 58 38" src="https://user-images.githubusercontent.com/56312650/154836781-a0c0e946-2ba9-400d-be34-0867df7472c0.PNG">
+<img src="https://user-images.githubusercontent.com/56312650/154836781-a0c0e946-2ba9-400d-be34-0867df7472c0.PNG">
 
 ### Controller
 * เป็น API ของ Do Assessment Page มีการรับข้อมูลและส่งข้อมูลให้กับฝั่งของ User โดยข้อมูลที่รับมาคือ latitude, longitude ของ ServiceCenter โดยจะนำข้อมูลไปค้นหา ServiceCenter ที่ตรงกับ User ต้องการใน Database และส่งข้อมูลของ ServiceCenter มาแสดงยังฝั่งของ Frontend
-### getgetServiceCenterByLocation
+### getServiceCenterByLocation
 * ทำการคำนวนระยะทางของ ServiceCenter โดยใช้ latitude, longitude จากนั้นทำการ filter ServiceCenter ที่อยู่ใกล้ฉัน เรียงลำดับจากใกล้สุดไปไกลสุด
 ### PostgreSQL
 * เป็นส่วนที่ใช้เก็บข้อมูล Database ของ ServiceCenter โดยเรียกใช้เพื่อทำการค้นหาตำแหน่ง ServiceCenter
+## Get Service Center Info API
+
+<img src="https://user-images.githubusercontent.com/56312650/154837380-e5923523-813c-43d5-a0cf-2190b9f19dbd.PNG">
+
+### Controller
+* เป็น API ของ Service Center Info Page มีการรับข้อมูลและส่งข้อมูลให้กับฝั่งของ User โดยข้อมูลที่รับมาคือ Id ของ ServiceCenter โดยจะนำข้อมูลไปค้นหา Review ServiceCenter ที่ตรงกับ User ต้องการใน Database และส่งข้อมูลของ ServiceCenter มาแสดงยังฝั่งของ Frontend
+### getServiceCenterById
+* นำ Id ของ ServiceCenter ไปค้นหาใน Database เพื่อดูข้อมูลของ ServiceCenter นั้น
+### getReviewByServiceCenterId
+* นำ Id ของ ServiceCenter ไปค้นหาใน Database เพื่อดู Review ของ ServiceCenter นั้น
