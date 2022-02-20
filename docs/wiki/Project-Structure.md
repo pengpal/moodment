@@ -45,9 +45,11 @@
 * ส่วนของข้อมูลรายละเอียดต่างๆของสถานที่ให้บริการด้านสุขภาพจิต เช่น สถานที่ตั้งแบบคร่าวๆ ประเภทการให้บริการแบบ Online หรือ On site วันเวลาทำการ ช่องทางการติดต่อต่าง ๆ และราคาการเข้าใช้บริการ เป็นต้น 
 
 ## Backend
-### getServiceCenterByLocation
-* เป็น API ของหน้า Do Assessment Page โดยข้อมูลที่รับมาคือ ตำแหน่งของ servicecenter โดยจะนำข้อมูลไปค้นหาใน database 
-### getServiceCenterById
-* เป็น API ของหน้า Service Center Info Page โดยข้อมูลที่รับมาคือ id ของ servicecenter
+## Get Service Center API
+
+<img width="1112" alt="Screen Shot 2565-01-23 at 21 58 38" src="https://user-images.githubusercontent.com/56312650/154836781-a0c0e946-2ba9-400d-be34-0867df7472c0.PNG">
+
+### Controller
+* เป็น API ของ Do Assessment Page มีการรับข้อมูลและส่งข้อมูลให้กับฝั่งของ User โดยข้อมูลที่รับมาคือ latitude, longitude ของ ServiceCenter โดยจะนำข้อมูลไปค้นหาServiceCenterที่ตรงกับ User ต้องการใน Database และส่งข้อมูลของ ServiceCenter มาแสดงยังฝั่งของ Frontend
 ### getReviewByServiceCenterId
 * เป็น API
