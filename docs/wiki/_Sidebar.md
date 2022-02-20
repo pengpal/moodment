@@ -17,7 +17,6 @@
     - [Coding With Team](https://github.com/pengpal/moodment/blob/main/docs/wiki/Commit-message-&-Branch-Strategy-&-GitHub-Working-Process.md)
 - [Task 5](https://github.com/pengpal/moodment/blob/main/docs/wiki/Project-Structure-&-Testing-Strategies-and-Tools---Libs---Frameworks.md) Project Structure & Testing Strategies and Tools Libs Frameworks
     - [Front and Back](https://github.com/pengpal/moodment/blob/main/docs/wiki/Project-Structure.md)
-    - [Responsibility]()
     - [Testing Strategies and Tools](https://github.com/pengpal/moodment/blob/main/docs/wiki/Testing-Strategies-and-Tools.md)
 
 
