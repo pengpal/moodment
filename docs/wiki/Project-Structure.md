@@ -51,5 +51,7 @@
 
 ### Controller
 * เป็น API ของ Do Assessment Page มีการรับข้อมูลและส่งข้อมูลให้กับฝั่งของ User โดยข้อมูลที่รับมาคือ latitude, longitude ของ ServiceCenter โดยจะนำข้อมูลไปค้นหา ServiceCenter ที่ตรงกับ User ต้องการใน Database และส่งข้อมูลของ ServiceCenter มาแสดงยังฝั่งของ Frontend
-### getReviewByServiceCenterId
-* เป็น API
+### getgetServiceCenterByLocation
+* ทำการคำนวนระยะทางของ ServiceCenter โดยใช้ latitude, longitude จากนั้นทำการ filter ServiceCenter ที่อยู่ใกล้ฉัน เรียงลำดับจากใกล้สุดไปไกลสุด
+### PostgreSQL
+* เป็นส่วนที่ใช้เก็บข้อมูล Database ของ ServiceCenter โดยเรียกใช้เพื่อทำการค้นหาตำแหน่ง ServiceCenter
