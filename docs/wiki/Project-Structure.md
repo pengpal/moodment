@@ -46,25 +46,34 @@
 * ส่วนของข้อมูลรายละเอียดต่างๆของสถานที่ให้บริการด้านสุขภาพจิต เช่น สถานที่ตั้งแบบคร่าวๆ ประเภทการให้บริการแบบ Online หรือ On site วันเวลาทำการ ช่องทางการติดต่อต่าง ๆ และราคาการเข้าใช้บริการ เป็นต้น มีการเชื่อมต่อกับ API เพื่อดึงข้อมูลรายละเอียดของสถานที่ให้บริการด้านสุขภาพจิตนั้น ๆ 
 
 ## Backend
-## Get Service Center Location API
 
-<img src="https://user-images.githubusercontent.com/56312650/154836781-a0c0e946-2ba9-400d-be34-0867df7472c0.PNG">
+<p align="center">
+<img width="550" src="https://user-images.githubusercontent.com/56394181/154852625-bc7f5cae-e207-4964-a8b9-33b126e0b452.png">
+</p>
 
-### Controller
-* เป็น API ของ Do Assessment Page มีการรับข้อมูลและส่งข้อมูลให้กับฝั่งของ User โดยข้อมูลที่รับมาคือ latitude, longitude ของ ServiceCenter โดยจะนำข้อมูลไปค้นหา ServiceCenter ที่ตรงกับ User ต้องการใน Database และส่งข้อมูลของ ServiceCenter มาแสดงยังฝั่งของ Frontend
-### getServiceCenterByLocation
-* ทำการคำนวนระยะทางของ ServiceCenter โดยใช้ latitude, longitude จากนั้นทำการ filter ServiceCenter ที่อยู่ใกล้ฉัน เรียงลำดับจากใกล้สุดไปไกลสุด
-### PostgreSQL
-* เป็นส่วนที่ใช้เก็บข้อมูล Database ของ ServiceCenter โดยเรียกใช้เพื่อทำการค้นหาตำแหน่ง ServiceCenter
-## Get Service Center Info API
+### API Get Service Center By Location
 
-<img src="https://user-images.githubusercontent.com/56312650/154837380-e5923523-813c-43d5-a0cf-2190b9f19dbd.PNG">
+* Controller Layer
+   * เป็น API ของ Do Assessment Page มีการรับข้อมูลและส่งข้อมูลให้กับฝั่งของ User โดยข้อมูลที่รับมาคือ latitude, longitude ของ ServiceCenter โดยจะนำข้อมูลไปค้นหา ServiceCenter ที่ตรงกับ User ต้องการใน Database และส่งข้อมูลของ ServiceCenter มาแสดงยังฝั่งของ Frontend
+* Service Layer
+   * `function getServiceCenterByLocation` ทำการคำนวนระยะทางของ ServiceCenter โดยใช้ latitude, longitude จากนั้นทำการ filter ServiceCenter ที่อยู่ใกล้ฉัน เรียงลำดับจากใกล้สุดไปไกลสุด
+* Data Access Layer
+   * เรียกใช้ Repository เพื่อจัดการข้อมูลใน Database
 
-### Controller
-* เป็น API ของ Service Center Info Page มีการรับข้อมูลและส่งข้อมูลให้กับฝั่งของ User โดยข้อมูลที่รับมาคือ Id ของ ServiceCenter โดยจะนำข้อมูลไปค้นหา Review ServiceCenter ที่ตรงกับ User ต้องการใน Database และส่งข้อมูลของ ServiceCenter มาแสดงยังฝั่งของ Frontend
-### getServiceCenterById
-* นำ Id ของ ServiceCenter ไปค้นหาใน Database เพื่อดูข้อมูลของ ServiceCenter นั้น
-### getReviewByServiceCenterId
-* นำ Id ของ ServiceCenter ไปค้นหาใน Database เพื่อดู Review ของ ServiceCenter นั้น
-### PostgreSQL
-* เป็นส่วนที่ใช้เก็บข้อมูล Database ของ ServiceCenter โดยเรียกใช้เพื่อทำการค้นหาตำแหน่ง ServiceCenter
+### API Get Service Center By Id
+
+* Controller Layer
+   * เป็น API ของ Service Center Info Page มีการรับข้อมูลและส่งข้อมูลให้กับฝั่งของ User โดยข้อมูลที่รับมาคือ Id ของ ServiceCenter โดยจะนำข้อมูลไปค้นหา Review ServiceCenter ที่ตรงกับ User ต้องการใน Database และส่งข้อมูลของ ServiceCenter มาแสดงยังฝั่งของ Frontend
+* Service Layer
+   * `function getServiceCenterById` นำ id ของ ServiceCenter ไปค้นหาใน Database เพื่อดูข้อมูลของ ServiceCenter นั้น
+* Data Access Layer
+   * เรียกใช้ Repository เพื่อจัดการข้อมูลใน Database
+
+### API Get Review By Service Center Id
+
+* Controller Layer
+   * เป็น API ของ Service Center Info Page มีการรับข้อมูลและส่งข้อมูลให้กับฝั่งของ User โดยข้อมูลที่รับมาคือ Id ของ ServiceCenter โดยจะนำข้อมูลไปค้นหา Review ServiceCenter ที่ตรงกับ User ต้องการใน Database และส่งข้อมูลของ ServiceCenter มาแสดงยังฝั่งของ Frontend
+* Service Layer
+   * `function getReviewByServiceCenterId` นำ id ของ ServiceCenter ไปค้นหาใน Database เพื่อดูข้อมูล Review ของ ServiceCenter นั้น
+* Data Access Layer
+   * เรียกใช้ Repository เพื่อจัดการข้อมูลใน Database
