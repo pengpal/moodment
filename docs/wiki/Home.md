@@ -19,7 +19,7 @@
     - [Review](https://github.com/pengpal/moodment/blob/main/docs/wiki/Flow-Do-Assessment-Suggest-Service-Center.md#review)
     - [Coding With Team](https://github.com/pengpal/moodment/blob/main/docs/wiki/Commit-message-&-Branch-Strategy-&-GitHub-Working-Process.md)
 - [Task 5](https://github.com/pengpal/moodment/blob/main/docs/wiki/Project-Structure-&-Testing-Strategies-and-Tools---Libs---Frameworks.md) Project Structure & Testing Strategies and Tools Libs Frameworks
-    - [Project Structure commit 1](https://github.com/pengpal/moodment/blob/main/docs/wiki/Project-Structure.md)
+    - [Project Structure](https://github.com/pengpal/moodment/blob/main/docs/wiki/Project-Structure.md)
     - [Testing Strategies and Tools](https://github.com/pengpal/moodment/blob/main/docs/wiki/Testing-Strategies-and-Tools.md)
 
 
