@@ -63,7 +63,7 @@
 ### Component Testing
   - ทดสอบว่าสามารถเรียกหน้า Home -> Assessment -> ServiceCenterInfo ได้อย่างถูกต้อง
   - ทดสอบว่าสามารถส่ง id จากหน้า Assessment ไปยังหน้า ServiceCenterInfo ได้ถูกต้อง
-  - สามารถเรียก API getServiceCenterByLocation และแสดงผลเทียบระยะทางกับ User Current Location ได้ถูกต้อง
+  - สามารถเรียก API getServiceCenterByLocation ได้ถูกต้อง
 
 ***
 
