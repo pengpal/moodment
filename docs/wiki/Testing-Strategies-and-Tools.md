@@ -1,4 +1,4 @@
-### Tools ที่ใช้
+## Tools
 - Unit Testing
   - Frontend : Jest
   - Backend : Jest
@@ -12,7 +12,7 @@
   - Frontend : Cypress
   - Backend : Jest
 
-***
+## Testing Strategies
 
 ### Unit Testing
   - Frontend
