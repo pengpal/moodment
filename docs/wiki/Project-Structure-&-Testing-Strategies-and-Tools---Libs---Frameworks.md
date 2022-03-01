@@ -6,12 +6,13 @@
 
 ### Testing Strategies and Tools / Libs / Frameworks
 
-  * [Testing Strategies and Tools](https://github.com/pengpal/moodment/blob/main/docs/wiki/Testing-Strategies-and-Tools.md)
+  * [Testing Strategies](https://github.com/pengpal/moodment/blob/main/docs/wiki/Testing-Strategies-and-Tools.md#testing-strategies)
+  * [Tools](https://github.com/pengpal/moodment/blob/main/docs/wiki/Testing-Strategies-and-Tools.md#tools)
 
 ### Testing Project and Result
 
-  * [Testing Project]()
-  * [Result]()
+  * [Testing Project](https://github.com/pengpal/moodment/blob/main/docs/wiki/Testing-Project-and-Result.md#testing-our-project)
+  * [Result](https://github.com/pengpal/moodment/blob/main/docs/wiki/Testing-Project-and-Result.md#result)
 
 ### Line change and commit
 
