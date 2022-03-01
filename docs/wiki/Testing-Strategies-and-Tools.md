@@ -59,7 +59,7 @@
 ***
 
 ### Component Testing
-  - Frontend
+  - Frontend | [doc](https://docs.cypress.io/guides/overview/why-cypress#Component)
     - ทดสอบว่าสามารถเรียกหน้า Home -> Assessment -> ServiceCenterInfo ได้อย่างถูกต้อง
     - ทดสอบว่าสามารถส่ง id จากหน้า Assessment ไปยังหน้า ServiceCenterInfo ได้ถูกต้อง
     - สามารถเรียก API getServiceCenterByLocation ได้ถูกต้อง
@@ -71,8 +71,8 @@
 
 ***
 
-### End-to-End
-  - Frontend
+### End-to-End 
+  - Frontend | [doc](https://docs.cypress.io/guides/overview/why-cypress#End-to-end)
     - ทดสอบการทำงานของทั้งระบบว่าทำงานถูกต้องหรือไม่
   - Backend | [doc](https://docs.nestjs.com/fundamentals/testing#end-to-end-testing)
     - ทดสอบว่าทุก function ที่ถูกเรียกใช้ใน Flow ทำงานถูกต้องหรือไม่ โดยต่อกับ database จริง
