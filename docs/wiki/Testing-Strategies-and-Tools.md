@@ -53,7 +53,17 @@
       - เมื่อกดปุ่ม 'Home' Service จะไปเรียก Path /Home
     - Service Center Info
       - Service จะไปเรียก API getServiceCenterById และแสดงข้อมูลสถานที่ให้บริการนั้น ๆ อย่างถูกต้อง
-  - Backend | [doc](https://docs.nestjs.com/fundamentals/testing#testing)
+  - Backend
+      - ทดสอบว่าทุก function ที่ถูกเรียกใช้ใน Flow ทำงานถูกต้องหรือไม่ โดยใช้ database จำลอง หรือใช้ mock data
+
+***
+
+### Component Testing
+  - Frontend
+    - ทดสอบว่าสามารถเรียกหน้า Home -> Assessment -> ServiceCenterInfo ได้อย่างถูกต้อง
+    - ทดสอบว่าสามารถส่ง id จากหน้า Assessment ไปยังหน้า ServiceCenterInfo ได้ถูกต้อง
+    - สามารถเรียก API getServiceCenterByLocation ได้ถูกต้อง
+  - Backend
     - Service Module
       - ทดสอบการเรียกใช้ทุกฟังก์ชันใน Service Center Module
     - Review Module
@@ -61,15 +71,8 @@
 
 ***
 
-### Component Testing
-  - ทดสอบว่าสามารถเรียกหน้า Home -> Assessment -> ServiceCenterInfo ได้อย่างถูกต้อง
-  - ทดสอบว่าสามารถส่ง id จากหน้า Assessment ไปยังหน้า ServiceCenterInfo ได้ถูกต้อง
-  - สามารถเรียก API getServiceCenterByLocation ได้ถูกต้อง
-
-***
-
 ### End-to-End
   - Frontend
     - ทดสอบการทำงานของทั้งระบบว่าทำงานถูกต้องหรือไม่
   - Backend | [doc](https://docs.nestjs.com/fundamentals/testing#end-to-end-testing)
-    - ทดสอบว่าทุก function ที่ถูกเรียกใช้ใน Flow ทำงานถูกต้องหรือไม่
+    - ทดสอบว่าทุก function ที่ถูกเรียกใช้ใน Flow ทำงานถูกต้องหรือไม่ โดยต่อกับ database จริง
