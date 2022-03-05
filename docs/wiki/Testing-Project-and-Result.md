@@ -79,6 +79,17 @@ yarn run test:e2e:cov
 <img alt=""  src="https://user-images.githubusercontent.com/56312673/156900157-a00de767-df23-45d9-8298-a6dc5716e06e.PNG" width="700">
 </p>
 
+* End-to-End test front-end
+<p align="center">
+<img alt=""  src="https://user-images.githubusercontent.com/56313629/156900848-b33342e4-c673-4121-b2c1-e0d4b6e3525b.PNG" >
+</p>
+<p align="center">
+<img alt=""  src="https://user-images.githubusercontent.com/56313629/156900847-6218c421-09ef-40c5-be3e-a91ad749cbd1.PNG" >
+</p>
+<p align="center">
+<img alt=""  src="https://user-images.githubusercontent.com/56313629/156900882-f38dec91-4cd9-462f-a208-0996397fe408.PNG" >
+</p>
+
 ### Backend
 
 * Unit test back-end
