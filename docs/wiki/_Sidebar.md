@@ -13,8 +13,7 @@
     - [Instruction]()
     - [Testing Strategies](https://github.com/pengpal/moodment/blob/main/docs/wiki/Testing-Strategies-and-Tools.md#testing-strategies)
     - [Tools](https://github.com/pengpal/moodment/blob/main/docs/wiki/Testing-Strategies-and-Tools.md#tools)
-    - [Summary of Wiki Line Change and Commit]()
-    - [Summary of Code Line Change and Commit]()
+    - [Summary of Line Change and Commit for Wiki and Code](https://github.com/pengpal/moodment/blob/main/docs/wiki/Project-Structure-&-Testing-Strategies.md#line-change-and-commit)
 
 ## Contents
 
