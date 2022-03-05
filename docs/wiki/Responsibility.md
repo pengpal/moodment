@@ -1,13 +1,3 @@
-Responsibility
-| Member                  	  | Front-End            | Back-End            | Wiki                |
-|----------------------------	  |----------------------| -----------------   |  -----------------  |
-| Kanapakan        | Unit Testing 	 | -                   | เขียน Responsibility      |
-| chayanpx      | End-to-end Testing   | End-to-end Testing  | สรุป Line change และ จำนวน commit  |
-|                                 |                      | Integration Testing |             |
-| pengpal        | Code/Test Coverage   | Back-End            | Instruction Wiki, Testing Result           |
-| it62070040 |          -          | Back-End            |  Back-End            |
-| it62070041   | Component Testing    | Back-End            | เขียน Testing Strategies            |
-| ApichaJA   | Integration Testing  | Back-End            | เขียนขั้นตอนการ Run Test            |
 
 <table>
     <thead>
@@ -20,19 +10,44 @@ Responsibility
     </thead>
     <tbody>
         <tr>
-            <td rowspan=4>Kanapakan </td>
-            <td rowspan=2>Unit Testing </td>
-            <td>-/td>
+            <td >Kanapakan </td>
+            <td>Unit Testing </td>
+            <td>-</td>
+            <td>เขียน Responsibility</td>
         </tr>
         <tr>
-            <td>L3 Name B</td>
+            <td rowspan=2>chayanpx </td>
+            <td rowspan=2>End-to-end Testing</td>
+            <td>End-to-end Testing</td>
+            <td rowspan=2>สรุป Line change และ จำนวน commit</td>
         </tr>
         <tr>
-            <td rowspan=2>L2 Name B</td>
-            <td>L3 Name C</td>
+            <td>Integration Testing</td>
         </tr>
         <tr>
-            <td>L3 Name D</td>
+            <td>pengpal</td>
+            <td >Unit Testing </td>
+            <td>-</td>
+            <td>เขียน Responsibility</td>
+        </tr>
+        <tr>
+            <td>it62070040</td>
+            <td >Unit Testing </td>
+            <td>-</td>
+            <td>เขียน Responsibility</td>
+        </tr>
+        <tr>
+            <td>it62070041</td>
+            <td >Unit Testing </td>
+            <td>-</td>
+            <td>เขียน Responsibility</td>
+        </tr>
+        <tr>
+            <td>ApichaJA</td>
+            <td >Unit Testing </td>
+            <td>-</td>
+            <td>เขียน Responsibility</td>
         </tr>
     </tbody>
+
 </table>
