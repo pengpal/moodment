@@ -1,7 +1,7 @@
 ### Project structure
 
   * [Front and Back](https://github.com/pengpal/moodment/blob/main/docs/wiki/Project-Structure.md)
-  * [Responsibility]()
+  * [Responsibility](https://github.com/pengpal/moodment/blob/main/docs/wiki/Responsibility-of-Task-5.md)
   * [Instruction How to Run](https://github.com/pengpal/moodment#how-to-run-with-docker-compose)
 
 ### Testing Strategies and Tools / Libs / Frameworks
