@@ -1,6 +1,6 @@
-## Testing our project
+# Testing our project
 
-### Frontend
+## Frontend
 
 ```
 git clone https://github.com/pengpal/moodment.git fortest
@@ -10,37 +10,37 @@ yarn
 cd fortest/front-end
 ```
 
-- Unit Testing
-  ```
-  yarn add enzyme enzyme-adapter-react-16
-  ```
+### Unit Testing
 
-  * Run Unit Testing
-  ```
-  yarn jest:unit:run
-  ```
-  * Run Code Coverage
-  ```
-  yarn jest:unit:cov
-  ```
-- Integration Testing
+- Run Unit Testing
 
-- Component Testing
+```
+yarn jest:unit:run
+```
 
-  ```
-  yarn add cypress --dev
-  ```
-  * Run Component Testing
-  ```
-  yarn cypress:component:run
-  ```
-  * Run Code coverage
-  ```
-  yarn cypress:component:cov
-  ```
+- Run Code Coverage
 
+```
+yarn jest:unit:cov
+```
 
-- End-to-End Testing
+### Integration Testing
+
+### Component Testing
+
+- Run Component Testing
+
+```
+yarn cypress:component:run
+```
+
+- Run Code coverage
+
+```
+yarn cypress:component:cov
+```
+
+### End-to-End Testing
 
 ## Backend
 
