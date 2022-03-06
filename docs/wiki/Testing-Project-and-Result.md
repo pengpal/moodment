@@ -159,6 +159,11 @@ yarn run test:e2e:cov
 
 ### Integration Testing
 
+![integration test]()
+<p align="center">
+<img alt=""  src="https://user-images.githubusercontent.com/56312650/156932945-51b6ef4a-6b4e-4b8f-98e3-7b4404fbccf2.PNG" width="700">
+</p>
+
 ### Component Testing
 
 ![component test](https://user-images.githubusercontent.com/56312673/156900398-619d6cfa-a64b-4b3b-be82-51de22421608.gif)
@@ -176,7 +181,7 @@ yarn run test:e2e:cov
 </p>
 
 ### End-to-End Testing
-
+![End-to-End test](https://user-images.githubusercontent.com/56312650/156932209-4c3970c4-2bea-4d23-80e7-645182a61738.gif)
 <p align="center">
 <img alt=""  src="https://user-images.githubusercontent.com/56313629/156900848-b33342e4-c673-4121-b2c1-e0d4b6e3525b.PNG" width="700">
 </p>
