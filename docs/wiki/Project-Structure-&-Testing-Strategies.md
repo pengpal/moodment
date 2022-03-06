@@ -17,16 +17,16 @@
 
 ### Line Change and Commit
 
-  * สรุป Line Change และ จำนวน Commit ของ Wiki `ยังไม่ล่าสุด ลงเมื่อ 06/03 03:43`
+  * สรุป Line Change และ จำนวน Commit ของ Wiki
 
 | No. | Name       | Line Change (%)           | No. of Commit (%) |
 | --- | ---------- | ------------------------- | ----------------- |
-| 1   | it62070040 | lines changed: 947 (16%)  | commits: 66 (14%) |
-| 2   | chulalak   | lines changed: 958 (16%)  | commits: 92 (20%) |
-| 3   | Japanapi   | lines changed: 918 (15%)  | commits: 73 (16%) |
-| 4   | Kanapakan  | lines changed: 909 (15%)  | commits: 84 (18%) |
-| 5   | it62070041 | lines changed: 1130 (19%) | commits: 76 (16%) |
-| 6   | pengpal  | lines changed: 1092 (18%) | commits: 74 (16%) |
+| 1   | it62070040 | lines changed: 1023 (16%) | commits: 72 (14%) |
+| 2   | chulalak   | lines changed: 1174 (18%) | commits: 108 (21%)|
+| 3   | Japanapi   | lines changed: 1028 (16%) | commits: 81 (16%) |
+| 4   | Kanapakan  | lines changed: 1110 (17%) | commits: 98 (19%) |
+| 5   | it62070041 | lines changed: 1159 (18%) | commits: 77 (15%) |
+| 6   | pengpal  | lines changed: 1102 (17%) | commits: 75 (15%) |
 
   * สรุป Line Change และ จำนวน Commit ของ Code
 
