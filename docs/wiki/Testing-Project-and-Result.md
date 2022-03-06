@@ -102,33 +102,31 @@ POSTGRES_DATABASE=dev_moodment
 yarn run test:e2e:cov
 ```
 
+# Testing Result
 
-## Result
+## Frontend
 
-### Frontend
-* Unit test front-end
+### Unit Testing
+
 <p align="center">
 <img alt=""  src="https://user-images.githubusercontent.com/56270434/156904638-8e436bf4-f2bb-492e-b44e-3182ffe8e5bc.PNG" width="700">
 </p>
-
-* Component test front-end
-![component test](https://user-images.githubusercontent.com/56312673/156900398-619d6cfa-a64b-4b3b-be82-51de22421608.gif)
-
-
-## Code Coverage
-
-### Frontend
-* Unit test front-end
 <p align="center">
 <img alt=""  src="https://user-images.githubusercontent.com/56270434/156904649-568dd3de-952c-4a47-84f2-f175066eefcc.PNG" width="700">
 </p>
 
-* Component test front-end
+### Integration Testing
+
+### Component Testing
+
+![component test](https://user-images.githubusercontent.com/56312673/156900398-619d6cfa-a64b-4b3b-be82-51de22421608.gif)
+
 <p align="center">
 <img alt=""  src="https://user-images.githubusercontent.com/56312673/156900157-a00de767-df23-45d9-8298-a6dc5716e06e.PNG" width="700">
 </p>
 
-* End-to-End test front-end
+### End-to-End Testing
+
 <p align="center">
 <img alt=""  src="https://user-images.githubusercontent.com/56313629/156900848-b33342e4-c673-4121-b2c1-e0d4b6e3525b.PNG" width="700">
 </p>
