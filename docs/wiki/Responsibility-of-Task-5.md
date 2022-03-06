@@ -31,7 +31,7 @@
         <tr>
             <td>it62070040</td>
             <td>-</td>
-            <td>Component Testing <br> Integration Testing</td>
+            <td>Unit Testing <br> Component Testing</td>
             <td>Check and update Wiki for accuracy</td>
         </tr>
         <tr>
