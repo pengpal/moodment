@@ -8,8 +8,6 @@ git clone https://github.com/pengpal/moodment.git fortest
 yarn
 
 cd fortest/front-end
-
-yarn add cypress --dev
 ```
 
 - Unit Testing
