@@ -49,7 +49,7 @@
       - เมื่อกดปุ่ม 'Start an Assessment' และ 'Make an Assessment' Service จะไปเรียก Path /Assessment
     - Assessment
       - เมื่อกดปุ่ม 'ไม่ยอมรับ' Service จะไปเรียก Path /Home
-      - เมื่อกดปุ่ม 'Submit' Service จะไปเรียก Path /service_center/location
+      - เมื่อกดปุ่ม 'Submit' Service จะไปเรียก หน้าต่าง Result modal ขึ้นมา
       - เมื่อกดปุ่ม 'Home' Service จะไปเรียก Path /Home
     - Service Center Info
       - Service จะไปเรียก API getServiceCenterById และแสดงข้อมูลสถานที่ให้บริการนั้น ๆ อย่างถูกต้อง
