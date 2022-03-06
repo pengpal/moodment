@@ -14,7 +14,7 @@
     - [Testing Strategies](https://github.com/pengpal/moodment/blob/main/docs/wiki/Testing-Strategies-and-Tools.md#testing-strategies)
     - [Tools](https://github.com/pengpal/moodment/blob/main/docs/wiki/Testing-Strategies-and-Tools.md#tools)
     - [Testing Our Project](https://github.com/pengpal/moodment/blob/main/docs/wiki/Testing-Project-and-Result.md#testing-our-project)
-    - [Testing Result](https://github.com/pengpal/moodment/blob/main/docs/wiki/Testing-Project-and-Result.md#result)
+    - [Testing Result](https://github.com/pengpal/moodment/blob/main/docs/wiki/Testing-Project-and-Result.md)
     - [Summary of Line Change and Commit for Wiki and Code](https://github.com/pengpal/moodment/blob/main/docs/wiki/Project-Structure-&-Testing-Strategies.md#line-change-and-commit)
 
 ## Contents
