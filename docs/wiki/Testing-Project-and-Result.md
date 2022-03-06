@@ -161,6 +161,14 @@ yarn run test:e2e:cov
 
 ![integration test](https://user-images.githubusercontent.com/56312650/156933340-234bbb99-12c1-4fdf-aa47-a77161e7c610.gif)
 <p align="center">
+<img alt=""  src="https://user-images.githubusercontent.com/27803084/156933443-d9841858-71a2-480d-a45e-fe7854153ee8.png" width="700">
+</p>
+
+<p align="center">
+<img alt=""  src="https://user-images.githubusercontent.com/27803084/156933474-076af59f-cfda-4cfc-b7f9-1ec8ee12316b.png" width="700">
+</p>
+
+<p align="center">
 <img alt=""  src="https://user-images.githubusercontent.com/56312650/156932945-51b6ef4a-6b4e-4b8f-98e3-7b4404fbccf2.PNG" width="700">
 </p>
 
