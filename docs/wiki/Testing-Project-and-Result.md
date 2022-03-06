@@ -139,15 +139,30 @@ yarn run test:e2e:cov
 <img alt=""  src="https://user-images.githubusercontent.com/56313629/156900882-f38dec91-4cd9-462f-a208-0996397fe408.PNG" width="700">
 </p>
 
-### Backend
+## Backend
 
-* Unit test back-end
+### Unit Testing
+
 <p align="center">
-<img alt=""  src="https://user-images.githubusercontent.com/56312650/156895678-6a6cb0d6-709e-4e3c-b11c-343819801638.PNG" width="700">
+<img alt=""  src="https://user-images.githubusercontent.com/56312650/156895678-6a6cb0d6-709e-4e3c-b11c-343819801638.PNG" >
 </p>
 
-* Component test back-end
+### Integration Testing
+
 <p align="center">
-<img alt=""  src="https://user-images.githubusercontent.com/56312650/156895828-99915f76-c4c9-4a81-9342-8ac74edb540d.PNG" width="700">
+
 </p>
+
+### Component Testing
+
+<p align="center">
+<img alt=""  src="https://user-images.githubusercontent.com/56312650/156895828-99915f76-c4c9-4a81-9342-8ac74edb540d.PNG" >
+</p>
+
+### End-to-End Testing
+
+<p align="center">
+
+</p>
+
 
