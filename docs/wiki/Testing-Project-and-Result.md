@@ -122,6 +122,14 @@ yarn run test:e2e:cov
 ![component test](https://user-images.githubusercontent.com/56312673/156900398-619d6cfa-a64b-4b3b-be82-51de22421608.gif)
 
 <p align="center">
+<img alt=""  src="https://user-images.githubusercontent.com/56312673/156925148-39759883-0faa-4cf7-b52d-a064635bb0e4.PNG" width="700">
+</p>
+
+<p align="center">
+<img alt=""  src="https://user-images.githubusercontent.com/56312673/156925169-fc039a18-c1d3-4661-93e7-39918d4432e8.PNG" width="700">
+</p>
+
+<p align="center">
 <img alt=""  src="https://user-images.githubusercontent.com/56312673/156900157-a00de767-df23-45d9-8298-a6dc5716e06e.PNG" width="700">
 </p>
 
