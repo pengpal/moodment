@@ -24,9 +24,9 @@
         </tr>
         <tr>
             <td>pengpal</td>
-            <td>Testing Result</td>
-            <td>Testing Result</td>
-            <td>Write instruction doc <br> Check overall and merge dev to main </td>
+            <td>Testing Result <br> Check overall and merge dev to main</td>
+            <td>Testing Result <br> Check overall and merge dev to main</td>
+            <td>Write instruction doc </td>
         </tr>
         <tr>
             <td>it62070040</td>
