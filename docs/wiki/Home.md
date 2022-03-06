@@ -13,7 +13,7 @@
 - [Task 5](https://github.com/pengpal/moodment/blob/main/docs/wiki/Project-Structure-&-Testing-Strategies.md) Project Structure & Testing Strategies and Tools Libs Frameworks
     - [Project Structure](https://github.com/pengpal/moodment/blob/main/docs/wiki/Project-Structure.md)
     - [Responsibility](https://github.com/pengpal/moodment/blob/main/docs/wiki/Responsibility-of-Task-5.md)
-    - [Instruction]()
+    - [Instruction How to run](https://github.com/pengpal/moodment#how-to-run-with-docker-compose)
     - [Testing Strategies](https://github.com/pengpal/moodment/blob/main/docs/wiki/Testing-Strategies-and-Tools.md#testing-strategies)
     - [Tools](https://github.com/pengpal/moodment/blob/main/docs/wiki/Testing-Strategies-and-Tools.md#tools)
     - [Summary of Line Change and Commit for Wiki and Code](https://github.com/pengpal/moodment/blob/main/docs/wiki/Project-Structure-&-Testing-Strategies.md#line-change-and-commit)
