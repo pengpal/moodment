@@ -3,7 +3,7 @@
 ## Frontend
 
 ```
-git clone https://github.com/pengpal/moodment.git fortest
+git clone -b main https://github.com/pengpal/moodment.git fortest
 
 cd fortest/front-end
 
@@ -34,7 +34,7 @@ yarn jest:unit:cov
 yarn cypress:run
 ```
 
-2. กดเลือกไฟล์ integration.spec.js แล้วรอจนโปรแกรมรันเสร็จ
+2. กดเลือกไฟล์ `integration.spec.js` แล้วรอจนโปรแกรมรันเสร็จ
 
 3. ctrl + c / Command (หรือ Cmd) ⌘ + c
 
@@ -54,7 +54,7 @@ yarn cypress:cov
 yarn cypress:run
 ```
 
-2. กดเลือกไฟล์ component.spec.js แล้วรอจนโปรแกรมรันเสร็จ
+2. กดเลือกไฟล์ `component.spec.js` แล้วรอจนโปรแกรมรันเสร็จ
 
 3. ctrl + c / Command (หรือ Cmd) ⌘ + c
 
@@ -74,7 +74,7 @@ yarn cypress:cov
 yarn cypress:run
 ```
 
-2. กดเลือกไฟล์ e2e.spec.js แล้วรอจนโปรแกรมรันเสร็จ
+2. กดเลือกไฟล์ `e2e.spec.js` แล้วรอจนโปรแกรมรันเสร็จ
 
 3. ctrl + c / Command (หรือ Cmd) ⌘ + c
 
@@ -87,7 +87,7 @@ yarn cypress:cov
 ## Backend
 
 ```
-git clone https://github.com/pengpal/moodment.git fortest
+git clone -b main https://github.com/pengpal/moodment.git fortest
 
 cd fortest/back-end
 
