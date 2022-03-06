@@ -13,11 +13,7 @@
 
   * [Frontend](https://github.com/pengpal/moodment/blob/main/docs/wiki/Testing-Project-and-Result.md#frontend)
   * [Backend](https://github.com/pengpal/moodment/blob/main/docs/wiki/Testing-Project-and-Result.md#backend)
-
-### Result
-
-  * [Test Result](https://github.com/pengpal/moodment/blob/main/docs/wiki/Testing-Project-and-Result.md#result)
-  * [Code Coverage](https://github.com/pengpal/moodment/blob/main/docs/wiki/Testing-Project-and-Result.md#code-coverage)
+  * [Test Result](https://github.com/pengpal/moodment/blob/main/docs/wiki/Testing-Project-and-Result.md#testing-result)
 
 ### Line Change and Commit
 
