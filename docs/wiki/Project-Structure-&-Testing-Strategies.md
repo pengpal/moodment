@@ -32,13 +32,13 @@
 | 5   | it62070041 | lines changed: 1130 (19%) | commits: 76 (16%) |
 | 6   | pengpal  | lines changed: 1092 (18%) | commits: 74 (16%) |
 
-  * สรุป Line Change และ จำนวน Commit ของ Code `ต้องดู stat ที่ branch main`
+  * สรุป Line Change และ จำนวน Commit ของ Code
 
 | No. | Name       | Line Change (%) | No. of Commit (%) |
 | --- | ---------- | --------------- | ----------------- |
-| 1   | it62070040 | xxx             | xxx               |
-| 2   | chulalak   | xxx             | xxx               |
-| 3   | Japanapi   | xxx             | xxx               |
-| 4   | Kanapakan  | xxx             | xxx               |
-| 5   | it62070041 | xxx             | xxx               |
-| 6   | pengpal  | xxx             | xxx               |
+| 1   | it62070040 | lines changed: 13902 (7%)  | commits: 22 (20%) |
+| 2   | chulalak   | lines changed: 79909 (42%) | commits: 19 (17%) |
+| 3   | Japanapi   | lines changed: 13922 (7%)  | commits: 23 (21%) |
+| 4   | Kanapakan  | lines changed: 1086  (1%)  | commits: 7  (6%)  |
+| 5   | it62070041 | lines changed: 45566 (24%) | commits: 10 (9%)  |
+| 6   | pengpal  | lines changed: 41023 (21%) | commits: 42 (31%) |
