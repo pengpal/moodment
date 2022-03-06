@@ -27,6 +27,9 @@ cd fortest/front-end
 
 - Component Testing
 
+  ```
+  yarn add cypress --dev
+  ```
   * Run Component Testing
   ```
   yarn cypress:component:run
