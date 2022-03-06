@@ -11,6 +11,9 @@ cd fortest/front-end
 ```
 
 - Unit Testing
+  ```
+  yarn add enzyme enzyme-adapter-react-16
+  ```
 
   * Run Unit Testing
   ```
