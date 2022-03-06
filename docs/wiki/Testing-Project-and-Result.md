@@ -42,7 +42,7 @@ cd fortest/front-end
 
 - End-to-End Testing
 
-### Backend
+## Backend
 
 ```
 git clone https://github.com/pengpal/moodment.git fortest
@@ -52,29 +52,56 @@ cd fortest/back-end
 yarn
 ```
 
-- Unit Testing
+### Unit Testing
+
+1. รันคำสั่งใน terminal
 
 ```
 yarn run test:cov
 ```
 
-- Integration Testing
+### Integration Testing
+
+1. แก้ไขไฟล์ `.env` ใน `back-end/.env` บรรทัดที่ 8 เพื่อเปลี่ยน database สำหรับ run integration test
+
+```
+POSTGRES_DATABASE=test_moodment
+```
+
+2. รันคำสั่งใน terminal
 
 ```
 yarn run test:integration:cov
 ```
 
-- Component Testing
+### Component Testing
+
+1. แก้ไขไฟล์ `.env` ใน `back-end/.env` บรรทัดที่ 8 เพื่อเปลี่ยน database
+
+```
+POSTGRES_DATABASE=dev_moodment
+```
+
+2. รันคำสั่งใน terminal
 
 ```
 yarn run test:component:cov
 ```
 
-- End-to-End Testing
+### End-to-End Testing
+
+1. ตรวจสอบไฟล์ `.env` ใน `back-end/.env` บรรทัดที่ 8 ต้องเป็นตามนี้
+
+```
+POSTGRES_DATABASE=dev_moodment
+```
+
+2. รันคำสั่งใน terminal
 
 ```
 yarn run test:e2e:cov
 ```
+
 
 ## Result
 
