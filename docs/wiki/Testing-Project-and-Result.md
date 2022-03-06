@@ -81,7 +81,6 @@ yarn run test:e2e:cov
 * Component test front-end
 ![component test](https://user-images.githubusercontent.com/56312673/156900398-619d6cfa-a64b-4b3b-be82-51de22421608.gif)
 
-### Backend
 
 ## Code Coverage
 
