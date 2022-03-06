@@ -159,7 +159,7 @@ yarn run test:e2e:cov
 
 ### Integration Testing
 
-![integration test]()
+![integration test](https://user-images.githubusercontent.com/56312650/156933340-234bbb99-12c1-4fdf-aa47-a77161e7c610.gif)
 <p align="center">
 <img alt=""  src="https://user-images.githubusercontent.com/56312650/156932945-51b6ef4a-6b4e-4b8f-98e3-7b4404fbccf2.PNG" width="700">
 </p>
