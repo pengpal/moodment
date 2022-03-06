@@ -10,14 +10,14 @@
 - [Task 2](https://github.com/pengpal/moodment/blob/main/docs/wiki/Flow-of-MoodMent.md) Flow of MoodMent
 - [Task 3](https://github.com/pengpal/moodment/blob/main/docs/wiki/Commit-message-&-Branch-Strategy-&-GitHub-Working-Process.md) Commit Message & Branch Strategy & GitHub Working Process
 - [Task 4](https://github.com/pengpal/moodment/blob/main/docs/wiki/Killer-Feature.md) Killer Feature
-- [Task 5](https://github.com/pengpal/moodment/blob/main/docs/wiki/Project-Structure-&-Testing-Strategies.md) Project Structure & Testing Strategies and Tools Libs Frameworks
+- [Task 5](https://github.com/pengpal/moodment/blob/main/docs/wiki/Project-Structure-&-Testing-Strategies.md) Project Structure & Testing Strategies
     - [Project Structure](https://github.com/pengpal/moodment/blob/main/docs/wiki/Project-Structure.md)
     - [Responsibility](https://github.com/pengpal/moodment/blob/main/docs/wiki/Responsibility-of-Task-5.md)
     - [Instruction How to run](https://github.com/pengpal/moodment#how-to-run-with-docker-compose)
     - [Testing Strategies](https://github.com/pengpal/moodment/blob/main/docs/wiki/Testing-Strategies-and-Tools.md#testing-strategies)
     - [Tools](https://github.com/pengpal/moodment/blob/main/docs/wiki/Testing-Strategies-and-Tools.md#tools)
     - [Testing Our Project](https://github.com/pengpal/moodment/blob/main/docs/wiki/Testing-Project-and-Result.md#testing-our-project)
-    - [Testing Result](https://github.com/pengpal/moodment/blob/main/docs/wiki/Testing-Project-and-Result.md#result)
+    - [Testing Result](https://github.com/pengpal/moodment/blob/main/docs/wiki/Testing-Project-and-Result.md#testing-result)
     - [Summary of Line Change and Commit for Wiki and Code](https://github.com/pengpal/moodment/blob/main/docs/wiki/Project-Structure-&-Testing-Strategies.md#line-change-and-commit)
 
 ## Table of Contents
