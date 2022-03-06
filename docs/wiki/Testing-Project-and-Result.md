@@ -36,7 +36,7 @@ yarn cypress:run
 
 2. กดเลือกไฟล์ `integration.spec.js` แล้วรอจนโปรแกรมรันเสร็จ
 
-3. ctrl + c / Command (หรือ Cmd) ⌘ + c
+3. ctrl + c
 
 - Run Code coverage
 
@@ -56,7 +56,7 @@ yarn cypress:run
 
 2. กดเลือกไฟล์ `component.spec.js` แล้วรอจนโปรแกรมรันเสร็จ
 
-3. ctrl + c / Command (หรือ Cmd) ⌘ + c
+3. ctrl + c
 
 - Run Code coverage
 
@@ -76,7 +76,7 @@ yarn cypress:run
 
 2. กดเลือกไฟล์ `e2e.spec.js` แล้วรอจนโปรแกรมรันเสร็จ
 
-3. ctrl + c / Command (หรือ Cmd) ⌘ + c
+3. ctrl + c
 
 - Run Code coverage
 
