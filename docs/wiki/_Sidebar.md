@@ -7,7 +7,7 @@
 - [Task 2](https://github.com/pengpal/moodment/blob/main/docs/wiki/Flow-of-MoodMent.md) Flow of MoodMent
 - [Task 3](https://github.com/pengpal/moodment/blob/main/docs/wiki/Commit-message-&-Branch-Strategy-&-GitHub-Working-Process.md) Commit Message & Branch Strategy & GitHub Working Process
 - [Task 4](https://github.com/pengpal/moodment/blob/main/docs/wiki/Killer-Feature.md) Killer Feature
-- [Task 5](https://github.com/pengpal/moodment/blob/main/docs/wiki/Project-Structure-&-Testing-Strategies.md) Project Structure & Testing Strategies and Tools Libs Frameworks
+- [Task 5](https://github.com/pengpal/moodment/blob/main/docs/wiki/Project-Structure-&-Testing-Strategies.md) Project Structure & Testing Strategies
     - [Project Structure](https://github.com/pengpal/moodment/blob/main/docs/wiki/Project-Structure.md)
     - [Responsibility](https://github.com/pengpal/moodment/blob/main/docs/wiki/Responsibility-of-Task-5.md)
     - [Instruction How to run](https://github.com/pengpal/moodment#how-to-run-with-docker-compose)
