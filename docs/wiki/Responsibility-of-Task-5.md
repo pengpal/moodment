@@ -1,3 +1,4 @@
+### Responsibility of Task 5
 
 <table>
     <thead>
@@ -13,38 +14,40 @@
             <td>Kanapakan </td>
             <td>Unit Testing</td>
             <td>-</td>
-            <td>Write Responsibility Doc</td>
+            <td>Write responsibility doc</td>
         </tr>
         <tr>
             <td>chayanpx</td>
             <td>End-to-end Testing</td>
-            <td>End-to-end Testing <br> Integration Testing</td>
-            <td>Write Summary of Line Change and <br> Commit for Wiki and Code</td>
+            <td>Integration Testing <br> End-to-end Testing</td>
+            <td>Write summary of line change and <br> Commit for Wiki and code</td>
         </tr>
         <tr>
             <td>pengpal</td>
             <td>Testing Result</td>
             <td>Testing Result</td>
-            <td>Write Instruction Doc <br> Check Overall and Merge dev to main </td>
+            <td>Write instruction doc <br> Check overall and merge dev to main </td>
         </tr>
         <tr>
             <td>it62070040</td>
             <td>-</td>
-            <td>Component Testing</td>
-            <td>Check and Update Wiki for accuracy</td>
+            <td>Component Testing <br> Integration Testing</td>
+            <td>Check and update Wiki for accuracy</td>
         </tr>
         <tr>
             <td>it62070041</td>
             <td>Component Testing</td>
             <td>-</td>
-            <td>Write Testing Strategies</td>
+            <td>Write testing strategies</td>
         </tr>
         <tr>
             <td>ApichaJA</td>
             <td>Integration Testing</td>
             <td>-</td>
-            <td>Write Steps of Run Testing</td>
+            <td>Write steps of run testing</td>
         </tr>
     </tbody>
-
 </table>
+
+### List of Tasks
+  * [Project Management Tools](https://ourweus.atlassian.net/jira/software/projects/MM/boards/1/roadmap?selectedIssue=MM-79) in Jira
