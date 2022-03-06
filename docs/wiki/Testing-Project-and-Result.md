@@ -5,9 +5,9 @@
 ```
 git clone https://github.com/pengpal/moodment.git fortest
 
-yarn
-
 cd fortest/front-end
+
+yarn
 ```
 
 ### Unit Testing
@@ -26,21 +26,63 @@ yarn jest:unit:cov
 
 ### Integration Testing
 
-### Component Testing
+- Run Integration  Testing
 
-- Run Component Testing
+1. รันคำสั่งใน terminal
 
 ```
-yarn cypress:component:run
+yarn cypress:run
 ```
+
+2. กดเลือกไฟล์ integration.spec.js แล้วรอจนโปรแกรมรันเสร็จ
+
+3. ctrl + c / Command (หรือ Cmd) ⌘ + c
 
 - Run Code coverage
 
 ```
-yarn cypress:component:cov
+yarn cypress:cov
+```
+
+### Component Testing
+
+- Run Component Testing
+
+1. รันคำสั่งใน terminal
+
+```
+yarn cypress:run
+```
+
+2. กดเลือกไฟล์ component.spec.js แล้วรอจนโปรแกรมรันเสร็จ
+
+3. ctrl + c / Command (หรือ Cmd) ⌘ + c
+
+- Run Code coverage
+
+```
+yarn cypress:cov
 ```
 
 ### End-to-End Testing
+
+- Run End-to-End Testing
+
+1. รันคำสั่งใน terminal
+
+```
+yarn cypress:run
+```
+
+2. กดเลือกไฟล์ e2e.spec.js แล้วรอจนโปรแกรมรันเสร็จ
+
+3. ctrl + c / Command (หรือ Cmd) ⌘ + c
+
+- Run Code coverage
+
+```
+yarn cypress:cov
+```
 
 ## Backend
 
