@@ -19,6 +19,10 @@
     - [Testing Our Project](https://github.com/pengpal/moodment/blob/main/docs/wiki/Testing-Project-and-Result.md#testing-our-project)
     - [Testing Result](https://github.com/pengpal/moodment/blob/main/docs/wiki/Testing-Project-and-Result.md#testing-result)
     - [Summary of Line Change and Commit for Wiki and Code](https://github.com/pengpal/moodment/blob/main/docs/wiki/Project-Structure-&-Testing-Strategies.md#line-change-and-commit)
+- [Task 6](https://github.com/pengpal/moodment/blob/main/docs/wiki/Continuous-Integration-and-Continuous-Deployment.md) Continuous Integration and Continuous Deployment
+    - [Design Pipeline for Frontend]()
+    - [Design Pipeline for Backend]()
+    - [Summary of Line Change and Commit for Wiki and Code]()
 
 ## Table of Contents
 
