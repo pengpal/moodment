@@ -58,7 +58,19 @@
 
 ***
 
+### Component Testing
+  - Frontend | [doc](https://docs.cypress.io/guides/overview/why-cypress#Component)
+    - ทดสอบการเรียก Service Center มาแสดง หลังจากทำแบบประเมินเสร็จ (getServiceCenterByLocation)
+    - ทดสอบการเรียก Service Center มาแสดงเมื่อกดเลือก Service Center นั้น (getServiceCenterById)
+  - Backend
 
+    > เป็นการทดสอบการทำงานของ api โดยมีการเชื่อมต่อ mock up database
+    - Service Module
+      - ทดสอบการเรียกใช้ทุกฟังก์ชันใน Service Center Module
+    - Review Module
+      - ทดสอบการเรียกใช้ทุกฟังก์ชันใน Review Module
+
+***
 
 ### End-to-End 
   - Frontend | [doc](https://docs.cypress.io/guides/overview/why-cypress#End-to-end)
