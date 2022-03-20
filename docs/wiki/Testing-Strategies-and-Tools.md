@@ -60,9 +60,8 @@
 
 ### Component Testing
   - Frontend | [doc](https://docs.cypress.io/guides/overview/why-cypress#Component)
-    - ทดสอบว่าสามารถเรียกหน้า Home -> Assessment -> ServiceCenterInfo ได้อย่างถูกต้อง
-    - ทดสอบว่าสามารถส่ง id จากหน้า Assessment ไปยังหน้า ServiceCenterInfo ได้ถูกต้อง
-    - สามารถเรียก API getServiceCenterByLocation ได้ถูกต้อง
+    - ทดสอบการเรียก Service Center มาแสดง หลังจากทำแบบประเมินเสร็จ (getServiceCenterByLocation)
+    - ทดสอบการเรียก Service Center มาแสดงเมื่อกดเลือก Service Center นั้น (getServiceCenterById)
   - Backend
     - Service Module
       - ทดสอบการเรียกใช้ทุกฟังก์ชันใน Service Center Module
