@@ -112,7 +112,7 @@ stage('Run E2E Test') {
 ```
 > stage 9 ทดสอบในรูปแบบของ E2E test โดยใช้คำสั่ง `cypress:e2e:cov:cobertura`
 
-## Declarative: Post Actions
+## Notification
 ```
  post{
         success{
@@ -251,7 +251,7 @@ stage('E2E') {
 ```
 > stage 9 ทดสอบในรูปแบบของ E2E test โดยใช้คำสั่ง `POSTGRES_DATABASE=postgres yarn run test:e2e:cov`
 
-## Declarative: Post Actions
+## Notification
 ```
 post{
         success{
@@ -268,13 +268,23 @@ post{
 ## Moodment Pipeline
 ### Frontend
 ```
+def notifyLINE(status) {
+    def token = "<token>"
+    def jobName = env.JOB_NAME
+    def buildNo = env.BUILD_NUMBER
+      
+    def url = 'https://notify-api.line.me/api/notify'
+    def message = "${jobName} Build #${buildNo} ${status} \r\n"
+    sh "curl ${url} -H 'Authorization: Bearer ${token}' -F 'message=${message}'"
+}
+
 pipeline {
     agent any
 
     stages {
         stage('Pull code') {
             steps {
-                git branch: 'feature/test-frontend', url: 'https://github.com/pengpal/moodment.git'
+                git branch: 'main', url: 'https://github.com/pengpal/moodment.git'
             }
         }
         stage('Download dependency') {
@@ -292,16 +302,8 @@ pipeline {
             }
         }
         stage('Run Component Test') {
-            environment {
-                // we will be recording test results and video on Cypress dashboard
-                // to record we need to set an environment variable
-                // we can load the record key variable from credentials store
-                // see https://jenkins.io/doc/book/using/using-credentials/
-                CYPRESS_RECORD_KEY = "da09cc7d-4833-4572-b488-95b519d08712"
-            }
             steps {
                 dir('./front-end'){
-                    sh 'apt-get install libgtk2.0-0 libgtk-3-0 libgbm-dev libnotify-dev libgconf-2-4 libnss3 libxss1 libasound2 libxtst6 xauth xvfb -y'
                     sh 'yarn cypress:component:run'
                 }
             }
@@ -326,14 +328,19 @@ pipeline {
         stage('Deploy') {
             steps {
                 script {
-                        echo "Step: deploy"
+                    echo "Step: deploy"
                 }
             }
         }
         stage('Run E2E Test') {
             steps {
                 dir('./front-end'){
-                    sh 'yarn cypress:e2e:run'
+                    sh 'cypress:e2e:cov:cobertura'
+                }
+            }
+            post {
+                always {
+                  step([$class: 'CoberturaPublisher', coberturaReportFile: 'back-end/coverage/cobertura-coverage.xml'])
                 }
             }
         }
