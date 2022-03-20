@@ -105,7 +105,7 @@ stage('Run E2E Test') {
             }
             post {
                 always {
-                  step([$class: 'CoberturaPublisher', coberturaReportFile: 'back-end/coverage/cobertura-coverage.xml'])
+                  step([$class: 'CoberturaPublisher', coberturaReportFile: 'front-end/coverage/cobertura-coverage.xml'])
                 }
             }
         }
@@ -340,7 +340,7 @@ pipeline {
             }
             post {
                 always {
-                  step([$class: 'CoberturaPublisher', coberturaReportFile: 'back-end/coverage/cobertura-coverage.xml'])
+                  step([$class: 'CoberturaPublisher', coberturaReportFile: 'front-end/coverage/cobertura-coverage.xml'])
                 }
             }
         }
