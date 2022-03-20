@@ -57,19 +57,19 @@ stage('Run Component Test') {
 ```
 
 ```
-> stage 5 ทำการ Push
+> stage 6 ทำการ Push
 
 ## deploy
 ```
 
 ```
-> stage 6 ทำการ deploy
+> stage 7 ทำการ deploy
 
 ## test frontend
 ```
 
 ```
-> stage 5 ทดสอบ test frontend ของโปรเจค
+> stage 8 ทดสอบ test frontend ของโปรเจค
 
 ## Run E2E test
 ```
@@ -81,7 +81,7 @@ stage('Run Component Test') {
             }
         }
 ```
-> stage 6 ทดสอบในรูปแบบของ E2E test
+> stage 9 ทดสอบในรูปแบบของ E2E test
 
 ## Declarative: Post Actions
 ```
@@ -94,7 +94,7 @@ stage('Run Component Test') {
         }
     }
 ```
-> stage 7 แจ้งเตือนให้กับสมาชิกในทีม
+> stage 10 แจ้งเตือนให้กับสมาชิกในทีม
 
 # Backend
 ![Design Pipeline for backend](https://user-images.githubusercontent.com/56312673/159147111-774f7d38-0afd-4e4b-ba00-63817803cbb5.jpg)
