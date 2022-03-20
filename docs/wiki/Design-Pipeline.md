@@ -1,5 +1,6 @@
+![Design Pipeline](https://user-images.githubusercontent.com/56312673/159147034-57e19419-fd49-4198-90da-d71b1dae820f.jpg)
 # Frontend
-![Design Pipeline for frontend](https://user-images.githubusercontent.com/56312673/159146741-fa0aa2ea-3c08-4c50-995d-801192da96d2.jpg)
+![Design Pipeline for frontend](https://user-images.githubusercontent.com/56312673/159147058-c52e4496-4421-49a0-b90d-590a28d42b16.jpg)
 ## Pull Code
 ```
 
@@ -49,3 +50,4 @@
 > stage 7 สรุปผลของการทำงานทั้งหมด และแจ้งเตือนให้กับสมาชิกในทีม
 
 # Backend
+![Design Pipeline for backend](https://user-images.githubusercontent.com/56312673/159147111-774f7d38-0afd-4e4b-ba00-63817803cbb5.jpg)
