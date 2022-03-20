@@ -1,6 +1,6 @@
 ![Design Pipeline]()
 # Frontend
-![Design Pipeline for frontend](https://user-images.githubusercontent.com/56312673/159147058-c52e4496-4421-49a0-b90d-590a28d42b16.jpg)
+![Design Pipeline for frontend](https://user-images.githubusercontent.com/56312650/159169568-225341df-1846-4db3-bb29-858f92b7f38b.jpg)
 ## Pull Code
 ```
 stage('Pull code') {
