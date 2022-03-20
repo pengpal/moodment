@@ -86,44 +86,72 @@ stage('Download dependency') {
 ```
 > stage 2 ทำการดาวน์โหลดและติดตั้ง Dependency ต่าง ๆ ของตัวโปรเจค 
 
-## Unit test
+## Run unit test
 ```
 stage('Run unit test') {
             steps {
                 sh 'cd back-end && yarn run test'
             }
 ```
-> stage 3 ทดสอบในรูปแบบของ Unit test 
+> stage 3 ทดสอบในรูปแบบของ unit test 
 
-## Component test
+## Run component test
 ```
 stage('Run component test') {
             steps {
                 sh 'cd back-end && yarn run test:component'
             }
 ```
-> stage 4 ทดสอบในรูปแบบของ Component test 
+> stage 4 ทดสอบในรูปแบบของ component test 
+
+## Build
+```
+
+```
+> stage 5 ทำการ Build
+
+## Push
+```
+
+```
+> stage 6 ทำการ Push
 
 ## deploy
 ```
 
 ```
-> stage 5 ทำการ deploy
+> stage 7 ทำการ deploy
 
-## test backend
+## Test Backend	
 ```
-
+stage('Test Backend') {
+            steps {
+                sh "curl http://localhost:8080/"
+            }
+        }
 ```
-> stage 5 ทดสอบ test backend ของโปรเจค
+> stage 8 ทดสอบ Test Backend ของโปรเจค
 
 ## E2E test
 ```
-
+stage('E2E') {
+            steps {
+                dir('./back-end'){
+                    sh 'POSTGRES_DATABASE=postgres yarn run test:e2e'
+                }
+            }
+        }
 ```
-> stage 6 ทดสอบในรูปแบบของ E2E test
+> stage 9 ทดสอบในรูปแบบของ E2E test
 
-## Noti
+## Declarative: Post Actions
 ```
-
+post{
+        success{
+            notifyLINE("succeed")
+        }
+        failure{
+            notifyLINE("failure")
+        }
 ```
-> stage 7 ทำการสรุปและบันทึกผลของการทำงานทั้งหมดให้กับคนในทีมผ่าน log
+> stage 10 
