@@ -13,7 +13,7 @@ stage('Pull code') {
 
 ## Download dependency
 ```
- stage('Download dependency') {
+stage('Download dependency') {
             steps {
                 dir('./front-end'){
                     bat 'yarn install'
@@ -25,7 +25,7 @@ stage('Pull code') {
 
 ## Run Unit Test
 ```
- stage('Run Unit Test') {
+stage('Run Unit Test') {
             steps {
                 dir('./front-end'){
                     bat 'yarn jest:unit:run'
@@ -49,31 +49,55 @@ stage('Run Component Test') {
 
 ## Build
 ```
-
+stage('Build') {
+            steps {
+                dir('./front-end'){
+                    script{
+                        echo "Step: deploy"
+                    }
+                }
+            }
+        }
 ```
 > stage 5 ทำการ Build
 
 ## Push
 ```
-
+stage('Push') {
+            steps {
+                script{
+                    echo "Step: deploy"
+                }
+            }
+        }
 ```
 > stage 6 ทำการ Push
 
 ## Deploy
 ```
-
+stage('Deploy') {
+            steps {
+                script {
+                        echo "Step: deploy"
+                }
+            }
+        }
 ```
 > stage 7 ทำการ Deploy
 
 ## test frontend
 ```
-
+stage('Test Frontend') {
+            steps {
+                sh "curl http://localhost:8080/"
+            }
+        }
 ```
 > stage 8 ทดสอบ test frontend ของโปรเจค
 
 ## Run E2E test
 ```
- stage('Run E2E Test') {
+stage('Run E2E Test') {
             steps {
                 dir('./front-end'){
                     bat 'yarn cypress:e2e:run'
