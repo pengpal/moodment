@@ -33,7 +33,7 @@ stage('Pull code') {
             }
         }
 ```
-> stage 3 ทดสอบในรูปแบบของ Unit test 
+> stage 3 ทดสอบในรูปแบบของ Unit test โดยใช้คำสั่ง `yarn jest:unit:run`
 
 ## Run Component Test
 ```
@@ -45,7 +45,7 @@ stage('Run Component Test') {
             }
         }
 ```
-> stage 4 ทดสอบในรูปแบบของ Component test 
+> stage 4 ทดสอบในรูปแบบของ Component test โดยใช้คำสั่ง `yarn cypress:component:run`
 
 ## Build
 ```
@@ -81,7 +81,7 @@ stage('Run Component Test') {
             }
         }
 ```
-> stage 9 ทดสอบในรูปแบบของ E2E test
+> stage 9 ทดสอบในรูปแบบของ E2E test โดยใช้คำสั่ง `yarn cypress:e2e:run`
 
 ## Declarative: Post Actions
 ```
@@ -119,21 +119,15 @@ stage('Download dependency') {
 
 ## Run unit test
 ```
-stage('Run unit test') {
-            steps {
-                sh 'cd back-end && yarn run test'
-            }
+
 ```
-> stage 3 ทดสอบในรูปแบบของ unit test 
+> stage 3 ทดสอบในรูปแบบของ unit test โดยใช้คำสั่ง ``
 
 ## Run component test
 ```
-stage('Run component test') {
-            steps {
-                sh 'cd back-end && yarn run test:component'
-            }
+
 ```
-> stage 4 ทดสอบในรูปแบบของ component test 
+> stage 4 ทดสอบในรูปแบบของ component test โดยใช้คำสั่ง ``
 
 ## Build
 ```
@@ -165,15 +159,9 @@ stage('Test Backend') {
 
 ## E2E test
 ```
-stage('E2E') {
-            steps {
-                dir('./back-end'){
-                    sh 'POSTGRES_DATABASE=postgres yarn run test:e2e'
-                }
-            }
-        }
+
 ```
-> stage 9 ทดสอบในรูปแบบของ E2E test
+> stage 9 ทดสอบในรูปแบบของ E2E test โดยใช้คำสั่ง ``
 
 ## Declarative: Post Actions
 ```
