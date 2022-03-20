@@ -125,6 +125,12 @@ stage('Run E2E Test') {
 ```
 > stage 10 แจ้งเตือน line notify ให้กับสมาชิกในทีม
 
+`หมายเหตุ` หนูรัน pipeline ฝั่ง frontend จากเครื่องหนูได้ตามภาพเลยค่ะ แต่ว่าพอเอาไปรันใน server ของอาจารย์ component test มันไม่สามารถรันได้ หนูคิดว่าอาจจะเป็นเพราะ lib / dependency ในเครื่องเราไม่เท่ากันทำให้ไม่สามารถรันได้ค่ะ ขอบคุณค่ะ
+
+<p align="center">
+<img alt="" src="https://user-images.githubusercontent.com/56313629/159176666-b36ba9a7-a688-445a-b6fb-07cf05b3968f.PNG" width="700">
+</p>
+
 # Backend
 ![Design Pipeline for backend](https://user-images.githubusercontent.com/56312650/159167928-2cf6cb88-fd3f-4c2e-a51c-2edf35075837.jpg)
 ## Pull Code
