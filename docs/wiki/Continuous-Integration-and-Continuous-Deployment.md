@@ -33,3 +33,6 @@
 | 4   | Kanapakan  | lines changed: 1718  (1%)  | commits: 10 (8%)  |
 | 5   | it62070041 | lines changed: 45574 (24%) | commits: 12 (10%) |
 | 6   | pengpal  | lines changed: 9854  (21%) | commits: 46 (39%) |
+
+### List of Tasks
+  * [task 6 CI/CD pipeline with Jenkins](https://ourweus.atlassian.net/jira/software/projects/MM/boards/1/roadmap?selectedIssue=MM-123) in Jira
