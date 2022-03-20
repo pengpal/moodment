@@ -111,39 +111,87 @@ stage('Run Component Test') {
 ```
 stage('Download dependency') {
 
+           stage('Download dependency') {
             steps {
-                sh 'cd back-end && yarn install'
+                dir('./back-end'){
+                    sh 'yarn install'
+                }
             }
+        }
 ```
 > stage 2 ทำการดาวน์โหลดและติดตั้ง Dependency ต่าง ๆ ของตัวโปรเจค 
 
 ## Run unit test
 ```
+stage('Run unit test') {
+            steps {
+                dir('./back-end'){
+                    sh 'yarn run test:cov'
+                }
+            }
 
+        }
 ```
-> stage 3 ทดสอบในรูปแบบของ unit test โดยใช้คำสั่ง ``
+> stage 3 ทดสอบในรูปแบบของ unit test โดยใช้คำสั่ง `yarn run test:cov`
 
 ## Run component test
 ```
-
+stage('Run component test') {
+            steps {
+                dir('./back-end'){
+                    sh 'yarn run test:component:cov'
+                }
+            }
+        }
 ```
-> stage 4 ทดสอบในรูปแบบของ component test โดยใช้คำสั่ง ``
+> stage 4 ทดสอบในรูปแบบของ component test โดยใช้คำสั่ง `yarn run test:component:cov`
 
 ## Build
 ```
-
+stage('Build') {
+            steps {
+                dir('./back-end'){
+                    script{
+                        echo "Step: deploy"
+                        // dockerImage = docker.build("ghcr.io/pengpal/moodment/back-end:latest")
+                    }
+                }
+            }
+        }
 ```
 > stage 5 ทำการ Build
 
 ## Push
 ```
-
+stage('Push') {
+            steps {
+                script{
+                    echo "Step: deploy"
+                    // docker.withRegistry('https://ghcr.io', 'github-registry') {
+                    //     dockerImage.push("latest")
+                    // }
+                }
+            }
+        }
 ```
 > stage 6 ทำการ Push
 
 ## deploy
 ```
-
+stage('Deploy') {
+            steps {
+                script {
+                        echo "Step: deploy"
+                        // sshagent(credentials: ['ssh-mood-ment']) {
+                        // sh '''
+                        //     [ -d ~/.ssh ] || mkdir ~/.ssh && chmod 0700 ~/.ssh
+                        //     ssh-keyscan -H server.example.com >> ~/.ssh/known_hosts
+                        //     ssh root@server.example.com 'cd ./deployments/ && sh ./setup.sh latest'
+                        // '''
+                        // }
+                }
+            }
+        }
 ```
 > stage 7 ทำการ deploy
 
@@ -159,9 +207,20 @@ stage('Test Backend') {
 
 ## E2E test
 ```
-
+stage('E2E') {
+            steps {
+                dir('./back-end'){
+                    sh 'POSTGRES_DATABASE=postgres yarn run test:e2e:cov'
+                }
+            }
+            post {
+                always {
+                  step([$class: 'CoberturaPublisher', coberturaReportFile: 'back-end/coverage/cobertura-coverage.xml'])
+                }
+            }
+        }
 ```
-> stage 9 ทดสอบในรูปแบบของ E2E test โดยใช้คำสั่ง ``
+> stage 9 ทดสอบในรูปแบบของ E2E test โดยใช้คำสั่ง `POSTGRES_DATABASE=postgres yarn run test:e2e:cov`
 
 ## Declarative: Post Actions
 ```
