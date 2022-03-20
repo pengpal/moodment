@@ -1,6 +1,7 @@
 ### Design Pipeline and Description
 * [Frontend](https://github.com/pengpal/moodment/blob/main/docs/wiki/Design-Pipeline.md#Frontend)
 * [Backend](https://github.com/pengpal/moodment/blob/main/docs/wiki/Design-Pipeline.md#Backend)
+* [MoodMent](https://github.com/pengpal/moodment/blob/main/docs/wiki/Design-Pipeline.md#moodment-pipeline)
 
 ### pipeline in http://server.example.com:8080/
 * Frontend (team-14-frontend)
