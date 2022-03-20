@@ -59,11 +59,11 @@ stage('Run Component Test') {
 ```
 > stage 6 ทำการ Push
 
-## deploy
+## Deploy
 ```
 
 ```
-> stage 7 ทำการ deploy
+> stage 7 ทำการ Deploy
 
 ## test frontend
 ```
@@ -176,7 +176,7 @@ stage('Push') {
 ```
 > stage 6 ทำการ Push
 
-## deploy
+## Deploy
 ```
 stage('Deploy') {
             steps {
