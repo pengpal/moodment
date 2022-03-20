@@ -16,12 +16,12 @@
 
 | No. | Name       | Line Change (%)           | No. of Commit (%) |
 | --- | ---------- | ------------------------- | ----------------- |
-| 1   | it62070040 | lines changed:  (%) | commits:  (%) |
-| 2   | chulalak   | lines changed:  (%) | commits:  (%)|
-| 3   | Japanapi   | lines changed:  (%) | commits:  (%) |
-| 4   | Kanapakan  | lines changed:  (%) | commits:  (%) |
-| 5   | it62070041 | lines changed:  (%) | commits:  (%) |
-| 6   | pengpal  | lines changed:  (%) | commits:  (%) |
+| 1   | it62070040 | lines changed: 1316 (18%) | commits: 88 (16%) |
+| 2   | chulalak   | lines changed: 1239 (17%) | commits: 118 (21%) |
+| 3   | Japanapi   | lines changed: 1208 (16%) | commits: 89 (16%) |
+| 4   | Kanapakan  | lines changed: 1226 (16%) | commits: 103 (18%) |
+| 5   | it62070041 | lines changed: 1341 (18%) | commits: 88 (16%) |
+| 6   | pengpal  | lines changed: 1165 (16%) | commits: 79 (14%) |
 
    * สรุป Line Change และ จำนวน Commit ของ Code
 
