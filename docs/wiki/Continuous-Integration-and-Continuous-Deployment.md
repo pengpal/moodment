@@ -2,6 +2,10 @@
 * [Frontend](https://github.com/pengpal/moodment/blob/main/docs/wiki/Design-Pipeline.md#Frontend)
 * [Backend](https://github.com/pengpal/moodment/blob/main/docs/wiki/Design-Pipeline.md#Backend)
 
+### pipeline in http://server.example.com:8080/
+* Frontend (team-14-frontend)
+* Backend (team-14-backend)
+
 ### Line Change and Commit
   * สรุป Line Change และ จำนวน Commit ของ Wiki
 
