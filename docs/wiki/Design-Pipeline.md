@@ -5,7 +5,7 @@
 ```
 stage('Pull code') {
             steps {
-                git branch: 'feature/test-frontend', url: 'https://github.com/pengpal/moodment.git'
+                git branch: 'main', url: 'https://github.com/pengpal/moodment.git'
             }
         }
 ```
@@ -13,10 +13,10 @@ stage('Pull code') {
 
 ## Download dependency
 ```
-stage('Download dependency') {
+ stage('Download dependency') {
             steps {
                 dir('./front-end'){
-                    sh 'yarn install'
+                    bat 'yarn install'
                 }
             }
         }
@@ -25,10 +25,10 @@ stage('Download dependency') {
 
 ## Run Unit Test
 ```
-stage('Run Unit Test') {
+ stage('Run Unit Test') {
             steps {
                 dir('./front-end'){
-                    sh 'yarn jest:unit:run'
+                    bat 'yarn jest:unit:run'
                 }
             }
         }
@@ -37,7 +37,13 @@ stage('Run Unit Test') {
 
 ## Run Component Test
 ```
-
+stage('Run Component Test') {
+            steps {
+                dir('./front-end'){
+                    bat 'yarn cypress:component:run'
+                }
+            }
+        }
 ```
 > stage 4 ทดสอบในรูปแบบของ Component test 
 
@@ -67,15 +73,28 @@ stage('Run Unit Test') {
 
 ## Run E2E test
 ```
-
+ stage('Run E2E Test') {
+            steps {
+                dir('./front-end'){
+                    bat 'yarn cypress:e2e:run'
+                }
+            }
+        }
 ```
 > stage 6 ทดสอบในรูปแบบของ E2E test
 
-## Noti
+## Declarative: Post Actions
 ```
-
+ post{
+        success{
+            notifyLINE("succeed")
+        }
+        failure{
+            notifyLINE("failure")
+        }
+    }
 ```
-> stage 7 สรุปผลของการทำงานทั้งหมด และแจ้งเตือนให้กับสมาชิกในทีม
+> stage 7 แจ้งเตือนให้กับสมาชิกในทีม
 
 # Backend
 ![Design Pipeline for backend](https://user-images.githubusercontent.com/56312673/159147111-774f7d38-0afd-4e4b-ba00-63817803cbb5.jpg)
