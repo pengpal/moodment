@@ -3,19 +3,35 @@
 ![Design Pipeline for frontend](https://user-images.githubusercontent.com/56312673/159147058-c52e4496-4421-49a0-b90d-590a28d42b16.jpg)
 ## Pull Code
 ```
-
+stage('Pull code') {
+            steps {
+                git branch: 'feature/test-frontend', url: 'https://github.com/pengpal/moodment.git'
+            }
+        }
 ```
 > Stage 1 Pull Code มาจาก Branch main ของโปรเจค
 
 ## Download dependency
 ```
-
+stage('Download dependency') {
+            steps {
+                dir('./front-end'){
+                    sh 'yarn install'
+                }
+            }
+        }
 ```
 > stage 2 ทำการดาวน์โหลดและติดตั้ง Dependency ต่าง ๆ ของตัวโปรเจค 
 
 ## Unit test
 ```
-
+stage('Run Unit Test') {
+            steps {
+                dir('./front-end'){
+                    sh 'yarn jest:unit:run'
+                }
+            }
+        }
 ```
 > stage 3 ทดสอบในรูปแบบของ Unit test 
 
