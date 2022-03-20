@@ -17,6 +17,7 @@
     - [Testing Result](https://github.com/pengpal/moodment/blob/main/docs/wiki/Testing-Project-and-Result.md#testing-result)
     - [Summary of Line Change and Commit for Wiki and Code](https://github.com/pengpal/moodment/blob/main/docs/wiki/Project-Structure-&-Testing-Strategies.md#line-change-and-commit)
 - [Task 6](https://github.com/pengpal/moodment/blob/main/docs/wiki/Continuous-Integration-and-Continuous-Deployment.md) Continuous Integration and Continuous Deployment
+    - [Testing Strategies](https://github.com/pengpal/moodment/blob/main/docs/wiki/Testing-Strategies-and-Tools.md#testing-strategies) **มีการแก้ไขเพิ่มเติม**
     - [Design Pipeline for Frontend](https://github.com/pengpal/moodment/blob/main/docs/wiki/Design-Pipeline.md#Frontend)
     - [Design Pipeline for Backend](https://github.com/pengpal/moodment/blob/main/docs/wiki/Design-Pipeline.md#Backend)
     - [Summary of Line Change and Commit for Wiki and Code](https://github.com/pengpal/moodment/blob/main/docs/wiki/Continuous-Integration-and-Continuous-Deployment.md#Line-Change-and-Commit)
