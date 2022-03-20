@@ -53,25 +53,38 @@
 ![Design Pipeline for backend](https://user-images.githubusercontent.com/56312673/159147111-774f7d38-0afd-4e4b-ba00-63817803cbb5.jpg)
 ## Pull Code
 ```
-
+ stage('Pull code') {
+            steps {
+                git branch: 'main', url: 'https://github.com/pengpal/moodment.git'
+            }
 ```
 > Stage 1 Pull Code มาจาก Branch main ของโปรเจค
 
 ## Download dependency
 ```
+stage('Download dependency') {
 
+            steps {
+                sh 'cd back-end && yarn install'
+            }
 ```
 > stage 2 ทำการดาวน์โหลดและติดตั้ง Dependency ต่าง ๆ ของตัวโปรเจค 
 
 ## Unit test
 ```
-
+stage('Run unit test') {
+            steps {
+                sh 'cd back-end && yarn run test'
+            }
 ```
 > stage 3 ทดสอบในรูปแบบของ Unit test 
 
 ## Component test
 ```
-
+stage('Run component test') {
+            steps {
+                sh 'cd back-end && yarn run test:component'
+            }
 ```
 > stage 4 ทดสอบในรูปแบบของ Component test 
 
@@ -81,11 +94,11 @@
 ```
 > stage 5 ทำการ deploy
 
-## test frontend
+## test backend
 ```
 
 ```
-> stage 5 ทดสอบ test frontend ของโปรเจค
+> stage 5 ทดสอบ test backend ของโปรเจค
 
 ## E2E test
 ```
@@ -97,4 +110,4 @@
 ```
 
 ```
-> stage 7 สรุปผลของการทำงานทั้งหมด และแจ้งเตือนให้กับสมาชิกในทีม
+> stage 7 ทำการสรุปและบันทึกผลของการทำงานทั้งหมดให้กับคนในทีมผ่าน log
