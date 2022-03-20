@@ -1,4 +1,5 @@
 # Frontend
+![Design Pipeline for frontend](https://user-images.githubusercontent.com/56312673/159146741-fa0aa2ea-3c08-4c50-995d-801192da96d2.jpg)
 ## Pull Code
 ```
 
@@ -11,17 +12,17 @@
 ```
 > stage 2 ทำการดาวน์โหลดและติดตั้ง Dependency ต่าง ๆ ของตัวโปรเจค 
 
-## Unit Test
+## Unit test
 ```
 
 ```
-> stage 3 ทดสอบในรูปแบบของ Unit Test 
+> stage 3 ทดสอบในรูปแบบของ Unit test 
 
-## Component Test
+## Component test
 ```
 
 ```
-> stage 4 ทดสอบในรูปแบบของ Component Test 
+> stage 4 ทดสอบในรูปแบบของ Component test 
 
 ## deploy
 ```
@@ -29,17 +30,17 @@
 ```
 > stage 5 ทำการ deploy
 
-## Test Frontend
+## test frontend
 ```
 
 ```
-> stage 5 ทดสอบ Test Frontend ของโปรเจค
+> stage 5 ทดสอบ test frontend ของโปรเจค
 
-## E2E Test
+## E2E test
 ```
 
 ```
-> stage 6 ทดสอบในรูปแบบของ E2E Test
+> stage 6 ทดสอบในรูปแบบของ E2E test
 
 ## Noti
 ```
