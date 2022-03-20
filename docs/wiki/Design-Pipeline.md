@@ -168,12 +168,12 @@ stage('Run unit test') {
 stage('Run component test') {
             steps {
                 dir('./back-end'){
-                    sh 'yarn run test:component:cov'
+                    sh 'POSTGRES_DATABASE=dev_moodment yarn run test:component'
                 }
             }
         }
 ```
-> stage 4 ทดสอบในรูปแบบของ component test โดยใช้คำสั่ง `yarn run test:component:cov`
+> stage 4 ทดสอบในรูปแบบของ component test โดยใช้คำสั่ง `POSTGRES_DATABASE=dev_moodment yarn run test:component`
 
 ## Build
 ```
