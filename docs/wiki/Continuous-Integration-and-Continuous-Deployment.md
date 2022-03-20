@@ -27,9 +27,9 @@
 
 | No. | Name       | Line Change (%) | No. of Commit (%) |
 | --- | ---------- | --------------- | ----------------- |
-| 1   | it62070040 | lines changed:  (%)  | commits:  (%) |
-| 2   | chulalak   | lines changed:  (%) | commits:  (%) |
-| 3   | Japanapi   | lines changed:  (%)  | commits:  (%) |
-| 4   | Kanapakan  | lines changed:  (%)  | commits:   (%)  |
-| 5   | it62070041 | lines changed:  (%) | commits:  (%)  |
-| 6   | pengpal  | lines changed:  (%) | commits:  (%) |
+| 1   | it62070040 | lines changed: 9520  (5%)  | commits:  9 (8%)  |
+| 2   | chulalak   | lines changed: 79909 (42%) | commits: 19 (16%) |
+| 3   | Japanapi   | lines changed: 13922 (7%)  | commits: 23 (19%) |
+| 4   | Kanapakan  | lines changed: 1718  (1%)  | commits: 10 (8%)  |
+| 5   | it62070041 | lines changed: 45574 (24%) | commits: 12 (10%) |
+| 6   | pengpal  | lines changed: 9854  (21%) | commits: 46 (39%) |
