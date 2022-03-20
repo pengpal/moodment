@@ -1,6 +1,6 @@
-![Design Pipeline](https://user-images.githubusercontent.com/56312650/159172027-3ca3717b-16de-42b6-8c88-78ef06f7ef52.jpg)
+![Design Pipeline](https://user-images.githubusercontent.com/56312650/159173105-33e5e3e2-3082-4d8f-8081-1f807f3281a3.jpg)
 # Frontend
-![Design Pipeline for frontend](https://user-images.githubusercontent.com/56312650/159169568-225341df-1846-4db3-bb29-858f92b7f38b.jpg)
+![Design Pipeline for frontend](https://user-images.githubusercontent.com/56312650/159173156-a7816af6-a6b8-46e4-b8c1-1af3083025df.jpg)
 ## Pull Code
 ```
 stage('Pull code') {
@@ -16,7 +16,7 @@ stage('Pull code') {
 stage('Download dependency') {
             steps {
                 dir('./front-end'){
-                    bat 'yarn install'
+                    sh 'yarn install'
                 }
             }
         }
@@ -28,7 +28,7 @@ stage('Download dependency') {
 stage('Run Unit Test') {
             steps {
                 dir('./front-end'){
-                    bat 'yarn jest:unit:run'
+                    sh 'yarn jest:unit:run'
                 }
             }
         }
@@ -40,7 +40,7 @@ stage('Run Unit Test') {
 stage('Run Component Test') {
             steps {
                 dir('./front-end'){
-                    bat 'yarn cypress:component:run'
+                    sh 'yarn cypress:component:run'
                 }
             }
         }
@@ -89,7 +89,7 @@ stage('Deploy') {
 ```
 stage('Test Frontend') {
             steps {
-                sh "curl http://localhost:8080/"
+                sh "curl https://moodment.ourweus.space/"
             }
         }
 ```
@@ -100,12 +100,17 @@ stage('Test Frontend') {
 stage('Run E2E Test') {
             steps {
                 dir('./front-end'){
-                    bat 'yarn cypress:e2e:run'
+                    sh 'cypress:e2e:cov:cobertura'
+                }
+            }
+            post {
+                always {
+                  step([$class: 'CoberturaPublisher', coberturaReportFile: 'back-end/coverage/cobertura-coverage.xml'])
                 }
             }
         }
 ```
-> stage 9 ทดสอบในรูปแบบของ E2E test โดยใช้คำสั่ง `yarn cypress:e2e:run`
+> stage 9 ทดสอบในรูปแบบของ E2E test โดยใช้คำสั่ง `cypress:e2e:cov:cobertura`
 
 ## Declarative: Post Actions
 ```
@@ -118,7 +123,7 @@ stage('Run E2E Test') {
         }
     }
 ```
-> stage 10 แจ้งเตือนให้กับสมาชิกในทีม
+> stage 10 แจ้งเตือน line notify ให้กับสมาชิกในทีม
 
 # Backend
 ![Design Pipeline for backend](https://user-images.githubusercontent.com/56312650/159167928-2cf6cb88-fd3f-4c2e-a51c-2edf35075837.jpg)
@@ -256,7 +261,7 @@ post{
             notifyLINE("failure")
         }
 ```
-> stage 10 แจ้งเตือนให้กับสมาชิกในทีม
+> stage 10 แจ้งเตือน line notify ให้กับสมาชิกในทีม
 
 
 
