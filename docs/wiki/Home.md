@@ -22,7 +22,7 @@
 - [Task 6](https://github.com/pengpal/moodment/blob/main/docs/wiki/Continuous-Integration-and-Continuous-Deployment.md) Continuous Integration and Continuous Deployment
     - [Design Pipeline for Frontend](https://github.com/pengpal/moodment/blob/main/docs/wiki/Design-Pipeline.md#Frontend)
     - [Design Pipeline for Backend](https://github.com/pengpal/moodment/blob/main/docs/wiki/Design-Pipeline.md#Backend)
-    - [Summary of Line Change and Commit for Wiki and Code]()
+    - [Summary of Line Change and Commit for Wiki and Code](https://github.com/pengpal/moodment/blob/main/docs/wiki/Continuous-Integration-and-Continuous-Deployment.md#Line-Change-and-Commit)
 
 ## Table of Contents
 
