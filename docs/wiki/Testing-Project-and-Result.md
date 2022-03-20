@@ -26,62 +26,26 @@ yarn jest:unit:cov
 
 ### Integration Testing
 
-- Run Integration  Testing
-
 1. รันคำสั่งใน terminal
 
 ```
-yarn cypress:run
-```
-
-2. กดเลือกไฟล์ `integration.spec.js` แล้วรอจนโปรแกรมรันเสร็จ
-
-3. ctrl + c เพื่อปิดการ run ใน terminal
-
-- Run Code coverage
-
-```
-yarn cypress:cov
+yarn cypress:integration:cov
 ```
 
 ### Component Testing
 
-- Run Component Testing
-
 1. รันคำสั่งใน terminal
 
 ```
-yarn cypress:run
-```
-
-2. กดเลือกไฟล์ `component.spec.js` แล้วรอจนโปรแกรมรันเสร็จ
-
-3. ctrl + c เพื่อปิดการ run ใน terminal
-
-- Run Code coverage
-
-```
-yarn cypress:cov
+yarn cypress:component:cov
 ```
 
 ### End-to-End Testing
 
-- Run End-to-End Testing
-
 1. รันคำสั่งใน terminal
 
 ```
-yarn cypress:run
-```
-
-2. กดเลือกไฟล์ `e2e.spec.js` แล้วรอจนโปรแกรมรันเสร็จ
-
-3. ctrl + c เพื่อปิดการ run ใน terminal
-
-- Run Code coverage
-
-```
-yarn cypress:cov
+yarn cypress:e2e:cov
 ```
 
 ## Backend
