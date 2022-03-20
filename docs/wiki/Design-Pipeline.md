@@ -258,3 +258,90 @@ post{
 ```
 > stage 10 แจ้งเตือนให้กับสมาชิกในทีม
 
+
+
+## Moodment Pipeline
+### Frontend
+```
+pipeline {
+    agent any
+
+    stages {
+        stage('Pull code') {
+            steps {
+                git branch: 'feature/test-frontend', url: 'https://github.com/pengpal/moodment.git'
+            }
+        }
+        stage('Download dependency') {
+            steps {
+                dir('./front-end'){
+                    sh 'yarn install'
+                }
+            }
+        }
+        stage('Run Unit Test') {
+            steps {
+                dir('./front-end'){
+                    sh 'yarn jest:unit:run'
+                }
+            }
+        }
+        stage('Run Component Test') {
+            environment {
+                // we will be recording test results and video on Cypress dashboard
+                // to record we need to set an environment variable
+                // we can load the record key variable from credentials store
+                // see https://jenkins.io/doc/book/using/using-credentials/
+                CYPRESS_RECORD_KEY = "da09cc7d-4833-4572-b488-95b519d08712"
+            }
+            steps {
+                dir('./front-end'){
+                    sh 'apt-get install libgtk2.0-0 libgtk-3-0 libgbm-dev libnotify-dev libgconf-2-4 libnss3 libxss1 libasound2 libxtst6 xauth xvfb -y'
+                    sh 'yarn cypress:component:run'
+                }
+            }
+        }
+        stage('Build') {
+            steps {
+                dir('./front-end'){
+                    script{
+                        echo "Step: deploy"
+                    }
+                }
+            }
+        }
+        stage('Push') {
+            steps {
+                script{
+                    echo "Step: deploy"
+                }
+            }
+        }
+        // ssh-mood-ment
+        stage('Deploy') {
+            steps {
+                script {
+                        echo "Step: deploy"
+                }
+            }
+        }
+        stage('Run E2E Test') {
+            steps {
+                dir('./front-end'){
+                    sh 'yarn cypress:e2e:run'
+                }
+            }
+        }
+    }
+    post{
+        success{
+            notifyLINE("succeed")
+        }
+        failure{
+            notifyLINE("failure")
+        }
+    }
+}
+```
+
+### Backend
