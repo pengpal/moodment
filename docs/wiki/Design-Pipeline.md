@@ -23,7 +23,7 @@ stage('Download dependency') {
 ```
 > stage 2 ทำการดาวน์โหลดและติดตั้ง Dependency ต่าง ๆ ของตัวโปรเจค 
 
-## Unit test
+## Run Unit Test
 ```
 stage('Run Unit Test') {
             steps {
@@ -35,17 +35,29 @@ stage('Run Unit Test') {
 ```
 > stage 3 ทดสอบในรูปแบบของ Unit test 
 
-## Component test
+## Run Component Test
 ```
 
 ```
 > stage 4 ทดสอบในรูปแบบของ Component test 
 
+## Build
+```
+
+```
+> stage 5 ทำการ Build
+
+## Push
+```
+
+```
+> stage 5 ทำการ Push
+
 ## deploy
 ```
 
 ```
-> stage 5 ทำการ deploy
+> stage 6 ทำการ deploy
 
 ## test frontend
 ```
@@ -53,7 +65,7 @@ stage('Run Unit Test') {
 ```
 > stage 5 ทดสอบ test frontend ของโปรเจค
 
-## E2E test
+## Run E2E test
 ```
 
 ```
