@@ -97,7 +97,7 @@ stage('Run Component Test') {
 > stage 10 แจ้งเตือนให้กับสมาชิกในทีม
 
 # Backend
-![Design Pipeline for backend](https://user-images.githubusercontent.com/56312650/159165829-897e2b34-0d4f-4430-b0a6-9ea09ff75618.jpg)
+![Design Pipeline for backend](https://user-images.githubusercontent.com/56312650/159167928-2cf6cb88-fd3f-4c2e-a51c-2edf35075837.jpg)
 ## Pull Code
 ```
  stage('Pull code') {
