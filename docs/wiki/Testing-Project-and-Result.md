@@ -104,44 +104,26 @@ yarn run test:cov
 
 ### Integration Testing
 
-1. แก้ไขไฟล์ `.env` ใน `back-end/.env` บรรทัดที่ 8 เพื่อเปลี่ยน database สำหรับ run integration test
+1. รันคำสั่งใน terminal
 
 ```
-POSTGRES_DATABASE=test_moodment
-```
-
-2. รันคำสั่งใน terminal
-
-```
-yarn run test:integration:cov
+POSTGRES_DATABASE=test_moodment yarn run test:integration:cov
 ```
 
 ### Component Testing
 
-1. แก้ไขไฟล์ `.env` ใน `back-end/.env` บรรทัดที่ 8 เพื่อเปลี่ยน database
+1. รันคำสั่งใน terminal
 
 ```
-POSTGRES_DATABASE=dev_moodment
-```
-
-2. รันคำสั่งใน terminal
-
-```
-yarn run test:component:cov
+POSTGRES_DATABASE=dev_moodment yarn run test:component:cov
 ```
 
 ### End-to-End Testing
 
-1. ตรวจสอบไฟล์ `.env` ใน `back-end/.env` บรรทัดที่ 8 ต้องเป็นตามนี้
+1. รันคำสั่งใน terminal
 
 ```
-POSTGRES_DATABASE=dev_moodment
-```
-
-2. รันคำสั่งใน terminal
-
-```
-yarn run test:e2e:cov
+POSTGRES_DATABASE=postgres yarn run test:e2e:cov
 ```
 
 # Testing Result
