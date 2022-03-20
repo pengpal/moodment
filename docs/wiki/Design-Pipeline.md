@@ -1,4 +1,4 @@
-![Design Pipeline](https://user-images.githubusercontent.com/56312673/159147034-57e19419-fd49-4198-90da-d71b1dae820f.jpg)
+![Design Pipeline]()
 # Frontend
 ![Design Pipeline for frontend](https://user-images.githubusercontent.com/56312673/159147058-c52e4496-4421-49a0-b90d-590a28d42b16.jpg)
 ## Pull Code
