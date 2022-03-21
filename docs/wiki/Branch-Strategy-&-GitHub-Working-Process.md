@@ -21,9 +21,10 @@
 1. `main` : Branch หลัก เป็น branch หลักที่ถูกสร้างขึ้นมา โดย branch main นี้ ใช้สำหรับเก็บโปรเจคทั้งหมด
 2. `dev` : Branch สำหรับใช้ทำงาน และต้อง test ให้เรียบร้อยก่อนจะ merge เข้า main
 3. `feature/name-of-feature` : จะแตกออกมาจาก dev เพื่อทำแต่ละ feature และต้อง test feature เรียบร้อยก่อนจะ merge เข้า dev
+4. `fix/name-of-fix` : จะแตกออกมาจาก dev เพื่อแก้ไข code ที่มีอยู่เดิม
 
 ### **การตั้งชื่อ Branch**
-* ขึ้นต้นด้วย `feature/`
+* ขึ้นต้นด้วย `feature/` หรือ `fix/`
 * ตามด้วยชื่อที่ต้องการตั้ง เช่น name-of-feature โดยคั่นแต่ละคำด้วย `-`
 * ตัวอย่างเช่น `feature/add-review`
 
