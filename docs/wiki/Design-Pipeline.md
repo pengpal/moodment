@@ -337,7 +337,9 @@ def notifyLINE(status) {
 
 pipeline {
     agent any
-
+    options {
+        ansiColor('xterm')
+    }
     stages {
         stage('Pull code') {
             steps {
@@ -353,15 +355,32 @@ pipeline {
         }
         stage('Run Unit Test') {
             steps {
-                dir('./front-end'){
-                    sh 'yarn jest:unit:run'
+                dir('./front-end') {
+                    sh 'yarn jest:unit:cov'
+                    publishHTML target: [
+                        allowMissing: false,
+                        alwaysLinkToLastBuild: false,
+                        keepAll: true,
+                        reportDir: "./coverage/lcov-report",
+                        reportFiles: "index.html",
+                        reportName: 'Unit Test Report'
+                    ]
                 }
             }
         }
         stage('Run Component Test') {
             steps {
                 dir('./front-end'){
-                    sh 'yarn cypress:component:run'
+                    echo 'Step: Component Test'
+        //             sh 'yarn test:component:run'
+        //             publishHTML target: [
+        //                 allowMissing: false,
+        //                 alwaysLinkToLastBuild: false,
+        //                 keepAll: true,
+        //                 reportDir: './coverage/lcov-report',
+        //                 reportFiles: 'index.html',
+        //                 reportName: 'Component Test Report'
+        //             ]
                 }
             }
         }
