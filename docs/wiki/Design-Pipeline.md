@@ -27,8 +27,16 @@ stage('Download dependency') {
 ```
 stage('Run Unit Test') {
             steps {
-                dir('./front-end'){
-                    sh 'yarn jest:unit:run'
+                dir('./front-end') {
+                    sh 'yarn jest:unit:cov'
+                    publishHTML target: [
+                        allowMissing: false,
+                        alwaysLinkToLastBuild: false,
+                        keepAll: true,
+                        reportDir: "./coverage/lcov-report",
+                        reportFiles: "index.html",
+                        reportName: 'Unit Test Report'
+                    ]
                 }
             }
         }
@@ -40,12 +48,21 @@ stage('Run Unit Test') {
 stage('Run Component Test') {
             steps {
                 dir('./front-end'){
-                    sh 'yarn cypress:component:run'
+                    echo 'Step: Component Test'
+        //             sh 'yarn test:component:run'
+        //             publishHTML target: [
+        //                 allowMissing: false,
+        //                 alwaysLinkToLastBuild: false,
+        //                 keepAll: true,
+        //                 reportDir: './coverage/lcov-report',
+        //                 reportFiles: 'index.html',
+        //                 reportName: 'Component Test Report'
+        //             ]
                 }
             }
         }
 ```
-> stage 4 ทดสอบในรูปแบบของ Component test โดยใช้คำสั่ง `yarn cypress:component:run`
+> stage 4 ทดสอบในรูปแบบของ Component test โดยใช้คำสั่ง `yarn test:component:run`
 
 ## Build
 ```
@@ -100,17 +117,23 @@ stage('Test Frontend') {
 stage('Run E2E Test') {
             steps {
                 dir('./front-end'){
-                    sh 'cypress:e2e:cov:cobertura'
-                }
-            }
-            post {
-                always {
-                  step([$class: 'CoberturaPublisher', coberturaReportFile: 'front-end/coverage/cobertura-coverage.xml'])
+                    // echo "Step: E2E Test"
+                    //  sh 'mkdir -p ./.nyc_output'
+                    sh 'yarn test:e2e:run'
+                    publishHTML target: [
+                        allowMissing: false,
+                        alwaysLinkToLastBuild: false,
+                        keepAll: true,
+                        reportDir: './coverage/lcov-report',
+                        reportFiles: 'index.html',
+                        reportName: 'E2E Test Report'
+                    ]
                 }
             }
         }
+    }
 ```
-> stage 9 ทดสอบในรูปแบบของ E2E test โดยใช้คำสั่ง `cypress:e2e:cov:cobertura`
+> stage 9 ทดสอบในรูปแบบของ E2E test โดยใช้คำสั่ง `yarn test:e2e:run`
 
 ## Notification
 ```
@@ -127,9 +150,18 @@ stage('Run E2E Test') {
 
 `หมายเหตุ` หนูรัน pipeline ฝั่ง frontend จากเครื่องหนูได้ตามภาพเลยค่ะ แต่ว่าพอเอาไปรันใน server ของอาจารย์ component test มันไม่สามารถรันได้ หนูคิดว่าอาจจะเป็นเพราะ lib / dependency ในเครื่องเราไม่เท่ากันทำให้ไม่สามารถรันได้ค่ะ ขอบคุณค่ะ
 
+
 <p align="center">
 <img alt="" src="https://user-images.githubusercontent.com/56313629/159176666-b36ba9a7-a688-445a-b6fb-07cf05b3968f.PNG" width="700">
 </p>
+
+`หมายเหตุ2` หนูรัน pipeline ฝั่ง frontend จากเครื่องหนูได้ตามภาพเลยค่ะ แต่ว่าพอเอาไปรันใน server ของอาจารย์ ตัว E2E Test Report แสดงค่าไม่ถูกต้องค่ะ มันควรได้ค่าตามภาพข้างล่าง
+
+<p align="center">
+<img alt="" src="https://user-images.githubusercontent.com/56270434/159751855-3139dac1-ef5f-4933-95cf-464e4b95afec.png" width="700">
+</p>
+
+
 
 # Backend
 ![Design Pipeline for backend](https://user-images.githubusercontent.com/56312650/159167928-2cf6cb88-fd3f-4c2e-a51c-2edf35075837.jpg)
@@ -291,6 +323,7 @@ post{
 
 ## Moodment Pipeline
 ### Frontend
+[Jenkinsfile for Frontend](https://github.com/pengpal/moodment/blob/dev/front-end/Jenkinsfile)
 ```
 def notifyLINE(status) {
     def token = "<token>"
