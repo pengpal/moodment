@@ -177,21 +177,29 @@ stage('Run unit test and Generate unit test report') {
 
 ## Run component test
 ```
-stage('Run component test') {
+stage('Run component test and Generate component test report') {
             steps {
-                dir('./back-end'){
-                    sh 'POSTGRES_DATABASE=dev_moodment yarn run test:component'
+                dir('./back-end') {
+                    sh 'yarn run test:component:cov'
+                    publishHTML target: [
+                        allowMissing: false,
+                        alwaysLinkToLastBuild: false,
+                        keepAll: true,
+                        reportDir: './coverage/lcov-report',
+                        reportFiles: 'index.html',
+                        reportName: 'Component Test Report'
+                    ]
                 }
             }
         }
 ```
-> stage 4 ทดสอบในรูปแบบของ component test โดยใช้คำสั่ง `POSTGRES_DATABASE=dev_moodment yarn run test:component`
+> stage 4 ทดสอบในรูปแบบของ component test โดยใช้คำสั่ง `yarn run test:component:cov`
 
 ## Build
 ```
 stage('Build') {
             steps {
-                dir('./back-end'){
+                dir('./back-end') {
                     script{
                         echo "Step: deploy"
                         // dockerImage = docker.build("ghcr.io/pengpal/moodment/back-end:latest")
@@ -248,20 +256,24 @@ stage('Test Backend') {
 
 ## E2E test
 ```
-stage('E2E') {
+stage('Run E2E test and Generate E2E test report') {
             steps {
-                dir('./back-end'){
-                    sh 'POSTGRES_DATABASE=postgres yarn run test:e2e:cov'
-                }
-            }
-            post {
-                always {
-                  step([$class: 'CoberturaPublisher', coberturaReportFile: 'back-end/coverage/cobertura-coverage.xml'])
+                dir('./back-end') {
+                    sh 'yarn run test:e2e:cov'
+                    publishHTML target: [
+                        allowMissing: false,
+                        alwaysLinkToLastBuild: false,
+                        keepAll: true,
+                        reportDir: './coverage/lcov-report',
+                        reportFiles: 'index.html',
+                        reportName: 'E2E Test Report'
+                    ]
                 }
             }
         }
+    }
 ```
-> stage 9 ทดสอบในรูปแบบของ E2E test โดยใช้คำสั่ง `POSTGRES_DATABASE=postgres yarn run test:e2e:cov`
+> stage 9 ทดสอบในรูปแบบของ E2E test โดยใช้คำสั่ง `yarn run test:e2e:cov`
 
 ## Notification
 ```
