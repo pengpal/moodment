@@ -411,12 +411,17 @@ pipeline {
         stage('Run E2E Test') {
             steps {
                 dir('./front-end'){
-                    sh 'cypress:e2e:cov:cobertura'
-                }
-            }
-            post {
-                always {
-                  step([$class: 'CoberturaPublisher', coberturaReportFile: 'front-end/coverage/cobertura-coverage.xml'])
+                    // echo "Step: E2E Test"
+                    //  sh 'mkdir -p ./.nyc_output'
+                    sh 'yarn test:e2e:run'
+                    publishHTML target: [
+                        allowMissing: false,
+                        alwaysLinkToLastBuild: false,
+                        keepAll: true,
+                        reportDir: './coverage/lcov-report',
+                        reportFiles: 'index.html',
+                        reportName: 'E2E Test Report'
+                    ]
                 }
             }
         }
