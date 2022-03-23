@@ -135,18 +135,17 @@ stage('Run E2E Test') {
 ![Design Pipeline for backend](https://user-images.githubusercontent.com/56312650/159167928-2cf6cb88-fd3f-4c2e-a51c-2edf35075837.jpg)
 ## Pull Code
 ```
- stage('Pull code') {
+stage('Pull code') {
             steps {
                 git branch: 'main', url: 'https://github.com/pengpal/moodment.git'
             }
+        }
 ```
 > Stage 1 Pull Code มาจาก Branch main ของโปรเจค
 
 ## Download dependency
 ```
 stage('Download dependency') {
-
-           stage('Download dependency') {
             steps {
                 dir('./back-end'){
                     sh 'yarn install'
@@ -158,13 +157,20 @@ stage('Download dependency') {
 
 ## Run unit test
 ```
-stage('Run unit test') {
+stage('Run unit test and Generate unit test report') {
             steps {
-                dir('./back-end'){
+                dir('./back-end') {
                     sh 'yarn run test:cov'
+                    publishHTML target: [
+                        allowMissing: false,
+                        alwaysLinkToLastBuild: false,
+                        keepAll: true,
+                        reportDir: './coverage/lcov-report',
+                        reportFiles: 'index.html',
+                        reportName: 'Unit Test Report'
+                    ]
                 }
             }
-
         }
 ```
 > stage 3 ทดสอบในรูปแบบของ unit test โดยใช้คำสั่ง `yarn run test:cov`
