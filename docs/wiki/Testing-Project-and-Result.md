@@ -29,7 +29,7 @@ yarn jest:unit:cov
 1. รันคำสั่งใน terminal
 
 ```
-yarn cypress:integration:cov
+yarn test:integration:run
 ```
 
 ### Component Testing
@@ -37,7 +37,7 @@ yarn cypress:integration:cov
 1. รันคำสั่งใน terminal
 
 ```
-yarn cypress:component:cov
+yarn test:component:run
 ```
 
 ### End-to-End Testing
@@ -45,7 +45,7 @@ yarn cypress:component:cov
 1. รันคำสั่งใน terminal
 
 ```
-yarn cypress:e2e:cov
+yarn test:e2e:run
 ```
 
 ## Backend
