@@ -323,7 +323,7 @@ post{
 
 ## Moodment Pipeline
 ### Frontend
-[Jenkinsfile for Frontend](https://github.com/pengpal/moodment/blob/dev/front-end/Jenkinsfile)
+[Jenkinsfile for Frontend](https://github.com/pengpal/moodment/blob/main/front-end/Jenkinsfile)
 ```
 def notifyLINE(status) {
     def token = "<token>"
