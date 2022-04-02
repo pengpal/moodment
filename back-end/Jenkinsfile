@@ -1,4 +1,4 @@
-def dockerImage
+// def dockerImage
 
 def notifyLINE(status) {
     def token = "<token>"
