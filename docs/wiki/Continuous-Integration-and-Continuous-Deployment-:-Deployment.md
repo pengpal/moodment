@@ -1,0 +1,19 @@
+### pipeline in http://server.example.com:8080/
+* Frontend (team-14-frontend)
+* Backend (team-14-backend)
+
+### Auto Build Summary
+  * Frontend
+  * Backend
+
+### Docker Image
+  * [team-14-frontend:1.0]()
+  * [team-14-backend:1.0]()
+
+### Docker
+ * [สรุปการสร้าง Dockerfile]()
+ * [สรุป Best Practices for writing Dockerfiles ที่ทีมใช้]()
+
+### Line Change and Commit
+  * สรุป Line Change และ จำนวน Commit ของ Wiki
+  * สรุป Line Change และ จำนวน Commit ของ Code
