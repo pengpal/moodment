@@ -13,6 +13,7 @@
 - [Task 5](https://github.com/pengpal/moodment/blob/main/docs/wiki/Project-Structure-&-Testing-Strategies.md) Project Structure & Testing Strategies
 - [Task 6](https://github.com/pengpal/moodment/blob/main/docs/wiki/Continuous-Integration-and-Continuous-Deployment.md) Continuous Integration and Continuous Deployment
 - [Task 7](https://github.com/pengpal/moodment/blob/main/docs/wiki/Continuous-Integration-and-Continuous-Deployment-:-Deployment.md) Continuous Integration and Continuous Deployment : Deployment
+    - [Pipeline](https://github.com/pengpal/moodment/blob/main/docs/wiki/Continuous-Integration-and-Continuous-Deployment-:-Deployment.md#pipeline-in-http128199188218080)
     - [Summary of Auto Build](https://github.com/pengpal/moodment/blob/main/docs/wiki/Continuous-Integration-and-Continuous-Deployment-:-Deployment.md#auto-build-summary)
     - [Docker Image](https://github.com/pengpal/moodment/blob/main/docs/wiki/Continuous-Integration-and-Continuous-Deployment-:-Deployment.md#auto-build-summary)
     - [Summary of Creating Dockerfile]()
