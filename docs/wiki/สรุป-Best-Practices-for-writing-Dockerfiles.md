@@ -40,3 +40,19 @@ Docker มีความสามารถในการสร้าง image 
 
 ## Don’t install unnecessary packages
 * เพื่อลดความซับซ้อนของ dependencies, ขนาดไฟล์ และเวลาที่ใช้ในการ build ให้หลีกเลี่ยงการติดตั้ง package พิเศษหรือ package ที่ไม่จำเป็น
+
+## Decouple applications
+* แต่ละ container ควรมีเพียงภาระงานเดียว การแยก application ออกเป็นหลาย container ทำให้ง่ายต่อการ scale horizontally และ reuse containers
+* การจำกัด container แต่ละ container ไว้ที่กระบวนการเดียว เป็นเรื่องที่ดี 
+* หาก container พึ่งพากันและกัน คุณสามารถใช้ Docker container networks เพื่อให้แน่ใจว่า container เหล่านี้สามารถ communicate กันได้
+
+## Minimize the number of layers
+* ใน Docker versions เก่า เป็นเรื่องสำคัญที่ควรลดจำนวน layer ใน images ให้น้อยที่สุด เพื่อประสิทธิภาพที่ดี
+
+## Sort multi-line arguments
+* การเปลี่ยนแปลงในภายหลังง่ายขึ้นด้วยการ Sort multi-line arguments วิธีนี้ช่วยหลีกเลี่ยงความซ้ำซ้อนของ package และทำให้รายการ update ง่ายขึ้นมาก นอกจากนี้ยังทำให้ PRs อ่านและทบทวนได้ง่ายขึ้นมาก การเว้นวรรคก่อนแบ็กสแลช \ ก็ช่วยได้เช่นกัน
+
+## Leverage build cache
+* เมื่อสร้าง image Docker จะดำเนินการตามคำแนะนำใน Dockerfile โดยดำเนินการตามลำดับที่ระบุ เมื่อตรวจสอบแต่ละคำสั่งแล้ว Docker จะค้นหา image ที่มีอยู่ใน cache ซึ่งสามารถนำมาใช้ซ้ำได้ แทนที่จะสร้าง image ใหม่
+
+# สรุป Best practices for writing Dockerfiles ที่นำมาใช้ในทีม
