@@ -6,7 +6,7 @@
 | Date | Build       | Build success           | Build failure |
 | --- | ---------- | ------------------------- | ----------------- |
 | 2022/04/2  | 45 | 23 | 22 |
-| 2022/04/3 | 21 | 11 | 10 |
+| 2022/04/3 | 26 | 15 | 10 |
 ### Docker Image
   * [team-14-frontend:1.0](https://hub.docker.com/r/psppx/team-14-frontend)
   * [team-14-backend:1.0](https://hub.docker.com/r/psppx/team-14-backend)
