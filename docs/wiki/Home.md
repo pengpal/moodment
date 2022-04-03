@@ -17,6 +17,7 @@
     - [Summary of Auto Build](https://github.com/pengpal/moodment/blob/main/docs/wiki/Continuous-Integration-and-Continuous-Deployment-:-Deployment.md#auto-build-summary)
     - [Docker Image](https://github.com/pengpal/moodment/blob/main/docs/wiki/Continuous-Integration-and-Continuous-Deployment-:-Deployment.md#docker-image)
     - [Summary of Creating Dockerfile](https://github.com/pengpal/moodment/blob/main/docs/wiki/Summary-of-Creating-Dockerfile-and-Dockerfile-Best-Practices.md)
+    - [Summary of Docker Best Practices](https://github.com/pengpal/moodment/blob/main/docs/wiki/%E0%B8%AA%E0%B8%A3%E0%B8%B8%E0%B8%9B-Best-Practices-for-writing-Dockerfiles.md)
     - [Summary of Line Change and Commit for Wiki and Code](https://github.com/pengpal/moodment/blob/main/docs/wiki/Continuous-Integration-and-Continuous-Deployment-:-Deployment.md#line-change-and-commit)
 
 ## Table of Contents
