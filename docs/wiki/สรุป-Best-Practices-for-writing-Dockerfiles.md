@@ -1,4 +1,4 @@
-# สรุป Best Practices for writing Dockerfiles 
+# สรุป Best practices for writing Dockerfiles
 Docker สร้าง image โดยอัตโนมัติโดยอ่าน instructions จาก Dockerfile ซึ่งเป็นไฟล์ข้อความที่มีคำสั่งในการสร้าง image
 
 Dockerfile ยึดตามรูปแบบเฉพาะและชุดคำสั่งที่ได้จาก Dockerfile reference
@@ -56,3 +56,21 @@ Docker มีความสามารถในการสร้าง image 
 * เมื่อสร้าง image Docker จะดำเนินการตามคำแนะนำใน Dockerfile โดยดำเนินการตามลำดับที่ระบุ เมื่อตรวจสอบแต่ละคำสั่งแล้ว Docker จะค้นหา image ที่มีอยู่ใน cache ซึ่งสามารถนำมาใช้ซ้ำได้ แทนที่จะสร้าง image ใหม่
 
 # สรุป Best practices for writing Dockerfiles ที่นำมาใช้ในทีม
+## 1.  Use multi-stage builds
+```
+FROM node:lts-alpine AS builder
+WORKDIR /usr/src/front-end
+COPY package.json .
+RUN yarn install
+COPY . .
+RUN ["yarn", "build"]
+
+FROM nginx:1.14.2-alpine AS production
+COPY nginx.conf /etc/nginx/conf.d/default.conf
+COPY --from=0 /usr/src/front-end/build /usr/share/nginx/html
+CMD ["nginx", "-g", "daemon off;"]
+```
+มีการทำ Multi-stages builds โดยแบ่ง Dockerfile เป็น 2 ส่วน คือ ส่วนสำหรับ Build และ ส่วนที่คัดลอกไฟล์ที่ Build นั้นไปใช้งาน
+
+## 2.  Exclude with .dockerignore
+เพื่อให้ไฟล์ที่ไม่เกี่ยวข้อง หรือไฟล์ที่มีขนาดใหญ่ จะไม่ต้องเสียเวลาอ่านเข้าไปใน context ซึ่งจะทำให้สร้าง image ได้เร็วขึ้น และไม่นำไฟล์ที่ไม่จำเป็นที่ต้อง run ขึ้นไป
