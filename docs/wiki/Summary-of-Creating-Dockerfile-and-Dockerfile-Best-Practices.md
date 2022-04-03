@@ -33,3 +33,82 @@
  * เป็น Execute Command เพื่อใช้ nginx ในการรันโดยไม่ให้รันที่ Background
 
 # Backend
+
+```
+FROM node:lts-alpine AS development
+WORKDIR /usr/src/app
+COPY package.json ./
+RUN yarn add @nestjs/cli
+RUN yarn install
+COPY . .
+RUN ["yarn", "run", "build"]
+
+FROM node:lts-alpine AS production
+WORKDIR /usr/src/app
+COPY package.json ./
+RUN yarn install --production
+COPY --from=development /usr/src/app/dist ./dist
+CMD ["node", "dist/main"]
+```
+
+มีการทำ `Multi-stages builds` โดยแบ่ง Dockerfile เป็น 2 ส่วน คือ ส่วนสำหรับ Build และ ส่วนที่คัดลอกไฟล์ที่ Build นั้นไปใช้งาน
+
+```
+FROM node:lts-alpine AS builder
+```
+* เป็นคำสั่งเพื่อเรียกใช้ Base Image สำหรับงานที่ทำงานด้วย NodeJS จาก DockerHub ที่รันด้วย Alpine Linux long term support version
+
+```
+WORKDIR /usr/src/app
+```
+* เป็นคำสั่งเพื่อกำหนด Work Directory เพื่อให้คำสั่งอื่น ๆ ที่จะทำการรันต่อจากนี้ถูกรันที่ Directory /usr/src/app
+
+```
+COPY package.json ./
+```
+* เป็นคำสั่งเพื่อคัดลอกทุกอย่างที่อยู่ในไฟล์ package.json ไปยัง Work Directory
+
+```
+RUN yarn install --production
+```
+* เป็นคำสั่งเพื่อให้รัน yarn install เพื่อติดตั้ง dependencies ตามไฟล์ package.json
+
+```
+COPY . .
+```
+* เป็นคำสั่งเพื่อคัดลอกทุกไฟล์ไปยัง image
+
+```
+RUN ["yarn", "run", "build"]
+```
+* เป็นคำสั่งเพื่อให้ build
+
+```
+FROM node:lts-alpine AS production
+```
+* เป็นคำสั่งเพื่อเรียกใช้ Base Image สำหรับงานที่ทำงานด้วย NodeJS จาก DockerHub ที่รันด้วย Alpine Linux long term support version
+
+```
+WORKDIR /usr/src/app
+```
+* เป็นคำสั่งเพื่อกำหนด Work Directory เพื่อให้คำสั่งอื่น ๆ ที่จะทำการรันต่อจากนี้ถูกรันที่ Directory /usr/src/app
+
+```
+COPY package.json ./
+```
+* เป็นคำสั่งเพื่อคัดลอกทุกอย่างที่อยู่ในไฟล์ package.json ไปยัง Work Directory
+
+```
+RUN yarn install --production
+```
+* เป็นคำสั่งเพื่อให้รัน yarn install เพื่อติดตั้ง dependencies ตามไฟล์ package.json ยกเว้นส่วนที่เป็น devDependencies
+
+```
+COPY --from=development /usr/src/app/dist ./dist
+```
+* เป็นคำสั่งเพื่อให้ copy ไฟล์ที่เราทำการ build ไว้แล้วมายัง image ที่ใช้งาน
+
+```
+CMD ["node", "dist/main"]
+```
+* เป็น execute command เพื่อใช้ node รันไฟล์ main.js ในโฟลเดอร์ dist
