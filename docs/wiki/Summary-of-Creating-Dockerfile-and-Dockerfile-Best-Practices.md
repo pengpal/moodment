@@ -53,6 +53,8 @@ CMD ["node", "dist/main"]
 
 มีการทำ `Multi-stages builds` โดยแบ่ง Dockerfile เป็น 2 ส่วน คือ ส่วนสำหรับ Build และ ส่วนที่คัดลอกไฟล์ที่ Build นั้นไปใช้งาน
 
+### ส่วนสำหรับ Build
+
 ```
 FROM node:lts-alpine AS builder
 ```
@@ -82,6 +84,8 @@ COPY . .
 RUN ["yarn", "run", "build"]
 ```
 * เป็นคำสั่งเพื่อให้ build
+
+### ส่วนที่ใช้งาน
 
 ```
 FROM node:lts-alpine AS production
