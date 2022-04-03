@@ -32,13 +32,14 @@
 
 | No. | Name       | Line Change (%) | No. of Commit (%) |
 | --- | ---------- | --------------- | ----------------- |
-| 1   | it62070040 | lines changed: 9520  (5%)  | commits:  9 (8%)  |
-| 2   | chulalak   | lines changed: 79909 (42%) | commits: 19 (16%) |
-| 3   | Japanapi   | lines changed: 13922 (7%)  | commits: 23 (19%) |
-| 4   | Kanapakan  | lines changed: 1718  (1%)  | commits: 10 (8%)  |
-| 5   | it62070041 | lines changed: 45574 (24%) | commits: 12 (10%) |
-| 6   | pengpal  | lines changed: 9854  (21%) | commits: 46 (39%) |
+| 1   | it62070040 | lines changed: 9520 (5%)  | commits:  9 (8%)  |
+| 2   | chulalak   | lines changed: 79910 (40%) | commits: 20 (12%) |
+| 3   | Japanapi   | lines changed: 13922 (7%)  | commits: 23 (13%) |
+| 4   | Kanapakan  | lines changed: 3720  (2%)  | commits: 40 (25%)  |
+| 5   | it62070041 | lines changed: 45574 (23%) | commits: 12 (7%) |
+| 6   | pengpal  | lines changed: 47141  (24%) | commits: 59 (36%) |
 
+`หมายเหตุ`  เพราะ code formatter ของแต่ละคนในทีมใช้ต่างกัน ทำให้ lines changed ของเพื่อนบางคนเยอะมากผิดปกติ ตอนนี้พยายามปรับให้มาใช้ code formatter ตัวเดียวกันแล้วค่ะ แต่ปริมาณงาน coding ในสัปดาห์นี้มีไม่มากจึงยังไม่เห็นความเปลี่ยนแปลงมากนัก จึงแจ้งมาเพื่อทราบ งานครั้งต่อๆไปจะแก้ไขให้ดีขึ้นค่ะ  ขอบคุณค่ะ🙏🏻
 
 ### List of Tasks
   * [Task 7 Deployment](https://ourweus.atlassian.net/jira/software/projects/MM/boards/1/roadmap) in Jira
