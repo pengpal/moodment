@@ -19,4 +19,4 @@
   * สรุป Line Change และ จำนวน Commit ของ Code
 
 ### List of Tasks
-  * [Task 7 Deployment]() in Jira
+  * [Task 7 Deployment](https://ourweus.atlassian.net/jira/software/projects/MM/boards/1/roadmap) in Jira
