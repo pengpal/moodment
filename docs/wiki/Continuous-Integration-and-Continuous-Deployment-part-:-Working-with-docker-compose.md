@@ -1,0 +1,38 @@
+### Feature ใหม่
+* [Feature ?]()
+### Update pipeline in http://server.example.com:8080/
+* [Frontend](http://server.example.com:8080/job/team-14-frontend/) (team-14-frontend)
+* [Backend](http://server.example.com:8080/job/team-14-backend/) (team-14-backend)
+* [การจัดการ versioning]()
+* [ข้อดีและข้อเสียของการจัดการ versioning]()
+### Auto Build Summary
+| Date | Build       | Build success           | Build failure |
+| --- | ---------- | ------------------------- | ----------------- |
+| 2022/04/?  | 0 | 0 | 0 |
+| 2022/04/? | 0 | 0 | 0 |
+
+### Line Change and Commit
+  * สรุป Line Change และ จำนวน Commit ของ Wiki
+
+| No. | Name       | Line Change (%)           | No. of Commit (%) |
+| --- | ---------- | ------------------------- | ----------------- |
+| 1   | it62070040 | lines changed: 0 (0%) | commits: 0 (0%) |
+| 2   | chulalak   | lines changed: 0 (0%) | commits: 0 (0%) |
+| 3   | Japanapi   | lines changed: 0 (0%) | commits: 0 (0%) |
+| 4   | Kanapakan  | lines changed: 0 (0%) | commits: 0 (0%) |
+| 5   | it62070041 | lines changed: 0 (0%) | commits: 0 (0%) |
+| 6   | pengpal  | lines changed: 0 (0%) | commits: 0 (0%) |
+
+   * สรุป Line Change และ จำนวน Commit ของ Code
+
+| No. | Name       | Line Change (%) | No. of Commit (%) |
+| --- | ---------- | --------------- | ----------------- |
+| 1   | it62070040 | lines changed: 0 (%)  | commits: 0 (0%) |
+| 2   | chulalak   | lines changed: 0 (0%) | commits: 0 (0%) |
+| 3   | Japanapi   | lines changed: 0 (0%) | commits: 0 (0%) |
+| 4   | Kanapakan  | lines changed: 0 (0%) | commits: 0 (0%) |
+| 5   | it62070041 | lines changed: 0 (0%) | commits: 0 (0%) |
+| 6   | pengpal  | lines changed: 0 (%)  | commits: 0 (0%) |
+
+### List of Tasks
+  * [Task 8 Working with docker compose](https://ourweus.atlassian.net/jira/software/projects/MM/boards/1/roadmap) in Jira
