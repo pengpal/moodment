@@ -51,28 +51,38 @@ stage('Run unit test and Generate unit test report') {
             }
         }
 ```
-> stage 3 ทดสอบในรูปแบบของ Unit test โดยใช้คำสั่ง `yarn jest:unit:run` และทำ Unit Test Coverage Report กับ Unit Test Report
+> stage 3 ทดสอบในรูปแบบของ Unit test โดยใช้คำสั่ง `yarn run jest:unit:cov` และทำ Unit Test Coverage Report กับ Unit Test Report
 
 ## Run Component Test
 ```
-stage('Run Component Test') {
+stage('Run component test and Generate component test report') {
             steps {
                 dir('./front-end'){
-                    echo 'Step: Component Test'
-        //             sh 'yarn test:component:run'
-        //             publishHTML target: [
-        //                 allowMissing: false,
-        //                 alwaysLinkToLastBuild: false,
-        //                 keepAll: true,
-        //                 reportDir: './coverage/lcov-report',
-        //                 reportFiles: 'index.html',
-        //                 reportName: 'Component Test Report'
-        //             ]
+                    // echo 'Step: Component Test'
+                    sh 'yarn run jest:component:cov'
+        
+                    publishHTML target: [
+                        allowMissing: false,
+                        alwaysLinkToLastBuild: false,
+                        keepAll: true,
+                        reportDir: './coverage/lcov-report',
+                        reportFiles: 'index.html',
+                        reportName: 'Component Test Coverage Report'
+                    ]
+
+                    publishHTML target: [
+                        allowMissing: false,
+                        alwaysLinkToLastBuild: false,
+                        keepAll: true,
+                        reportDir: "./coverage",
+                        reportFiles: "report.html",
+                        reportName: 'Component Test Report'
+                    ]
                 }
             }
         }
 ```
-> stage 4 ทดสอบในรูปแบบของ Component test โดยใช้คำสั่ง `yarn test:component:run`
+> stage 4 ทดสอบในรูปแบบของ Component test โดยใช้คำสั่ง `yarn run jest:component:cov` และทำ Component Test Coverage Report กับ Component Test Report
 
 ## Build
 ```
@@ -105,45 +115,43 @@ stage('Push') {
 stage('Deploy') {
             steps {
                 script {
-                        echo "Step: deploy"
+                    echo "Step: deploy"
                 }
             }
         }
 ```
 > stage 7 ทำการ Deploy
 
-## test frontend
-```
-stage('Test Frontend') {
-            steps {
-                sh "curl https://moodment.ourweus.space/"
-            }
-        }
-```
-> stage 8 ทดสอบ test frontend ของโปรเจค
-
 ## Run E2E test
 ```
-stage('Run E2E Test') {
+ stage('Run E2E test and Generate E2E test report') {
             steps {
                 dir('./front-end'){
                     // echo "Step: E2E Test"
-                    //  sh 'mkdir -p ./.nyc_output'
-                    sh 'yarn test:e2e:run'
+                    sh 'mkdir -p ./.nyc_output'
+                    sh 'yarn cover:e2e'
                     publishHTML target: [
                         allowMissing: false,
                         alwaysLinkToLastBuild: false,
                         keepAll: true,
                         reportDir: './coverage/lcov-report',
                         reportFiles: 'index.html',
-                        reportName: 'E2E Test Report'
+                        reportName: 'E2E Test Coverage Report'
                     ]
+                    //     publishHTML target: [
+                    //     allowMissing: false,
+                    //     alwaysLinkToLastBuild: false,
+                    //     keepAll: true,
+                    //     reportDir: "./cypress/reports/html",
+                    //     reportFiles: "index.html",
+                    //     reportName: 'E2E Test Report'
+                    // ]
                 }
             }
         }
     }
 ```
-> stage 9 ทดสอบในรูปแบบของ E2E test โดยใช้คำสั่ง `yarn test:e2e:run`
+> stage 8 ทดสอบในรูปแบบของ E2E test โดยใช้คำสั่ง `yarn cover:e2e` และทำ E2E Test Coverage Report
 
 ## Notification
 ```
@@ -157,21 +165,6 @@ stage('Run E2E Test') {
     }
 ```
 > stage 10 แจ้งเตือน line notify ให้กับสมาชิกในทีม
-
-`หมายเหตุ` หนูรัน pipeline ฝั่ง frontend จากเครื่องหนูได้ตามภาพเลยค่ะ แต่ว่าพอเอาไปรันใน server ของอาจารย์ component test มันไม่สามารถรันได้ หนูคิดว่าอาจจะเป็นเพราะ lib / dependency ในเครื่องเราไม่เท่ากันทำให้ไม่สามารถรันได้ค่ะ ขอบคุณค่ะ
-
-
-<p align="center">
-<img alt="" src="https://user-images.githubusercontent.com/56313629/159176666-b36ba9a7-a688-445a-b6fb-07cf05b3968f.PNG" width="700">
-</p>
-
-`หมายเหตุ2` หนูรัน pipeline ฝั่ง frontend จากเครื่องหนูได้ตามภาพเลยค่ะ แต่ว่าพอเอาไปรันใน server ของอาจารย์ ตัว E2E Test Report แสดงค่าไม่ถูกต้องค่ะ มันควรได้ค่าตามภาพข้างล่าง
-
-<p align="center">
-<img alt="" src="https://user-images.githubusercontent.com/56270434/159751855-3139dac1-ef5f-4933-95cf-464e4b95afec.png" width="700">
-</p>
-
-
 
 # Backend
 ![Design Pipeline for backend](https://user-images.githubusercontent.com/56312650/159167928-2cf6cb88-fd3f-4c2e-a51c-2edf35075837.jpg)
