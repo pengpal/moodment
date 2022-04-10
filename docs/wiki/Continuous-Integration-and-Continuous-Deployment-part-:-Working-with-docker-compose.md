@@ -24,7 +24,7 @@
 
 | No. | Name       | Line Change (%)           | No. of Commit (%) |
 | --- | ---------- | ------------------------- | ----------------- |
-| 1   | it62070040 | lines changed: 0 (0%) | commits: 0 (0%) |
+| 1   | it62070040 | lines changed: 9544 (5%) | commits: 11 (6%) |
 | 2   | chulalak   | lines changed: 0 (0%) | commits: 0 (0%) |
 | 3   | Japanapi   | lines changed: 0 (0%) | commits: 0 (0%) |
 | 4   | Kanapakan  | lines changed: 0 (0%) | commits: 0 (0%) |
@@ -35,12 +35,12 @@
 
 | No. | Name       | Line Change (%) | No. of Commit (%) |
 | --- | ---------- | --------------- | ----------------- |
-| 1   | it62070040 | lines changed: 0 (%)  | commits: 0 (0%) |
-| 2   | chulalak   | lines changed: 0 (0%) | commits: 0 (0%) |
-| 3   | Japanapi   | lines changed: 0 (0%) | commits: 0 (0%) |
-| 4   | Kanapakan  | lines changed: 0 (0%) | commits: 0 (0%) |
-| 5   | it62070041 | lines changed: 0 (0%) | commits: 0 (0%) |
-| 6   | pengpal  | lines changed: 0 (%)  | commits: 0 (0%) |
+| 1   | it62070040 | lines changed: 9544 (5%) | commits: 11 (6%) |
+| 2   | chulalak   | lines changed: 79910 (40%) | commits: 20 (10%) |
+| 3   | Japanapi   | lines changed: 13922 (7%) | commits: 21 (13%) |
+| 4   | Kanapakan  | lines changed: 4266 (2%) | commits: 62 (32%) |
+| 5   | it62070041 | lines changed: 45574 (23%) | commits: 12 (6%) |
+| 6   | pengpal  | lines changed: 47215 (24%)  | commits: 63 (33%) |
 
 ### List of Tasks
   * [Task 8 Working with docker compose](https://ourweus.atlassian.net/jira/software/projects/MM/boards/1/roadmap) in Jira
