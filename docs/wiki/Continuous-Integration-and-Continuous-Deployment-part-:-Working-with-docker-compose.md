@@ -16,20 +16,19 @@
 ### Auto Build Summary
 | Date | Build       | Build success           | Build failure |
 | --- | ---------- | ------------------------- | ----------------- |
-| 2022/04/?  | 0 | 0 | 0 |
-| 2022/04/? | 0 | 0 | 0 |
+| 2022/04/10  | 10 | 8 | 2 |
 
 ### Line Change and Commit
   * สรุป Line Change และ จำนวน Commit ของ Wiki
 
 | No. | Name       | Line Change (%)           | No. of Commit (%) |
 | --- | ---------- | ------------------------- | ----------------- |
-| 1   | it62070040 | lines changed: 9544 (5%) | commits: 11 (6%) |
-| 2   | chulalak   | lines changed: 0 (0%) | commits: 0 (0%) |
-| 3   | Japanapi   | lines changed: 0 (0%) | commits: 0 (0%) |
-| 4   | Kanapakan  | lines changed: 0 (0%) | commits: 0 (0%) |
-| 5   | it62070041 | lines changed: 0 (0%) | commits: 0 (0%) |
-| 6   | pengpal  | lines changed: 0 (0%) | commits: 0 (0%) |
+| 1   | it62070040 | lines changed: 1561 (18%) | commits: 96 (15%) |
+| 2   | chulalak   | lines changed: 1361 (15%) | commits: 138 (21%) |
+| 3   | Japanapi   | lines changed: 1395 (16%) | commits: 98 (15%) |
+| 4   | Kanapakan  | lines changed: 1392 (16%) | commits: 109 (17%) |
+| 5   | it62070041 | lines changed: 1732 (20%) | commits: 123 (19%) |
+| 6   | pengpal  | lines changed: 1392 (16%) | commits: 95 (14%) |
 
    * สรุป Line Change และ จำนวน Commit ของ Code
 
