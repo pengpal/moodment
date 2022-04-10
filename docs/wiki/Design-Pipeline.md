@@ -5,11 +5,11 @@
 ```
 stage('Pull code') {
             steps {
-                git branch: 'main', url: 'https://github.com/pengpal/moodment.git'
+                checkout scm
             }
         }
 ```
-> Stage 1 Pull Code มาจาก Branch main ของโปรเจค
+> Stage 1 Pull Code 
 
 ## Download dependency
 ```
@@ -25,23 +25,33 @@ stage('Download dependency') {
 
 ## Run Unit Test
 ```
-stage('Run Unit Test') {
+stage('Run unit test and Generate unit test report') {
             steps {
                 dir('./front-end') {
-                    sh 'yarn jest:unit:cov'
+                    sh 'yarn run jest:unit:cov'
+                    
                     publishHTML target: [
                         allowMissing: false,
                         alwaysLinkToLastBuild: false,
                         keepAll: true,
                         reportDir: "./coverage/lcov-report",
                         reportFiles: "index.html",
+                        reportName: 'Unit Test Coverage Report'
+                    ]
+
+                    publishHTML target: [
+                        allowMissing: false,
+                        alwaysLinkToLastBuild: false,
+                        keepAll: true,
+                        reportDir: "./coverage",
+                        reportFiles: "report.html",
                         reportName: 'Unit Test Report'
                     ]
                 }
             }
         }
 ```
-> stage 3 ทดสอบในรูปแบบของ Unit test โดยใช้คำสั่ง `yarn jest:unit:run`
+> stage 3 ทดสอบในรูปแบบของ Unit test โดยใช้คำสั่ง `yarn jest:unit:run` และทำ Unit Test Coverage Report กับ Unit Test Report
 
 ## Run Component Test
 ```
