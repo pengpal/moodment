@@ -42,5 +42,7 @@
 | 5   | it62070041 | lines changed: 45574 (23%) | commits: 12 (6%) |
 | 6   | pengpal  | lines changed: 47215 (24%)  | commits: 63 (33%) |
 
+`หมายเหตุ` เนื่องจาก code formatter ของแต่ละคนในทีมใช้ต่างกัน ทำให้ lines changed ของเพื่อนบางคนเยอะมากผิดปกติ ตอนนี้พยายามปรับให้มาใช้ code formatter ตัวเดียวกันแล้วค่ะ แต่ยังไม่เห็นความเปลี่ยนแปลงมากนัก จึงแจ้งมาเพื่อทราบ งานครั้งต่อๆไปจะแก้ไขให้ดีขึ้นค่ะ  ขอบคุณค่ะ🙏🏻
+
 ### List of Tasks
   * [Task 8 Working with docker compose](https://ourweus.atlassian.net/jira/software/projects/MM/boards/1/roadmap) in Jira
