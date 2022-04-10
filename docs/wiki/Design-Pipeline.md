@@ -356,13 +356,15 @@ post {
 [Jenkinsfile for Frontend](https://github.com/pengpal/moodment/blob/main/front-end/Jenkinsfile)
 ```
 def notifyLINE(status) {
-    def token = "<token>"
-    def jobName = env.JOB_NAME
-    def buildNo = env.BUILD_NUMBER
-      
-    def url = 'https://notify-api.line.me/api/notify'
-    def message = "${jobName} Build #${buildNo} ${status} \r\n"
-    sh "curl ${url} -H 'Authorization: Bearer ${token}' -F 'message=${message}'"
+    withCredentials([string(credentialsId: 'line-notify-token-14', variable: 'TOKEN')]) { 
+       def token = TOKEN
+       def jobName = env.JOB_NAME
+       def buildNo = env.BUILD_NUMBER
+       
+       def url = 'https://notify-api.line.me/api/notify'
+       def message = "${jobName} Build #${buildNo} ${status} \r\n"
+       sh "curl ${url} -H 'Authorization: Bearer ${token}' -F 'message=${message}'"
+    }
 }
 
 pipeline {
@@ -373,7 +375,7 @@ pipeline {
     stages {
         stage('Pull code') {
             steps {
-                git branch: 'main', url: 'https://github.com/pengpal/moodment.git'
+                checkout scm
             }
         }
         stage('Download dependency') {
@@ -383,34 +385,54 @@ pipeline {
                 }
             }
         }
-        stage('Run Unit Test') {
+        stage('Run unit test and Generate unit test report') {
             steps {
                 dir('./front-end') {
-                    sh 'yarn jest:unit:cov'
+                    sh 'yarn run jest:unit:cov'
+                    
                     publishHTML target: [
                         allowMissing: false,
                         alwaysLinkToLastBuild: false,
                         keepAll: true,
                         reportDir: "./coverage/lcov-report",
                         reportFiles: "index.html",
+                        reportName: 'Unit Test Coverage Report'
+                    ]
+
+                    publishHTML target: [
+                        allowMissing: false,
+                        alwaysLinkToLastBuild: false,
+                        keepAll: true,
+                        reportDir: "./coverage",
+                        reportFiles: "report.html",
                         reportName: 'Unit Test Report'
                     ]
                 }
             }
         }
-        stage('Run Component Test') {
+        stage('Run component test and Generate component test report') {
             steps {
                 dir('./front-end'){
-                    echo 'Step: Component Test'
-        //             sh 'yarn test:component:run'
-        //             publishHTML target: [
-        //                 allowMissing: false,
-        //                 alwaysLinkToLastBuild: false,
-        //                 keepAll: true,
-        //                 reportDir: './coverage/lcov-report',
-        //                 reportFiles: 'index.html',
-        //                 reportName: 'Component Test Report'
-        //             ]
+                    // echo 'Step: Component Test'
+                    sh 'yarn run jest:component:cov'
+        
+                    publishHTML target: [
+                        allowMissing: false,
+                        alwaysLinkToLastBuild: false,
+                        keepAll: true,
+                        reportDir: './coverage/lcov-report',
+                        reportFiles: 'index.html',
+                        reportName: 'Component Test Coverage Report'
+                    ]
+
+                    publishHTML target: [
+                        allowMissing: false,
+                        alwaysLinkToLastBuild: false,
+                        keepAll: true,
+                        reportDir: "./coverage",
+                        reportFiles: "report.html",
+                        reportName: 'Component Test Report'
+                    ]
                 }
             }
         }
@@ -430,7 +452,6 @@ pipeline {
                 }
             }
         }
-        // ssh-mood-ment
         stage('Deploy') {
             steps {
                 script {
@@ -438,20 +459,28 @@ pipeline {
                 }
             }
         }
-        stage('Run E2E Test') {
+        stage('Run E2E test and Generate E2E test report') {
             steps {
                 dir('./front-end'){
                     // echo "Step: E2E Test"
-                    //  sh 'mkdir -p ./.nyc_output'
-                    sh 'yarn test:e2e:run'
+                    sh 'mkdir -p ./.nyc_output'
+                    sh 'yarn cover:e2e'
                     publishHTML target: [
                         allowMissing: false,
                         alwaysLinkToLastBuild: false,
                         keepAll: true,
                         reportDir: './coverage/lcov-report',
                         reportFiles: 'index.html',
-                        reportName: 'E2E Test Report'
+                        reportName: 'E2E Test Coverage Report'
                     ]
+                    //     publishHTML target: [
+                    //     allowMissing: false,
+                    //     alwaysLinkToLastBuild: false,
+                    //     keepAll: true,
+                    //     reportDir: "./cypress/reports/html",
+                    //     reportFiles: "index.html",
+                    //     reportName: 'E2E Test Report'
+                    // ]
                 }
             }
         }
