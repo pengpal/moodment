@@ -1,6 +1,6 @@
-![Design Pipeline](https://user-images.githubusercontent.com/56312650/159173105-33e5e3e2-3082-4d8f-8081-1f807f3281a3.jpg)
+![Design Pipeline](https://user-images.githubusercontent.com/56312673/162616856-bbe1aa8d-cbae-49af-8197-c4aa58d59fb2.jpg)
 # Frontend
-![Design Pipeline for frontend](https://user-images.githubusercontent.com/56312650/159173156-a7816af6-a6b8-46e4-b8c1-1af3083025df.jpg)
+![Design Pipeline for frontend](https://user-images.githubusercontent.com/56312673/162616909-3521a579-6179-46b6-a44f-7077377d45e5.jpg)
 ## Pull Code
 ```
 stage('Pull code') {
@@ -167,7 +167,7 @@ stage('Deploy') {
 > stage 9 แจ้งเตือน line notify ให้กับสมาชิกในทีม
 
 # Backend
-![Design Pipeline for backend](https://user-images.githubusercontent.com/56312650/159167928-2cf6cb88-fd3f-4c2e-a51c-2edf35075837.jpg)
+![Design Pipeline for backend](https://user-images.githubusercontent.com/56312673/162616950-6c4cec11-0cc2-4610-89fc-448da42caf6f.jpg)
 ## Pull Code
 ```
 stage('Pull code') {
