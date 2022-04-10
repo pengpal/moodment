@@ -20,6 +20,7 @@
     - [Summary of Docker Best Practices](https://github.com/pengpal/moodment/blob/main/docs/wiki/%E0%B8%AA%E0%B8%A3%E0%B8%B8%E0%B8%9B-Best-Practices-for-writing-Dockerfiles.md)
     - [Summary of Line Change and Commit for Wiki and Code](https://github.com/pengpal/moodment/blob/main/docs/wiki/Continuous-Integration-and-Continuous-Deployment-:-Deployment.md#line-change-and-commit)
 - [Task 8](https://github.com/pengpal/moodment/blob/main/docs/wiki/Continuous-Integration-and-Continuous-Deployment-part-:-Working-with-docker-compose.md) Continuous Integration and Continuous Deployment part : Working with docker compose
+    - [แก้ไข Design Pipeline and Description](https://github.com/pengpal/moodment/blob/main/docs/wiki/Continuous-Integration-and-Continuous-Deployment-part-:-Working-with-docker-compose.md#%E0%B9%81%E0%B8%81%E0%B9%89%E0%B9%84%E0%B8%82-design-pipeline-and-description)
     - [Update Pipeline](https://github.com/pengpal/moodment/blob/main/docs/wiki/Continuous-Integration-and-Continuous-Deployment-part-:-Working-with-docker-compose.md#update-pipeline-in-http128199188218080)
     - [Summary of Auto Build](https://github.com/pengpal/moodment/blob/main/docs/wiki/Continuous-Integration-and-Continuous-Deployment-part-:-Working-with-docker-compose.md#auto-build-summary)
     - [Summary of Line Change and Commit for Wiki and Code](https://github.com/pengpal/moodment/blob/main/docs/wiki/Continuous-Integration-and-Continuous-Deployment-part-:-Working-with-docker-compose.md#line-change-and-commit)
