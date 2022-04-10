@@ -20,7 +20,7 @@
     - [Update Pipeline](https://github.com/pengpal/moodment/blob/main/docs/wiki/Continuous-Integration-and-Continuous-Deployment-part-:-Working-with-docker-compose.md#update-pipeline-in-http128199188218080)
     - [Summary of Auto Build](https://github.com/pengpal/moodment/blob/main/docs/wiki/Continuous-Integration-and-Continuous-Deployment-part-:-Working-with-docker-compose.md#auto-build-summary)
     - [Summary of Line Change and Commit for Wiki and Code](https://github.com/pengpal/moodment/blob/main/docs/wiki/Continuous-Integration-and-Continuous-Deployment-part-:-Working-with-docker-compose.md#line-change-and-commit)
-    - [Editing Docker image versioning and implementation](https://github.com/pengpal/moodment/blob/main/docs/wiki/Docker-image-versioning-and-implementation.md)
+    - [Docker image versioning and implementation](https://github.com/pengpal/moodment/blob/main/docs/wiki/Docker-image-versioning-and-implementation.md)
 
 ## Contents
 
