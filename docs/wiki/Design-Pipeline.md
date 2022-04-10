@@ -164,7 +164,7 @@ stage('Deploy') {
         }
     }
 ```
-> stage 10 แจ้งเตือน line notify ให้กับสมาชิกในทีม
+> stage 9 แจ้งเตือน line notify ให้กับสมาชิกในทีม
 
 # Backend
 ![Design Pipeline for backend](https://user-images.githubusercontent.com/56312650/159167928-2cf6cb88-fd3f-4c2e-a51c-2edf35075837.jpg)
@@ -172,11 +172,11 @@ stage('Deploy') {
 ```
 stage('Pull code') {
             steps {
-                git branch: 'main', url: 'https://github.com/pengpal/moodment.git'
+                checkout scm
             }
         }
 ```
-> Stage 1 Pull Code มาจาก Branch main ของโปรเจค
+> Stage 1 Pull Code
 
 ## Download dependency
 ```
@@ -202,13 +202,22 @@ stage('Run unit test and Generate unit test report') {
                         keepAll: true,
                         reportDir: './coverage/lcov-report',
                         reportFiles: 'index.html',
+                        reportName: 'Unit Test Coverage Report'
+                    ]
+
+                    publishHTML target: [
+                        allowMissing: false,
+                        alwaysLinkToLastBuild: false,
+                        keepAll: true,
+                        reportDir: "./coverage",
+                        reportFiles: "report.html",
                         reportName: 'Unit Test Report'
                     ]
                 }
             }
         }
 ```
-> stage 3 ทดสอบในรูปแบบของ unit test โดยใช้คำสั่ง `yarn run test:cov`
+> stage 3 ทดสอบในรูปแบบของ unit test โดยใช้คำสั่ง `yarn run test:cov` และทำ Unit Test Coverage Report กับ Unit Test Report
 
 ## Run component test
 ```
@@ -222,13 +231,22 @@ stage('Run component test and Generate component test report') {
                         keepAll: true,
                         reportDir: './coverage/lcov-report',
                         reportFiles: 'index.html',
+                        reportName: 'Component Test Coverage Report'
+                    ]
+
+                    publishHTML target: [
+                        allowMissing: false,
+                        alwaysLinkToLastBuild: false,
+                        keepAll: true,
+                        reportDir: "./coverage",
+                        reportFiles: "report.html",
                         reportName: 'Component Test Report'
                     ]
                 }
             }
         }
 ```
-> stage 4 ทดสอบในรูปแบบของ component test โดยใช้คำสั่ง `yarn run test:component:cov`
+> stage 4 ทดสอบในรูปแบบของ component test โดยใช้คำสั่ง `yarn run test:component:cov` และทำ Component Test Coverage Report กับ Component Test Report
 
 ## Build
 ```
