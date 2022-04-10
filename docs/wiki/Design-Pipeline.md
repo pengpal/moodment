@@ -319,6 +319,14 @@ stage('Run E2E test and Generate E2E test report') {
                         keepAll: true,
                         reportDir: './coverage/lcov-report',
                         reportFiles: 'index.html',
+                        reportName: 'E2E Test Coverage Report'
+                    ]
+                     publishHTML target: [
+                        allowMissing: false,
+                        alwaysLinkToLastBuild: false,
+                        keepAll: true,
+                        reportDir: "./coverage",
+                        reportFiles: "report.html",
                         reportName: 'E2E Test Report'
                     ]
                 }
@@ -326,17 +334,18 @@ stage('Run E2E test and Generate E2E test report') {
         }
     }
 ```
-> stage 9 ทดสอบในรูปแบบของ E2E test โดยใช้คำสั่ง `yarn run test:e2e:cov`
+> stage 9 ทดสอบในรูปแบบของ E2E test โดยใช้คำสั่ง `yarn run test:e2e:cov` และทำ E2E Test Coverage Report กับ E2E Test Report
 
 ## Notification
 ```
-post{
-        success{
+post {
+        success {
             notifyLINE("succeed")
         }
-        failure{
+        failure {
             notifyLINE("failure")
         }
+    }
 ```
 > stage 10 แจ้งเตือน line notify ให้กับสมาชิกในทีม
 
