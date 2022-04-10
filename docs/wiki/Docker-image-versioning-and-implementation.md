@@ -134,3 +134,27 @@ ports:
     - 1414:3000
 ```
 * เป็นการทำ port mapping ระหว่าง host กับ container
+
+***
+## Implementation Steps
+
+1. ทำการ Build Image
+```
+docker-compose -f ./docker-compose-build.yaml build
+```
+2. ทำการ Push Image
+```
+docker-compose -f ./docker-compose-build.yaml push
+```
+3. Log in เข้าเครื่อง Server
+
+4. สร้างโฟลเดอร์สำหรับเก็บไฟล์ docker-compose-deploy.yaml
+
+5. Pull
+```
+docker-compose -f docker-compose-deploy.yaml pull
+```
+6. Deploy
+```
+docker-compose -f docker-compose-deploy.yaml up -d
+```
