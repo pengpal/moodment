@@ -3,8 +3,6 @@
 * [Backend](https://github.com/pengpal/moodment/blob/main/docs/wiki/Design-Pipeline.md#Backend)
 * [MoodMent](https://github.com/pengpal/moodment/blob/main/docs/wiki/Design-Pipeline.md#moodment-pipeline)
 
-### Feature ใหม่
-* [Feature ?]()
 ### Update pipeline in http://server.example.com:8080/
 * [Frontend](http://server.example.com:8080/job/team-14-frontend/) (team-14-frontend)
 * [Backend](http://server.example.com:8080/job/team-14-backend/) (team-14-backend)
