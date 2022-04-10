@@ -9,6 +9,8 @@
 
 ## Implementation
 
+#### docker-compose-build.yaml
+
 ```
 version: '3.8'
 
@@ -41,7 +43,7 @@ build:
 ```
 * ระบุ path และ file ที่ต้องการให้ build
 
-### Fromtend
+### Frontend
 
 ```
 image: psppx/team-14-frontend:1.0.1
@@ -55,3 +57,80 @@ build:
      dockerfile: ./Dockerfile
 ```
 * ระบุ path และ file ที่ต้องการให้ build
+
+
+***
+
+
+#### docker-compose-deploy.yaml
+
+```
+version: '3.8'
+
+services:
+    back_end:
+        image: psppx/team-14-backend:1.0.0
+        ports:
+            - 4141:3000
+        environment:
+            - PORT=3000
+            - MODE=DEV
+            - POSTGRES_HOST=localhost
+            - POSTGRES_PORT=5432
+            - POSTGRES_USER=postgres
+            - POSTGRES_PASSWORD=change-me
+            - POSTGRES_DATABASE=dev_moodment
+            - POSTGRES_SYNC="false"
+            - POSTGRES_DROP_SCHEMA="false"
+            - JWT_SECRET="change-me"
+            - JWT_ACCESS_TOKEN_LIFE="1d"
+            - JWT_REFRESH_TOKEN_LIFE="30d"
+            - BCRYPT_SALT_ROUNDS=8
+    front_end:
+        image: psppx/team-14-frontend:1.0.1
+        ports:
+            - 1414:80
+```
+### Backend
+
+```
+image: psppx/team-14-backend:1.0.0
+```
+* ระบุ image ที่ต้องการเรียกใช้จาก Docker Registry
+
+```
+ports:
+    - 4141:3000
+```
+* เป็นการทำ port mapping ระหว่าง host กับ container
+
+```
+environment:
+    - PORT=3000
+    - MODE=DEV
+    - POSTGRES_HOST=localhost
+    - POSTGRES_PORT=5432
+    - POSTGRES_USER=postgres
+    - POSTGRES_PASSWORD=change-me
+    - POSTGRES_DATABASE=dev_moodment
+    - POSTGRES_SYNC="false"
+    - POSTGRES_DROP_SCHEMA="false"
+    - JWT_SECRET="change-me"
+    - JWT_ACCESS_TOKEN_LIFE="1d"
+    - JWT_REFRESH_TOKEN_LIFE="30d"
+    - BCRYPT_SALT_ROUNDS=8
+```
+* เป็นการประกาศ Environment Variable ที่จำเป็น
+
+### Frontend
+
+```
+image: psppx/team-14-frontend:1.0.1
+```
+* ระบุ image ที่ต้องการเรียกใช้จาก Docker Registry
+
+```
+ports:
+    - 1414:3000
+```
+* เป็นการทำ port mapping ระหว่าง host กับ container
