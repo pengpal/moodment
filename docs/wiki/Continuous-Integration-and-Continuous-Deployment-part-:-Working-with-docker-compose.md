@@ -8,7 +8,8 @@
 * [Backend](http://server.example.com:8080/job/team-14-backend/) (team-14-backend)
 * [การจัดการ versioning](https://github.com/pengpal/moodment/blob/main/docs/wiki/Versioning.md)
 * [ข้อดีและข้อเสียของการจัดการ versioning](https://github.com/pengpal/moodment/blob/main/docs/wiki/Versioning.md#%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%94%E0%B8%B5%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B8%A2%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%81%E0%B8%B2%E0%B8%A3-versioning)
-* [Docker image versioning and implementation](https://github.com/pengpal/moodment/blob/main/docs/wiki/Docker-image-versioning-and-implementation.md)
+* [Docker image versioning](https://github.com/pengpal/moodment/blob/main/docs/wiki/Docker-image-versioning-and-implementation.md)
+* [Implementation](https://github.com/pengpal/moodment/blob/main/docs/wiki/Docker-image-versioning-and-implementation.md#implementation)
 
 ### Docker image
   * [team-14-frontend:1.0.1](https://hub.docker.com/r/psppx/team-14-frontend)
