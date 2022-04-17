@@ -8,6 +8,9 @@
 * [Flow Search Service Center](https://github.com/pengpal/moodment/blob/main/docs/wiki/Flow-Search-Service-Center.md)
 * [Testing Strategies and Tools Flow Search Service Center](https://github.com/pengpal/moodment/blob/main/docs/wiki/Testing-Strategies-and-Tools-Flow-Search-Service-Center.md)
 
+* Frontend http://server.example.com:1414/
+* Backend http://localhost:3000
+
 * ก่อนเพิ่ม Feature
 
 | No. | Name       | Line Change (%) | No. of Commit (%) |
