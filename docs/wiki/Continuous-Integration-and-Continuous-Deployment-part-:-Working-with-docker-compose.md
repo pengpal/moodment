@@ -40,12 +40,12 @@
 
 | No. | Name       | Line Change (%) | No. of Commit (%) |
 | --- | ---------- | --------------- | ----------------- |
-| 1   | it62070040 | lines changed: 9544 (5%) | commits: 11 (6%) |
-| 2   | chulalak   | lines changed: 79910 (40%) | commits: 20 (10%) |
-| 3   | Japanapi   | lines changed: 13922 (7%) | commits: 21 (13%) |
-| 4   | Kanapakan  | lines changed: 4266 (2%) | commits: 62 (32%) |
-| 5   | it62070041 | lines changed: 45574 (23%) | commits: 12 (6%) |
-| 6   | pengpal  | lines changed: 47215 (24%)  | commits: 63 (33%) |
+| 1   | it62070040 | lines changed: 9701 (5%) | commits: 14 (6%) |
+| 2   | chulalak   | lines changed: 79995 (39%) | commits: 24 (9%) |
+| 3   | Japanapi   | lines changed: 13902 (7%) | commits: 22 (9%) |
+| 4   | Kanapakan  | lines changed: 9297 (4%) | commits: 75 (30%) |
+| 5   | it62070041 | lines changed: 45593 (22%) | commits: 13 (5%) |
+| 6   | pengpal  | lines changed: 48213 (23%)  | commits: 105 (34%) |
 
 `หมายเหตุ` เนื่องจาก code formatter ของแต่ละคนในทีมใช้ต่างกัน ทำให้ lines changed ของเพื่อนบางคนเยอะมากผิดปกติ ตอนนี้พยายามปรับให้มาใช้ code formatter ตัวเดียวกันแล้วค่ะ แต่ยังไม่เห็นความเปลี่ยนแปลงมากนัก จึงแจ้งมาเพื่อทราบ งานครั้งต่อๆไปจะแก้ไขให้ดีขึ้นค่ะ  ขอบคุณค่ะ🙏🏻
 
