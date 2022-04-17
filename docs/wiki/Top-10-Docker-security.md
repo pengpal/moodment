@@ -22,3 +22,24 @@ Docker OWASP Top 10 ได้รับอนุญาตภายใต้ CC BY
 คือ การจัดการ image ให้ปลอดภัย ไม่ให้ถูกเปลี่ยนแปลงหรือแทรกแซงตั้งแต่ต้นจนถึง deploy
 ## D09 Follow Immutable Paradigm 
 คือ ควรให้ container ทำงานแบบ read-only ไม่ถูกแก้ไขหรือเขียนข้อมูลทับ เพื่อทำให้มีความปลอดภัยมากขึ้น
+## D10 Logging 
+คือ container, host และเครื่องมือในการ deploy จะต้องบันทึกเหตุการณ์ไว้เสมอ เพื่อให้สามารถพิสูจน์การทำงานและตัวตนได้ โดย log ไม่ได้เขียนไว้ใน container แนะนำให้เก็บแบบ remote
+
+
+***
+
+# ตัวอย่างการนำ Top 10 Docker security จาก OWASP ไปใช้
+### 1. D01 Secure User Mapping 
+ไม่ทำการ run application ใน container ด้วย root
+### 2. D04 Secure Defaults And Hardening 
+ทำการตรวจสอบว่ามีสิ่งที่ต้องการใช้งานเท่านั้นที่ถูกติดตั้งและทำงานอยู่
+### 3. D05 Maintain Security Contexts
+แยกการทำงานของแต่ละส่วนงาน เช่น frontend กับ backend เพื่อให้ช่วยในเรื่องของการจัดการความปลอดภัย
+### 4. D06 Protect Secrets
+จัดการ secret ต่างๆ ให้ได้รับการป้องกันให้ดีที่สุดเท่าที่จะเป็นไปได้
+### 5. D08 Container Image Integrity And Origin
+จัดการ image ให้ปลอดภัย ไม่ให้ถูกเปลี่ยนแปลงหรือแทรกแซง
+### 6. D09 Follow Immutable Paradigm
+ทำงานแบบ read-only ไม่ถูกแก้ไขหรือเขียนข้อมูลทับ
+### 7. D10 Logging 
+บันทึกเหตุการณ์ไว้เสมอ เพื่อให้สามารถพิสูจน์การทำงานแ> ละตัวตน
