@@ -23,6 +23,15 @@
     - [Summary of Line Change and Commit for Wiki and Code](https://github.com/pengpal/moodment/blob/main/docs/wiki/Continuous-Integration-and-Continuous-Deployment-part-:-Working-with-docker-compose.md#line-change-and-commit)
     - [Docker image versioning](https://github.com/pengpal/moodment/blob/main/docs/wiki/Docker-image-versioning-and-implementation.md)
     - [Implementation](https://github.com/pengpal/moodment/blob/main/docs/wiki/Docker-image-versioning-and-implementation.md#implementation)
+- [Task 9](https://github.com/pengpal/moodment/blob/main/docs/wiki/Continuous-Integration-and-Continuous-Deployment-part-:-Working-with-docker-compose.md) Working with containerization Docker and Kubernetes part : Working with containerization Docker
+    - [Update Pipeline](https://github.com/pengpal/moodment/blob/main/docs/wiki/Working-with-containerization-Docker.md#update-pipeline-in-http128199188218080)
+    - [New feature]()
+    - [สรุปสิ่งที่เพิ่มเข้ามา]()
+    - [Summary of Top 10 :: Docker security จาก OWASP](https://github.com/pengpal/moodment/blob/main/docs/wiki/Top-10-Docker-security.md)
+    - [summary of The Twelve-Factor App](https://github.com/pengpal/moodment/blob/main/docs/wiki/Summary-of-The-Twelve-Factor-App.md)
+    - [Summary of The Twelve-Factor App with Docker]()
+    - [Summary of Auto Build](https://github.com/pengpal/moodment/blob/main/docs/wiki/Working-with-containerization-Docker.md#auto-build-summary)
+    - [Summary of Line Change and Commit for Wiki and Code](https://github.com/pengpal/moodment/blob/main/docs/wiki/Working-with-containerization-Docker.md#line-change-and-commit)
 
 ## Contents
 
