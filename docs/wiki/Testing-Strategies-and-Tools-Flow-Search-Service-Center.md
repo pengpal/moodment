@@ -12,12 +12,12 @@
 
 ### Unit Testing
   - Frontend
-    - Home.js
-      - ...
     - ServiceCenter.js
-      - ...
+      - แสดง Component ต่าง ๆ ได้ถูกต้อง
+      - เมื่อกรอกข้อความที่ใช้ค้นหา ได้แก่ ชื่อสถานที่ให้บริการ หรือชื่อจังหวัดของสถานที่ให้บริการ จะแสดงสถานที่ให้บริการค้นหาได้ถูกต้อง
     - ServiceCard.js
-      - ...
+      - แสดง Component ต่าง ๆ ได้ถูกต้อง
+      - แสดงรายละเอียดสถานที่ให้บริการถูก id
   - Backend | [doc](https://docs.nestjs.com/fundamentals/testing#unit-testing)
     - Main Page
     - Service Center Page
