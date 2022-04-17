@@ -37,6 +37,13 @@
 
 ### Auto Build Summary
 
+| Date        | Build       | Build success | Build failure |
+| ---         | ----------  | --------------| --------------|
+| 2022/04/11  | 2           | 1             | 1             |
+| 2022/04/16  | 31          | 0             | 31            |
+| 2022/04/17  | 20          | 5             | 15            |
+
+
 ### Line Change and Commit
 * สรุป Line Change และ จำนวน Commit ของ Wiki
 * สรุป Line Change และ จำนวน Commit ของ Code
