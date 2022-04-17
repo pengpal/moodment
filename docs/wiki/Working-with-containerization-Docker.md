@@ -46,6 +46,7 @@
 
 ### Line Change and Commit
 * สรุป Line Change และ จำนวน Commit ของ Wiki
+
 | No. | Name       | Line Change (%) | No. of Commit (%) |
 | --- | ---------- | --------------- | ----------------- |
 | 1   | it62070040 | lines changed: 1579 (15%) | commits: 97 (14%)  |
