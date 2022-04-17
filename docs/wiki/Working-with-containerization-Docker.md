@@ -21,14 +21,6 @@
 
 * หลังเพิ่ม Feature
 
-| No. | Name       | Line Change (%) | No. of Commit (%) |
-| --- | ---------- | --------------- | ----------------- |
-| 1   | it62070040 | lines changed: 9701 (5%) | commits: 14 (6%) |
-| 2   | chulalak   | lines changed: 79995 (39%) | commits: 24 (9%) |
-| 3   | Japanapi   | lines changed: 13902 (7%) | commits: 22 (9%) |
-| 4   | Kanapakan  | lines changed: 9297 (4%) | commits: 75 (30%) |
-| 5   | it62070041 | lines changed: 45593 (22%) | commits: 13 (5%) |
-| 6   | pengpal  | lines changed: 48213 (23%)  | commits: 105 (34%) |
 
 ### สรุป
 * [Top 10 :: Docker security จาก OWASP](https://github.com/pengpal/moodment/blob/main/docs/wiki/Top-10-Docker-security.md#top-10-docker-security-%E0%B8%88%E0%B8%B2%E0%B8%81-owasp)
@@ -60,14 +52,6 @@
 
 * สรุป Line Change และ จำนวน Commit ของ Code
 
-| No. | Name       | Line Change (%) | No. of Commit (%) |
-| --- | ---------- | --------------- | ----------------- |
-| 1   | it62070040 | lines changed: 9701 (5%) | commits: 14 (6%) |
-| 2   | chulalak   | lines changed: 79995 (39%) | commits: 24 (9%) |
-| 3   | Japanapi   | lines changed: 13902 (7%) | commits: 22 (9%) |
-| 4   | Kanapakan  | lines changed: 9297 (4%) | commits: 75 (30%) |
-| 5   | it62070041 | lines changed: 45593 (22%) | commits: 13 (5%) |
-| 6   | pengpal  | lines changed: 48213 (23%)  | commits: 105 (34%) |
 
 ### List of Tasks
   * [Task 9 Working with containerization Docker](https://ourweus.atlassian.net/jira/software/projects/MM/boards/1/roadmap?selectedIssue=MM-148) in Jira
