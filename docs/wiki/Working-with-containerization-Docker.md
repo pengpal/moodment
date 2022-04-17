@@ -46,12 +46,6 @@
 
 ### Line Change and Commit
 * สรุป Line Change และ จำนวน Commit ของ Wiki
-* สรุป Line Change และ จำนวน Commit ของ Code
-
-### List of Tasks
-  * [Task 9 Working with containerization Docker](https://ourweus.atlassian.net/jira/software/projects/MM/boards/1/roadmap?selectedIssue=MM-148) in Jira
-* สรุป Line Change และ จำนวน Commit ของ Wiki
-
 | No. | Name       | Line Change (%) | No. of Commit (%) |
 | --- | ---------- | --------------- | ----------------- |
 | 1   | it62070040 | lines changed: 1579 (15%) | commits: 97 (14%)  |
@@ -60,3 +54,8 @@
 | 4   | Kanapakan  | lines changed: 1539 (15%) | commits: 114 (16%) |
 | 5   | it62070041 | lines changed: 1748 (17%) | commits: 129 (18%) |
 | 6   | pengpal  | lines changed: 2062 (20%) | commits: 102 (14%) |
+* สรุป Line Change และ จำนวน Commit ของ Code
+
+### List of Tasks
+  * [Task 9 Working with containerization Docker](https://ourweus.atlassian.net/jira/software/projects/MM/boards/1/roadmap?selectedIssue=MM-148) in Jira
+
