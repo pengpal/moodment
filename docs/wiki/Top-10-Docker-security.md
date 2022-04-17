@@ -31,21 +31,15 @@ Docker OWASP Top 10 ได้รับอนุญาตภายใต้ CC BY
 # ตัวอย่างการนำ Top 10 Docker security จาก OWASP ไปใช้
 ### 1. D01 Secure User Mapping 
 ไม่ทำการ run application ใน container ด้วย root
-### 2. D02 - Patch Management Strategy
-เมื่อมี Bug เกิดขึ้นที่ Image ที่อยู่บน Production ควรมีการกำหนด Patch รับมือตามปกติหรือแบบฉุกเฉินไว้ด้วย
-### 3. D03 - Network Segmentation And Firewalling
-ควรมีการออกแบบ Network ของ Container เพื่อกำหนดสิทธิ์ว่า Container ใดจะเข้าถึงได้จากภายในหรือภายนอก
-### 4. D04 Secure Defaults And Hardening 
+### 2. D04 Secure Defaults And Hardening 
 ทำการตรวจสอบว่ามีสิ่งที่ต้องการใช้งานเท่านั้นที่ถูกติดตั้งและทำงานอยู่
-### 5. D05 Maintain Security Contexts
+### 3. D05 Maintain Security Contexts
 แยกการทำงานของแต่ละส่วนงาน เช่น frontend กับ backend เพื่อให้ช่วยในเรื่องของการจัดการความปลอดภัย
-### 6. D06 Protect Secrets
+### 4. D06 Protect Secrets
 จัดการ secret ต่างๆ ให้ได้รับการป้องกันให้ดีที่สุดเท่าที่จะเป็นไปได้
-### 7. D07 - Resource Protection
-Container ทุกตัวนั้นอยู่ในอุปกรณ์ Physical ตัวเดียวกัน ควรจัดการใช้งาน Resource ของแต่ละ Container ให้อยู่ในขอบเขตที่กำหนด เพื่อไม่ให้ไปกระทบต่อการทำงานของ Container อื่น
-### 8. D08 Container Image Integrity And Origin
+### 5. D08 Container Image Integrity And Origin
 จัดการ image ให้ปลอดภัย ไม่ให้ถูกเปลี่ยนแปลงหรือแทรกแซง
-### 9. D09 Follow Immutable Paradigm
+### 6. D09 Follow Immutable Paradigm
 ทำงานแบบ read-only ไม่ถูกแก้ไขหรือเขียนข้อมูลทับ
-### 10. D10 Logging 
+### 7. D10 Logging 
 บันทึกเหตุการณ์ไว้เสมอ เพื่อให้สามารถพิสูจน์การทำงานและตัวตน
