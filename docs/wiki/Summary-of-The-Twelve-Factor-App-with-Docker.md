@@ -90,3 +90,73 @@ BCRYPT_SALT_ROUNDS=8
 จัดการ External Service ให้เป็น External Resource ของแอปพลิเคชัน เพื่อให้เป็นการเชื่อมต่อแบบ loosely coupled และทำให้เปลี่ยน Service ได้อย่างสะดวก
 
 * มีการใช้ Database เป็น PostgreSQL
+
+### 5. Build / Release / Run
+
+ขั้นตอนการ Build Release และ Run ควรจะแยกออกจากกันโดยชัดเจน
+
+#### docker-compose-deploy.yaml
+
+```
+version: '3.8'
+
+services:
+    back_end:
+        image: psppx/team-14-backend:1.0.0
+        ports:
+            - 4141:3000
+        environment:
+            - PORT=3000
+            - MODE=DEV
+            - POSTGRES_HOST=localhost
+            - POSTGRES_PORT=xxxx
+            - POSTGRES_USER=xxxx
+            - POSTGRES_PASSWORD=xxxx
+            - POSTGRES_DATABASE=dev_xxxx
+            - POSTGRES_SYNC="false"
+            - POSTGRES_DROP_SCHEMA="false"
+            - JWT_SECRET="xxxx"
+            - JWT_ACCESS_TOKEN_LIFE="1d"
+            - JWT_REFRESH_TOKEN_LIFE="30d"
+            - BCRYPT_SALT_ROUNDS=8
+    front_end:
+        image: psppx/team-14-frontend:1.0.1
+        ports:
+            - 1414:80
+```
+
+### 6. Processes
+
+แต่ละ Process ของแอปพลิเคชันควรจะทำงานแบบ Stateless และข้อมูลที่จำเป็นจะต้องถูกเก็บใน stateful resources
+
+### 7. Port binding
+
+Host มีหน้าที่รับผิดชอบในการกำหนดเส้นทางของ Request ไปยังแอปพลิเคชันที่ถูกต้องผ่านการ Port Mapping
+
+### Frontend
+
+#### docker-compose-deploy.yaml
+
+```
+ports:
+    - 14141:3000
+```
+
+### Backend
+
+#### docker-compose-deploy.yaml
+
+```
+ports:
+    - 4141:3000
+```
+
+### 8. Concurrency
+
+แอปพลิเคชันสามารถแบ่งออกได้เป็น 3 Process
+
+1. Web Server
+2. Worker
+3. Cron
+
+และทั้ง 3 Process นี้จะต้องสามารถขยายขนาดได้ และสามารถมี Internal Multiplexing เป็นของตัวเอง
