@@ -34,6 +34,8 @@
 | 5   | it62070041 | lines changed: 45593 (22%) | commits: 13 (5%) |
 | 6   | pengpal  | lines changed: 48213 (23%)  | commits: 106 (41%) |
 
+`หมายเหตุ` รบกวนอาจารย์ดูจำนวน Line Change นะคะ จะเห็นว่ามีการเพิ่มขึ้น เพราะเพื่อนได้ทำการ code แล้ว แต่ปริมาณมันยังไม่มากพอที่จะดึงเปอร์เซ็นต์มาได้ เนื่องจาก งานครั้งก่อน ๆ เคยมีการใช้  code formatter คนละตัวกัน ทำให้บางคนมี Line Change เยอะมากถึง 79,995 หรือ 48,213 บรรทัด เปอร์เซ็นต์การ code ของคนที่เหลือเลยดูน้อยมากเหมือนไม่ได้ทำงาน แต่จริง ๆ เพื่อนทำแล้วค่ะ จึงแจ้งมาเพื่อทราบ ขอบพระคุณค่ะ 🙏🏻🙇🏻‍♀️
+
 ### สรุป
 * [Top 10 :: Docker security จาก OWASP](https://github.com/pengpal/moodment/blob/main/docs/wiki/Top-10-Docker-security.md#top-10-docker-security-%E0%B8%88%E0%B8%B2%E0%B8%81-owasp)
 * [ตัวอย่างการนำ Top 10 Docker security จาก OWASP ไปใช้](https://github.com/pengpal/moodment/blob/main/docs/wiki/Top-10-Docker-security.md#%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%99%E0%B8%B3-top-10-docker-security-%E0%B8%88%E0%B8%B2%E0%B8%81-owasp-%E0%B9%84%E0%B8%9B%E0%B9%83%E0%B8%8A%E0%B9%89)
