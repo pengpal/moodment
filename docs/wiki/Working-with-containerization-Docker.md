@@ -8,10 +8,11 @@
 * [Flow Search Service Center](https://github.com/pengpal/moodment/blob/main/docs/wiki/Flow-Search-Service-Center.md)
 * [Testing Strategies and Tools Flow Search Service Center](https://github.com/pengpal/moodment/blob/main/docs/wiki/Testing-Strategies-and-Tools-Flow-Search-Service-Center.md)
 
+### Deploy ไปยังเครื่อง Server ที่กำหนดให้
 * Frontend http://server.example.com:1414/
 * Backend http://localhost:3000
 
-* ก่อนเพิ่ม Feature
+### ก่อนเพิ่ม Feature
 
 | No. | Name       | Line Change (%) | No. of Commit (%) |
 | --- | ---------- | --------------- | ----------------- |
@@ -22,7 +23,7 @@
 | 5   | it62070041 | lines changed: 45574 (23%) | commits: 12 (6%) |
 | 6   | pengpal  | lines changed: 47444 (24%)  | commits: 74 (35%) |
 
-* หลังเพิ่ม Feature
+### หลังเพิ่ม Feature
 
 | No. | Name       | Line Change (%) | No. of Commit (%) |
 | --- | ---------- | --------------- | ----------------- |
