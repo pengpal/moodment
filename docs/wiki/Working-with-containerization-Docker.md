@@ -2,11 +2,32 @@
 * [Frontend](http://server.example.com:8080/job/team-14-frontend/) (team-14-frontend)
 * [Backend](http://server.example.com:8080/job/team-14-backend/) (team-14-backend)
 
-### New Feature
-* Before VS. After Coding Stats
-* สรุปสิ่งที่เพิ่มเข้ามา
-    * [Flow Search Service Center](https://github.com/pengpal/moodment/blob/main/docs/wiki/Flow-Search-Service-Center.md)
-    * [Testing Strategies and Tools Flow Search Service Center](https://github.com/pengpal/moodment/blob/main/docs/wiki/Testing-Strategies-and-Tools-Flow-Search-Service-Center.md)
+### New Feature = Search Service Center
+
+* [Flow Search Service Center](https://github.com/pengpal/moodment/blob/main/docs/wiki/Flow-Search-Service-Center.md)
+* [Testing Strategies and Tools Flow Search Service Center](https://github.com/pengpal/moodment/blob/main/docs/wiki/Testing-Strategies-and-Tools-Flow-Search-Service-Center.md)
+
+* ก่อนเพิ่ม Feature
+
+| No. | Name       | Line Change (%) | No. of Commit (%) |
+| --- | ---------- | --------------- | ----------------- |
+| 1   | it62070040 | lines changed: 9520 (5%) | commits: 9 (4%) |
+| 2   | chulalak   | lines changed: 79995 (40%) | commits: 24 (15%) |
+| 3   | Japanapi   | lines changed: 13922 (7%) | commits: 21 (13%) |
+| 4   | Kanapakan  | lines changed: 4266 (2%) | commits: 62 (32%) |
+| 5   | it62070041 | lines changed: 45574 (23%) | commits: 12 (6%) |
+| 6   | pengpal  | lines changed: 47444 (24%)  | commits: 74 (35%) |
+
+* หลังเพิ่ม Feature (รอแก้ไข)
+
+| No. | Name       | Line Change (%) | No. of Commit (%) |
+| --- | ---------- | --------------- | ----------------- |
+| 1   | it62070040 | lines changed: 9544 (5%) | commits: 11 (6%) |
+| 2   | chulalak   | lines changed: 79910 (40%) | commits: 20 (10%) |
+| 3   | Japanapi   | lines changed: 13922 (7%) | commits: 21 (13%) |
+| 4   | Kanapakan  | lines changed: 4266 (2%) | commits: 62 (32%) |
+| 5   | it62070041 | lines changed: 45574 (23%) | commits: 12 (6%) |
+| 6   | pengpal  | lines changed: 47215 (24%)  | commits: 63 (33%) |
 
 ### สรุป
 * [Top 10 :: Docker security จาก OWASP](https://github.com/pengpal/moodment/blob/main/docs/wiki/Top-10-Docker-security.md#top-10-docker-security-%E0%B8%88%E0%B8%B2%E0%B8%81-owasp)
