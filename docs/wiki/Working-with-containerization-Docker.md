@@ -2,8 +2,9 @@
 * [Frontend](http://server.example.com:8080/job/team-14-frontend/) (team-14-frontend)
 * [Backend](http://server.example.com:8080/job/team-14-backend/) (team-14-backend)
 
-### New Feature = Search Service Center
+### New Feature
 
+* [Search Service Center](https://moodment.ourweus.space/Servicecenter)
 * [Flow Search Service Center](https://github.com/pengpal/moodment/blob/main/docs/wiki/Flow-Search-Service-Center.md)
 * [Testing Strategies and Tools Flow Search Service Center](https://github.com/pengpal/moodment/blob/main/docs/wiki/Testing-Strategies-and-Tools-Flow-Search-Service-Center.md)
 
