@@ -1,48 +1,59 @@
-## Welcome to our Project!
+# MoodMent
 
-* วิชา Software Development Tools And Environments
-* กลุ่ม 14
-* [View more in Wiki](https://github.com/pengpal/moodment/blob/main/docs/wiki/Home.md)
+A web app for checking signs of depression and finding mental health services in Thailand. Six students built it in 2022 for the Software Development Tools and Environments class at KMITL.
 
-## How to run with docker-compose
+> This is a student project. The assessment is not a medical diagnosis.
 
-### All service
+## What works
 
-```
-docker-compose up
-```
+- Take a short assessment and see suggested service centers
+- Browse service centers and open their details
+- Find centers near you
 
-### front-end only
+The class was mostly about teamwork and delivery, so the repo also has unit, component, integration and end-to-end tests, a Jenkins pipeline, GitHub Actions and Docker Compose files.
 
-- front-end port `3000`
+Reviews, favorites, accounts and the Happy Box were planned but are not finished.
 
-- http://localhost:3000
+## Built with
 
-```
-docker-compose up -d front_end
-```
+- `front-end`: React 17, MUI, Sass, Cypress
+- `back-end`: NestJS 8, TypeORM, PostgreSQL, Jest
+- `docs/wiki`: the project wiki, mostly in Thai, with flows, API and database documents. Start with [Home](docs/wiki/Home.md).
 
-### back-end only
+## Run it
 
-- back-end port `8080`
+Use Node 16 and a running PostgreSQL database.
 
-- http://localhost:8080
+Backend, on port 3000:
 
-```
-docker-compose up -d back_end
-```
+1. Put your database values in `back-end/.env`, and set `POSTGRES_SYNC="true"` the first time to create the tables.
+2. Run:
 
-### stop and remove container (all service)
-
-```
-docker-compose down
+```sh
+cd back-end
+npm install --legacy-peer-deps
+npm run start:dev
 ```
 
-## Members
+Frontend, on port 3001:
 
-| Information                   | Github                                      |                  | Information                     | Github                                      |                  |
-| ----------------------------- | ------------------------------------------- | ---------------- | ------------------------------- | ------------------------------------------- | ---------------- |
-| Kanapakan      | [Kanapakan](https://github.com/Kanapakan)   |  | chayanpx      | [chayanpx](https://github.com/chayanpx)     |  |
-| pengpal      | [pengpal](https://github.com/pengpal)   |  | it62070040 | [it62070040](https://github.com/it62070040) |  |
-| it62070041 | [it62070041](https://github.com/it62070041) |  | ApichaJA   | [ApichaJA](https://github.com/ApichaJA)     |  |
+1. Set `BASE_URL` in `front-end/src/services/settings.js` to `http://localhost:3000`.
+2. Set the CORS `origin` in `back-end/src/main.ts` to `http://localhost:3001`.
+3. Run:
 
+```sh
+cd front-end
+npm install --legacy-peer-deps @mui/base@5.0.0-alpha.75
+PORT=3001 npm start
+```
+
+The frontend uses `@mui/base` but does not list it in `package.json`, so the install command adds it.
+
+## Known issues
+
+- The repo has no service center data, so the lists are empty until you add rows to the database.
+- The deploy files point to servers that no longer exist.
+
+## Team
+
+[@pengpal](https://github.com/pengpal), [@chayanpx](https://github.com/chayanpx), [@Kanapakan](https://github.com/Kanapakan), [@it62070040](https://github.com/it62070040), [@it62070041](https://github.com/it62070041) and [@ApichaJA](https://github.com/ApichaJA)
