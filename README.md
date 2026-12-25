@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="icon.svg" alt="" width="112">
+<img src="front-end/public/mm-logo_4.png" alt="" width="112">
 
 # MoodMent
 
