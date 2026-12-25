@@ -1,6 +1,18 @@
+<div align="center">
+
+<img src="icon.svg" alt="" width="112">
+
 # MoodMent
 
-A web app for checking signs of depression and finding mental health services in Thailand. Six students built it in 2022 for the Software Development Tools and Environments class at KMITL.
+A web app for checking signs of depression and finding mental health services in Thailand.
+
+`React 17` `MUI` `Sass` `NestJS 8` `TypeORM` `PostgreSQL` `Jest` `Cypress`
+
+</div>
+
+<img src="preview.png" alt="The service center page with three made-up centers, a search box and filters" width="100%">
+
+Six students built it in 2022 for the Software Development Tools and Environments class at KMITL.
 
 > This is a student project. The assessment is not a medical diagnosis.
 
@@ -10,19 +22,11 @@ A web app for checking signs of depression and finding mental health services in
 - Browse service centers and open their details
 - Find centers near you
 
-The class was mostly about teamwork and delivery, so the repo also has unit, component, integration and end-to-end tests, a Jenkins pipeline, GitHub Actions and Docker Compose files.
-
 Reviews, favorites, accounts and the Happy Box were planned but are not finished.
 
-## Built with
+## Quick start
 
-- `front-end`: React 17, MUI, Sass, Cypress
-- `back-end`: NestJS 8, TypeORM, PostgreSQL, Jest
-- `docs/wiki`: the project wiki, mostly in Thai, with flows, API and database documents. Start with [Home](docs/wiki/Home.md).
-
-## Run it
-
-Use Node 16 and a running PostgreSQL database.
+You need Node.js 16 and a running PostgreSQL database.
 
 Backend, on port 3000:
 
@@ -49,6 +53,25 @@ PORT=3001 npm start
 
 The frontend uses `@mui/base` but does not list it in `package.json`, so the install command adds it.
 
+## How it works
+
+The assessment has two questions. After it, the app suggests centers near you: the backend measures the distance to every center, keeps those within 30 km and puts the closest first.
+
+```ts
+.filter((serviceCenter) => serviceCenter.distance < 30 * 1000)
+.sort((a, b) => a.distance - b.distance);
+```
+
+```
+front-end/    React app and Cypress tests
+back-end/     NestJS API and Jest tests
+docs/wiki/    project wiki, mostly in Thai: flows, API and database documents
+```
+
+Start the wiki with [Home](docs/wiki/Home.md).
+
+The class was mostly about teamwork and delivery, so the repo also has unit, component, integration and end-to-end tests, a Jenkins pipeline, GitHub Actions and Docker Compose files.
+
 ## Known issues
 
 - The repo has no service center data, so the lists are empty until you add rows to the database.
@@ -57,3 +80,8 @@ The frontend uses `@mui/base` but does not list it in `package.json`, so the ins
 ## Team
 
 [@pengpal](https://github.com/pengpal), [@chayanpx](https://github.com/chayanpx), [@Kanapakan](https://github.com/Kanapakan), [@it62070040](https://github.com/it62070040), [@it62070041](https://github.com/it62070041) and [@ApichaJA](https://github.com/ApichaJA)
+
+<br>
+
+<a href="https://github.com/pengpal#gh-light-mode-only"><img src="https://raw.githubusercontent.com/pengpal/pengpal/main/art/headers/moodment-light.svg" alt="Back to pengpal's profile"></a>
+<a href="https://github.com/pengpal#gh-dark-mode-only"><img src="https://raw.githubusercontent.com/pengpal/pengpal/main/art/headers/moodment-dark.svg" alt="Back to pengpal's profile"></a>
